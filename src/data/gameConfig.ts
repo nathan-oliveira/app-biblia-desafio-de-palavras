@@ -106,6 +106,7 @@ export const INITIAL_PROGRESS: PlayerProgress = {
   streakAtual: 0,
   melhorStreak: 0,
   moedasSabedoria: 100,
+  tentativasSegundaChance: 0,
   dicasDisponiveis: {
     eliminarDuas: 3,
     verReferencia: 2,

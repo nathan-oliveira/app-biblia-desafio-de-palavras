@@ -72,6 +72,8 @@ function mergeProgress(parsed: Partial<PlayerProgress>): PlayerProgress {
       typeof parsed.tutorialQuizConcluido === 'boolean'
         ? parsed.tutorialQuizConcluido
         : (parsed.faseAtual ?? 1) > 1 || (parsed.estatisticas?.totalRespondidas ?? 0) > 0,
+    tentativasSegundaChance:
+      typeof parsed.tentativasSegundaChance === 'number' ? parsed.tentativasSegundaChance : 0,
     tutoriaisMenus: {
       ...INITIAL_PROGRESS.tutoriaisMenus,
       ...(parsed.tutoriaisMenus || {}),

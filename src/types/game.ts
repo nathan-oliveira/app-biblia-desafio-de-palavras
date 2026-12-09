@@ -96,6 +96,7 @@ export interface PlayerProgress {
   streakAtual: number;
   melhorStreak: number;
   moedasSabedoria: number;
+  tentativasSegundaChance: number;
   dicasDisponiveis: HintsInventory;
   blocoAtual: BlockProgress;
   desafioDiario: DailyChallengeState;

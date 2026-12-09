@@ -3,6 +3,7 @@ import {
   ArrowRight,
   BookOpen,
   CheckCircle2,
+  Clock,
   Coins,
   Eye,
   Film,
@@ -87,6 +88,7 @@ export default function QuizScreen({
   const [showRefHint, setShowRefHint] = useState(false);
   const [usedHintThisPhase, setUsedHintThisPhase] = useState(false);
   const [secondChanceOffered, setSecondChanceOffered] = useState(false);
+  const [timeExpired, setTimeExpired] = useState(false);
   const [outcome, setOutcome] = useState<QuizAnswerOutcome | null>(null);
   const [timerLeft, setTimerLeft] = useState(SPECIAL_PHASE_TIMER_SECONDS);
   const [quizzesInSession, setQuizzesInSession] = useState(0);
@@ -119,6 +121,7 @@ export default function QuizScreen({
       setShowRefHint(false);
       setUsedHintThisPhase(false);
       setSecondChanceOffered(false);
+      setTimeExpired(false);
       setOutcome(null);
       setTimerLeft(SPECIAL_PHASE_TIMER_SECONDS);
       setDoubledSpecialCoins(false);
@@ -132,12 +135,17 @@ export default function QuizScreen({
 
   useEffect(() => {
     if (!special || selected !== null || secondChanceOffered || loading) return;
-    if (timerLeft <= 0) return;
+    if (timerLeft <= 0) {
+      setTimeExpired(true);
+      setSecondChanceOffered(true);
+      vibratePattern(progress.configuracoes.vibracaoAtiva, [60, 40, 60]);
+      return;
+    }
     const id = window.setInterval(() => {
       setTimerLeft((t) => Math.max(0, t - 1));
     }, 1000);
     return () => window.clearInterval(id);
-  }, [special, selected, secondChanceOffered, loading, timerLeft]);
+  }, [special, selected, secondChanceOffered, loading, timerLeft, progress.configuracoes.vibracaoAtiva]);
 
   const handleSelectOption = (idx: number) => {
     if (!question || selected !== null || secondChanceOffered) return;
@@ -171,6 +179,8 @@ export default function QuizScreen({
       setEliminatedIndices((prev) => (prev.includes(selected) ? prev : [...prev, selected]));
     }
     onSecondChanceUsed(COST_SEGUNDA_CHANCE);
+    setTimeExpired(false);
+    setTimerLeft(SPECIAL_PHASE_TIMER_SECONDS);
     setSecondChanceOffered(false);
     setSelected(null);
   };
@@ -182,6 +192,8 @@ export default function QuizScreen({
       setEliminatedIndices((prev) => (prev.includes(selected) ? prev : [...prev, selected]));
     }
     onSecondChanceUsed(0);
+    setTimeExpired(false);
+    setTimerLeft(SPECIAL_PHASE_TIMER_SECONDS);
     setSecondChanceOffered(false);
     setSelected(null);
   };
@@ -285,8 +297,50 @@ export default function QuizScreen({
           size={86}
         />
         {special && (
-          <div className="badge badge-gold tabular">
-            <SparkleStarIcon size={14} /> Especial 2x • {timerLeft}s
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, width: 'min(100%, 240px)' }}>
+            <div
+              className="badge tabular"
+              style={{
+                whiteSpace: 'nowrap',
+                padding: '6px 14px',
+                fontSize: '0.84em',
+                boxShadow: '0 4px 14px rgba(0, 0, 0, 0.4)',
+                ...(timerLeft <= 5
+                  ? {
+                      background: 'rgba(69, 10, 10, 0.92)',
+                      borderColor: '#f87171',
+                      color: '#fecaca',
+                    }
+                  : {
+                      background: 'rgba(18, 16, 32, 0.92)',
+                      borderColor: 'var(--border-glow)',
+                      color: 'var(--gold-bright)',
+                    }),
+              }}
+            >
+              {timerLeft <= 0 ? (
+                <>
+                  <Clock size={14} />
+                  <strong>Tempo esgotado!</strong>
+                </>
+              ) : (
+                <>
+                  <SparkleStarIcon size={14} />
+                  <span>Especial 2x</span>
+                  <span style={{ opacity: 0.5 }}>•</span>
+                  <Clock size={14} />
+                  <strong>{timerLeft}s</strong>
+                </>
+              )}
+            </div>
+            {timerLeft > 0 && (
+              <div className="timer-track" style={{ height: 6, background: 'rgba(18, 16, 32, 0.85)', border: '1px solid var(--border)' }}>
+                <div
+                  className={`timer-fill ${timerLeft <= 5 ? 'urgent' : ''}`}
+                  style={{ width: `${timerPct}%` }}
+                />
+              </div>
+            )}
           </div>
         )}
       </div>
@@ -362,7 +416,7 @@ export default function QuizScreen({
                 <Scissors size={18} color="var(--gold)" />
                 <span>50/50</span>
                 <span className="powerup-sub tabular">
-                  <Film size={12} /> Vídeo
+                  <Film size={13} />
                 </span>
               </button>
 
@@ -379,9 +433,7 @@ export default function QuizScreen({
                   ) : progress.moedasSabedoria >= COST_VER_REFERENCIA ? (
                     `${COST_VER_REFERENCIA}m`
                   ) : (
-                    <>
-                      <Film size={12} /> Vídeo
-                    </>
+                    <Film size={13} />
                   )}
                 </span>
               </button>
@@ -394,17 +446,13 @@ export default function QuizScreen({
                 <span>Pular</span>
                 <span className="powerup-sub tabular">
                   {!canSkip ? (
-                    <>
-                      <Film size={12} /> Vídeo
-                    </>
+                    <Film size={13} />
                   ) : progress.dicasDisponiveis.pularFase > 0 && !special ? (
                     `x${progress.dicasDisponiveis.pularFase}`
                   ) : progress.moedasSabedoria >= skipCost ? (
                     `${skipCost}m`
                   ) : (
-                    <>
-                      <Film size={12} /> Vídeo
-                    </>
+                    <Film size={13} />
                   )}
                 </span>
               </button>
@@ -423,28 +471,21 @@ export default function QuizScreen({
             >
               <div className="row-center">
                 <ShieldAlert size={20} color="var(--danger)" />
-                <strong>Resposta incorreta!</strong>
+                <strong>{timeExpired ? 'Tempo esgotado!' : 'Resposta incorreta!'}</strong>
               </div>
               <p className="muted" style={{ margin: 0 }}>
                 Escolha uma opção para continuar:
               </p>
-              {fase % 5 === 0 ? (
+              {fase % 5 === 0 ||
+              progress.moedasSabedoria < COST_SEGUNDA_CHANCE ||
+              (progress.tentativasSegundaChance ?? 0) >= 5 ? (
                 <button className="btn btn-gold btn-full" onClick={handleSecondChanceWithAd}>
                   <Film size={16} /> Tentar Novamente
                 </button>
               ) : (
-                <div className="grid-2">
-                  <button className="btn btn-gold" onClick={handleSecondChanceWithAd}>
-                    <Film size={16} /> Tentar Novamente
-                  </button>
-                  <button
-                    className="btn btn-primary"
-                    onClick={handleSecondChanceWithCoins}
-                    disabled={progress.moedasSabedoria < COST_SEGUNDA_CHANCE}
-                  >
-                    <Coins size={16} /> Tentar ({COST_SEGUNDA_CHANCE}m)
-                  </button>
-                </div>
+                <button className="btn btn-primary btn-full" onClick={handleSecondChanceWithCoins}>
+                  <Coins size={16} /> Tentar ({COST_SEGUNDA_CHANCE}m)
+                </button>
               )}
               <button className="btn btn-secondary btn-full" onClick={handleSkipAfterErrorWithAd}>
                 <SkipForward size={16} /> Pular para Próxima Fase
@@ -528,10 +569,16 @@ export default function QuizScreen({
               )}
 
               {outcome.pointsDelta > 0 && special && (
-                <div className="grid-2">
+                <div className="grid-2" style={{ gap: 8 }}>
                   {!doubledSpecialCoins && (
                     <button
                       className="btn btn-gold"
+                      style={{
+                        padding: '11px 6px',
+                        fontSize: '0.8em',
+                        gap: 5,
+                        whiteSpace: 'nowrap',
+                      }}
                       onClick={async () => {
                         const ok = await onRewardedAd();
                         if (ok) {
@@ -540,12 +587,18 @@ export default function QuizScreen({
                         }
                       }}
                     >
-                      <Film size={15} /> 2x Moedas (+{REWARD_FASE_ESPECIAL_MOEDAS})
+                      <Film size={14} /> 2x Moedas (+{REWARD_FASE_ESPECIAL_MOEDAS})
                     </button>
                   )}
                   {!claimedHonorBonus && (
                     <button
                       className="btn btn-gold"
+                      style={{
+                        padding: '11px 6px',
+                        fontSize: '0.8em',
+                        gap: 5,
+                        whiteSpace: 'nowrap',
+                      }}
                       onClick={async () => {
                         const ok = await onRewardedAd();
                         if (ok) {
@@ -554,7 +607,7 @@ export default function QuizScreen({
                         }
                       }}
                     >
-                      <Sparkles size={15} /> Honra (+25 pts)
+                      <Sparkles size={14} /> Honra (+25 pts)
                     </button>
                   )}
                 </div>

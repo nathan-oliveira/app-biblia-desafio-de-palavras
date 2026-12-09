@@ -153,10 +153,17 @@ export default function App() {
   };
 
   const handleSecondChanceUsed = (costCoins: number) => {
-    if (costCoins <= 0) return;
+    if (costCoins <= 0) {
+      commitProgress({
+        ...progress,
+        tentativasSegundaChance: 0,
+      });
+      return;
+    }
     commitProgress({
       ...progress,
       moedasSabedoria: addCoins(progress.moedasSabedoria, -costCoins),
+      tentativasSegundaChance: (progress.tentativasSegundaChance ?? 0) + 1,
     });
   };
 
