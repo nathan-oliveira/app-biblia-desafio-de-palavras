@@ -1,0 +1,422 @@
+import { useEffect, useState } from 'react';
+import AchievementsModal from './components/AchievementsModal';
+import BiblicalBackdrop from './components/BiblicalBackdrop';
+import DailyChallengeModal from './components/DailyChallengeModal';
+import HomeScreen from './components/HomeScreen';
+import JourneyMapModal from './components/JourneyMapModal';
+import QuizScreen, { QuizAnswerOutcome } from './components/QuizScreen';
+import RanksModal from './components/RanksModal';
+import ReviewErrorsModal from './components/ReviewErrorsModal';
+import SettingsModal from './components/SettingsModal';
+import {
+  BAU_SABEDORIA_MOEDAS,
+  MAX_PRESENTES_DIA,
+  PRESENTE_HOME_MOEDAS,
+  REWARD_DESAFIO_DIARIO_MOEDAS,
+  REWARD_FASE_ESPECIAL_MOEDAS,
+  REWARD_FASE_NORMAL_MOEDAS,
+} from './data/gameConfig';
+import {
+  hideMenuBanner,
+  initAdMob,
+  maybeShowExitOrErrorInterstitial,
+  maybeShowQuizInterstitial,
+  maybeShowThirdErrorInterstitial,
+  showMenuBanner,
+  showRewardedAd,
+} from './services/admob';
+import './styles/app.css';
+import { PlayerProgress, Question } from './types/game';
+import {
+  addCoins,
+  evaluateAchievements,
+  evaluateBlock25Chest,
+  isNovoTestamentoCategory,
+  recordQuestionHistory,
+} from './utils/economyLogic';
+import {
+  applyCorrectRankUpdate,
+  applyWrongRankUpdate,
+  calculateAnswerPoints,
+  getRankById,
+  isSpecialPhase,
+} from './utils/rankLogic';
+import {
+  getTodayKey,
+  importProgressBase64,
+  loadProgress,
+  resetProgress,
+  saveProgress,
+} from './utils/storage';
+
+type ActiveModal = 'map' | 'daily' | 'ranks' | 'achievements' | 'review' | 'settings' | null;
+
+export default function App() {
+  const [progress, setProgress] = useState<PlayerProgress>(() => loadProgress());
+  const [inQuiz, setInQuiz] = useState(false);
+  const [modal, setModal] = useState<ActiveModal>(null);
+  const [giftBusy, setGiftBusy] = useState(false);
+  const [doubledAchIds, setDoubledAchIds] = useState<string[]>([]);
+
+  useEffect(() => {
+    void initAdMob();
+  }, []);
+
+  useEffect(() => {
+    if (inQuiz) {
+      void hideMenuBanner();
+    } else {
+      void showMenuBanner();
+    }
+  }, [inQuiz]);
+
+  const commitProgress = (next: PlayerProgress) => {
+    setProgress(next);
+    saveProgress(next);
+  };
+
+  const handleClaimHomeGift = async () => {
+    if (giftBusy || progress.presenteDiario.usosHoje >= MAX_PRESENTES_DIA) return;
+    setGiftBusy(true);
+    const ok = await showRewardedAd();
+    setGiftBusy(false);
+    if (!ok) return;
+
+    const today = getTodayKey();
+    const next: PlayerProgress = {
+      ...progress,
+      moedasSabedoria: addCoins(progress.moedasSabedoria, PRESENTE_HOME_MOEDAS),
+      presenteDiario: {
+        ultimaData: today,
+        usosHoje: progress.presenteDiario.usosHoje + 1,
+      },
+    };
+    commitProgress(next);
+  };
+
+  const handleUseFiftyFifty = (cost: number, useInventory: boolean) => {
+    commitProgress({
+      ...progress,
+      moedasSabedoria: addCoins(progress.moedasSabedoria, -cost),
+      dicasDisponiveis: {
+        ...progress.dicasDisponiveis,
+        eliminarDuas: useInventory
+          ? Math.max(0, progress.dicasDisponiveis.eliminarDuas - 1)
+          : progress.dicasDisponiveis.eliminarDuas,
+      },
+    });
+  };
+
+  const handleUseReference = (cost: number, useInventory: boolean) => {
+    commitProgress({
+      ...progress,
+      moedasSabedoria: addCoins(progress.moedasSabedoria, -cost),
+      dicasDisponiveis: {
+        ...progress.dicasDisponiveis,
+        verReferencia: useInventory
+          ? Math.max(0, progress.dicasDisponiveis.verReferencia - 1)
+          : progress.dicasDisponiveis.verReferencia,
+      },
+    });
+  };
+
+  const handleSkipPhase = async (cost: number, useInventory: boolean) => {
+    const nextPhase = progress.faseAtual + 1;
+    const isNewBlock10 = Math.floor((nextPhase - 1) / 10) > Math.floor((progress.faseAtual - 1) / 10);
+
+    const next: PlayerProgress = {
+      ...progress,
+      faseAtual: nextPhase,
+      maiorFaseAlcancada: Math.max(progress.maiorFaseAlcancada, nextPhase),
+      fasesSemPulo: 0,
+      moedasSabedoria: addCoins(progress.moedasSabedoria, -cost),
+      dicasDisponiveis: {
+        ...progress.dicasDisponiveis,
+        pularFase: useInventory
+          ? Math.max(0, progress.dicasDisponiveis.pularFase - 1)
+          : progress.dicasDisponiveis.pularFase,
+      },
+      blocoAtual: {
+        ...progress.blocoAtual,
+        pulosNoBloco10: isNewBlock10 ? 0 : progress.blocoAtual.pulosNoBloco10 + 1,
+        usouPuloNoBloco25: true,
+        respondidasNoBloco25: progress.blocoAtual.respondidasNoBloco25 + 1,
+      },
+    };
+
+    const { progress: afterChest } = evaluateBlock25Chest(next, progress.faseAtual);
+    const { progress: afterAch } = evaluateAchievements(afterChest);
+    commitProgress(afterAch);
+    await maybeShowQuizInterstitial(progress.faseAtual);
+  };
+
+  const handleSecondChanceUsed = (costCoins: number) => {
+    if (costCoins <= 0) return;
+    commitProgress({
+      ...progress,
+      moedasSabedoria: addCoins(progress.moedasSabedoria, -costCoins),
+    });
+  };
+
+  const handleSubmitAnswer = (
+    question: Question,
+    isCorrect: boolean,
+    usedHint: boolean,
+    speedBonus: boolean
+  ): QuizAnswerOutcome => {
+    const special = isSpecialPhase(question.fase);
+    const currentRank = getRankById(progress.patenteAtualId);
+
+    let updated: PlayerProgress = {
+      ...progress,
+      fasesSemPulo: progress.fasesSemPulo + 1,
+      estatisticas: {
+        ...progress.estatisticas,
+        totalRespondidas: progress.estatisticas.totalRespondidas + 1,
+        totalAcertos: progress.estatisticas.totalAcertos + (isCorrect ? 1 : 0),
+        totalErros: progress.estatisticas.totalErros + (isCorrect ? 0 : 1),
+        acertosNovoTestamento:
+          progress.estatisticas.acertosNovoTestamento +
+          (isCorrect && isNovoTestamentoCategory(question.categoria) ? 1 : 0),
+      },
+      blocoAtual: {
+        ...progress.blocoAtual,
+        acertosNoBloco25: progress.blocoAtual.acertosNoBloco25 + (isCorrect ? 1 : 0),
+        respondidasNoBloco25: progress.blocoAtual.respondidasNoBloco25 + 1,
+      },
+    };
+
+    updated = recordQuestionHistory(updated, question.id, isCorrect);
+
+    let pointsDelta = 0;
+    let coinsEarned = 0;
+    let rankRes;
+
+    if (isCorrect) {
+      const nextStreak = progress.streakAtual + 1;
+      updated.streakAtual = nextStreak;
+      updated.melhorStreak = Math.max(progress.melhorStreak, nextStreak);
+
+      pointsDelta = calculateAnswerPoints({
+        usedHint,
+        streakAfterAnswer: nextStreak,
+        isSpecial: special,
+        difficulty: question.dificuldade,
+        currentRank,
+      });
+      if (speedBonus) {
+        pointsDelta += 10;
+      }
+
+      coinsEarned = special ? REWARD_FASE_ESPECIAL_MOEDAS : REWARD_FASE_NORMAL_MOEDAS;
+      updated.moedasSabedoria = addCoins(updated.moedasSabedoria, coinsEarned);
+      rankRes = applyCorrectRankUpdate(updated, pointsDelta);
+    } else {
+      pointsDelta = -15;
+      rankRes = applyWrongRankUpdate(updated);
+      void maybeShowThirdErrorInterstitial();
+    }
+
+    const { progress: afterChest, unlockedChest } = evaluateBlock25Chest(
+      rankRes.progress,
+      question.fase
+    );
+    const { progress: afterAch } = evaluateAchievements(afterChest);
+
+    commitProgress(afterAch);
+
+    return {
+      pointsDelta,
+      coinsEarned,
+      promotedTo: rankRes.promotedTo,
+      demotedTo: rankRes.demotedTo,
+      earnedInvicto: rankRes.earnedInvictoBadge,
+      unlockedChest,
+    };
+  };
+
+  const handleAdvancePhase = async (completedPhase: number) => {
+    const nextPhase = completedPhase + 1;
+    const isNewBlock10 = Math.floor((nextPhase - 1) / 10) > Math.floor((completedPhase - 1) / 10);
+
+    commitProgress({
+      ...progress,
+      faseAtual: nextPhase,
+      maiorFaseAlcancada: Math.max(progress.maiorFaseAlcancada, nextPhase),
+      blocoAtual: {
+        ...progress.blocoAtual,
+        pulosNoBloco10: isNewBlock10 ? 0 : progress.blocoAtual.pulosNoBloco10,
+      },
+    });
+
+    await maybeShowQuizInterstitial(completedPhase);
+  };
+
+  const handleExitQuiz = async (quizzesPlayedInSession: number) => {
+    setInQuiz(false);
+    await maybeShowExitOrErrorInterstitial(quizzesPlayedInSession);
+  };
+
+  const handleGrantBonusCoins = (coins: number) => {
+    commitProgress({
+      ...progress,
+      moedasSabedoria: addCoins(progress.moedasSabedoria, coins),
+    });
+  };
+
+  const handleGrantHonorPoints = (pts: number) => {
+    const res = applyCorrectRankUpdate(progress, pts);
+    const { progress: afterAch } = evaluateAchievements(res.progress);
+    commitProgress(afterAch);
+  };
+
+  const handleDoubleChest = () => {
+    commitProgress({
+      ...progress,
+      moedasSabedoria: addCoins(progress.moedasSabedoria, BAU_SABEDORIA_MOEDAS),
+      dicasDisponiveis: {
+        ...progress.dicasDisponiveis,
+        eliminarDuas: progress.dicasDisponiveis.eliminarDuas + 1,
+      },
+    });
+  };
+
+  const handleCompleteDaily = (questionId: number, isCorrect: boolean, isExtraRound: boolean) => {
+    const today = getTodayKey();
+    const coins = isCorrect ? REWARD_DESAFIO_DIARIO_MOEDAS : 0;
+    let next = recordQuestionHistory(progress, questionId, isCorrect);
+    next = {
+      ...next,
+      moedasSabedoria: addCoins(next.moedasSabedoria, coins),
+      desafioDiario: {
+        ultimaData: today,
+        diasSeguidos:
+          !isExtraRound && !progress.desafioDiario.concluidoHoje
+            ? progress.desafioDiario.diasSeguidos + 1
+            : progress.desafioDiario.diasSeguidos,
+        concluidoHoje: true,
+        rodadaExtraUsadaHoje: isExtraRound ? true : progress.desafioDiario.rodadaExtraUsadaHoje,
+      },
+    };
+    const { progress: afterAch } = evaluateAchievements(next);
+    commitProgress(afterAch);
+  };
+
+  const handleDoubleAchievement = async (achId: string, coins: number) => {
+    const ok = await showRewardedAd();
+    if (!ok) return;
+    setDoubledAchIds((prev) => [...prev, achId]);
+    handleGrantBonusCoins(coins);
+  };
+
+  const handleResolvedReview = (questionId: number) => {
+    commitProgress({
+      ...progress,
+      errosRecentesIds: progress.errosRecentesIds.filter((id) => id !== questionId),
+    });
+  };
+
+  const themeClass = `theme-${progress.configuracoes.tema}`;
+  const fontClass = `font-${progress.configuracoes.tamanhoFonte}`;
+
+  return (
+    <div className={`app-shell ${themeClass} ${fontClass}`}>
+      <BiblicalBackdrop
+        sceneSeed={inQuiz ? progress.faseAtual - 1 : 0}
+        tema={progress.configuracoes.tema}
+      />
+      <main className={`app-container ${inQuiz ? 'quiz-mode' : ''}`}>
+        {inQuiz ? (
+          <QuizScreen
+            progress={progress}
+            onExitHome={handleExitQuiz}
+            onUseFiftyFifty={handleUseFiftyFifty}
+            onUseReference={handleUseReference}
+            onSkipPhase={handleSkipPhase}
+            onSecondChanceUsed={handleSecondChanceUsed}
+            onSubmitAnswer={handleSubmitAnswer}
+            onAdvancePhase={handleAdvancePhase}
+            onRewardedAd={showRewardedAd}
+            onGrantBonusCoins={handleGrantBonusCoins}
+            onGrantHonorPoints={handleGrantHonorPoints}
+            onDoubleChest={handleDoubleChest}
+          />
+        ) : (
+          <HomeScreen
+            progress={progress}
+            onStartQuiz={() => setInQuiz(true)}
+            onOpenMap={() => setModal('map')}
+            onOpenDaily={() => setModal('daily')}
+            onOpenRanks={() => setModal('ranks')}
+            onOpenAchievements={() => setModal('achievements')}
+            onOpenReviewErrors={() => setModal('review')}
+            onOpenSettings={() => setModal('settings')}
+            onClaimHomeGift={handleClaimHomeGift}
+            giftBusy={giftBusy}
+          />
+        )}
+      </main>
+
+      {modal === 'map' && (
+        <JourneyMapModal
+          progress={progress}
+          onPlayFromMap={() => setInQuiz(true)}
+          onClose={() => setModal(null)}
+        />
+      )}
+
+      {modal === 'daily' && (
+        <DailyChallengeModal
+          progress={progress}
+          onCompleteDaily={handleCompleteDaily}
+          onDoubleDailyReward={async () => {
+            const ok = await showRewardedAd();
+            if (ok) handleGrantBonusCoins(REWARD_DESAFIO_DIARIO_MOEDAS);
+          }}
+          onUnlockExtraRound={showRewardedAd}
+          onClose={() => setModal(null)}
+        />
+      )}
+
+      {modal === 'ranks' && <RanksModal progress={progress} onClose={() => setModal(null)} />}
+
+      {modal === 'achievements' && (
+        <AchievementsModal
+          progress={progress}
+          doubledIds={doubledAchIds}
+          onDoubleAchievement={handleDoubleAchievement}
+          onClose={() => setModal(null)}
+        />
+      )}
+
+      {modal === 'review' && (
+        <ReviewErrorsModal
+          errorIds={progress.errosRecentesIds}
+          vibracaoAtiva={progress.configuracoes.vibracaoAtiva}
+          onResolvedQuestion={handleResolvedReview}
+          onClose={() => setModal(null)}
+        />
+      )}
+
+      {modal === 'settings' && (
+        <SettingsModal
+          progress={progress}
+          onUpdateSettings={(partial) =>
+            commitProgress({
+              ...progress,
+              configuracoes: { ...progress.configuracoes, ...partial },
+            })
+          }
+          onImportBase64={(code) => {
+            const restored = importProgressBase64(code);
+            if (!restored) return false;
+            setProgress(restored);
+            return true;
+          }}
+          onResetAll={() => setProgress(resetProgress())}
+          onClose={() => setModal(null)}
+        />
+      )}
+    </div>
+  );
+}

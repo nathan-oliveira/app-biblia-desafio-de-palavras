@@ -1,0 +1,5102 @@
+[
+  {
+    "id": 301,
+    "fase": 301,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Romanos?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Romanos 1:1",
+    "curiosidade": "Romanos possui 16 capítulo(s). Explica profundamente a justificação pela fé."
+  },
+  {
+    "id": 302,
+    "fase": 302,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Romanos é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Reis e Profetas",
+      "Cartas",
+      "Pentateuco"
+    ],
+    "correta": 2,
+    "referencia": "Romanos (Novo Testamento)",
+    "curiosidade": "Explica profundamente a justificação pela fé."
+  },
+  {
+    "id": 303,
+    "fase": 303,
+    "tipo": "complete_versiculo",
+    "categoria": "Provérbios",
+    "dificuldade": 2,
+    "pergunta": "Consagra ao Senhor tudo o que você faz, e os seus ______ serão bem-sucedidos. (Desafio #303)",
+    "alternativas": [
+      "bens",
+      "planos",
+      "inimigos",
+      "sonhos"
+    ],
+    "correta": 1,
+    "referencia": "Provérbios 16:3",
+    "curiosidade": "Versículo registrado em Provérbios 16:3, muito usado para edificação e memorização."
+  },
+  {
+    "id": 304,
+    "fase": 304,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de 2 Coríntios é classificado?",
+    "alternativas": [
+      "Cartas",
+      "Pentateuco",
+      "Evangelhos",
+      "Reis e Profetas"
+    ],
+    "correta": 0,
+    "referencia": "2 Coríntios (Novo Testamento)",
+    "curiosidade": "Mostra o coração pastoral de Paulo em meio às tribulações."
+  },
+  {
+    "id": 305,
+    "fase": 305,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Efésios?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Efésios 1:1",
+    "curiosidade": "Efésios possui 6 capítulo(s). Apresenta a armadura de Deus e a unidade da Igreja."
+  },
+  {
+    "id": 306,
+    "fase": 306,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 306]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 307,
+    "fase": 307,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Colossenses?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Colossenses 1:1",
+    "curiosidade": "Colossenses possui 4 capítulo(s). Exalta a supremacia de Cristo sobre toda a criação."
+  },
+  {
+    "id": 308,
+    "fase": 308,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Bem-aventurados os pacificadores, pois serão chamados ______ de Deus. (Desafio #308)",
+    "alternativas": [
+      "filhos",
+      "juízes",
+      "anjos",
+      "mestres"
+    ],
+    "correta": 0,
+    "referencia": "Mateus 5:9",
+    "curiosidade": "Versículo registrado em Mateus 5:9, muito usado para edificação e memorização."
+  },
+  {
+    "id": 309,
+    "fase": 309,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Timóteo?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Timóteo 1:1",
+    "curiosidade": "1 Timóteo possui 6 capítulo(s). Traz conselhos práticos para liderança na igreja."
+  },
+  {
+    "id": 310,
+    "fase": 310,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de 1 Timóteo é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Reis e Profetas",
+      "Cartas",
+      "Pentateuco"
+    ],
+    "correta": 2,
+    "referencia": "1 Timóteo (Novo Testamento)",
+    "curiosidade": "Traz conselhos práticos para liderança na igreja."
+  },
+  {
+    "id": 311,
+    "fase": 311,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filemom?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Filemom 1:1",
+    "curiosidade": "Filemom possui 1 capítulo(s). Pede perdão e acolhimento cristão para Onésimo."
+  },
+  {
+    "id": 312,
+    "fase": 312,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Filemom é classificado?",
+    "alternativas": [
+      "Cartas",
+      "Pentateuco",
+      "Evangelhos",
+      "Reis e Profetas"
+    ],
+    "correta": 0,
+    "referencia": "Filemom (Novo Testamento)",
+    "curiosidade": "Pede perdão e acolhimento cristão para Onésimo."
+  },
+  {
+    "id": 313,
+    "fase": 313,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Eu sou o bom pastor. O bom pastor dá a sua vida pelas ______. (Desafio #313)",
+    "alternativas": [
+      "cidades",
+      "árvores",
+      "leis",
+      "ovelhas"
+    ],
+    "correta": 3,
+    "referencia": "João 10:11",
+    "curiosidade": "Versículo registrado em João 10:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 314,
+    "fase": 314,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Tiago é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Reis e Profetas",
+      "Cartas",
+      "Pentateuco"
+    ],
+    "correta": 2,
+    "referencia": "Tiago (Novo Testamento)",
+    "curiosidade": "Ensina que a fé verdadeira se manifesta em obras."
+  },
+  {
+    "id": 315,
+    "fase": 315,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 João?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "1 João 1:1",
+    "curiosidade": "1 João possui 5 capítulo(s). Reafirma que Deus é amor e luz."
+  },
+  {
+    "id": 316,
+    "fase": 316,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 316]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 317,
+    "fase": 317,
+    "tipo": "quiz",
+    "categoria": "Apocalipse",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Apocalipse?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Apocalipse 1:1",
+    "curiosidade": "Apocalipse possui 22 capítulo(s). É o livro profético que encerra o Novo Testamento."
+  },
+  {
+    "id": 318,
+    "fase": 318,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Pois vocês são salvos pela ______, por meio da fé. (Desafio #318)",
+    "alternativas": [
+      "lei",
+      "fama",
+      "graça",
+      "força"
+    ],
+    "correta": 2,
+    "referencia": "Efésios 2:8",
+    "curiosidade": "Versículo registrado em Efésios 2:8, muito usado para edificação e memorização."
+  },
+  {
+    "id": 319,
+    "fase": 319,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Êxodo?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Êxodo 1:1",
+    "curiosidade": "Êxodo possui 40 capítulo(s). Relata a libertação de Israel do Egito e a entrega da Lei."
+  },
+  {
+    "id": 320,
+    "fase": 320,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Êxodo é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas",
+      "Reis e Profetas"
+    ],
+    "correta": 0,
+    "referencia": "Êxodo (Antigo Testamento)",
+    "curiosidade": "Relata a libertação de Israel do Egito e a entrega da Lei."
+  },
+  {
+    "id": 321,
+    "fase": 321,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Números?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Números 1:1",
+    "curiosidade": "Números possui 36 capítulo(s). Descreve os censos e a peregrinação pelo deserto."
+  },
+  {
+    "id": 322,
+    "fase": 322,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Números é classificado?",
+    "alternativas": [
+      "Cartas",
+      "Reis e Profetas",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 2,
+    "referencia": "Números (Antigo Testamento)",
+    "curiosidade": "Descreve os censos e a peregrinação pelo deserto."
+  },
+  {
+    "id": 323,
+    "fase": 323,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalipse",
+    "dificuldade": 1,
+    "pergunta": "Eis que estou à ______ e bato; se alguém ouvir a minha voz e abrir, entrarei. (Desafio #323)",
+    "alternativas": [
+      "praça",
+      "porta",
+      "janela",
+      "estrada"
+    ],
+    "correta": 1,
+    "referencia": "Apocalipse 3:20",
+    "curiosidade": "Versículo registrado em Apocalipse 3:20, muito usado para edificação e memorização."
+  },
+  {
+    "id": 324,
+    "fase": 324,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Josué é classificado?",
+    "alternativas": [
+      "Históricos",
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas"
+    ],
+    "correta": 0,
+    "referencia": "Josué (Antigo Testamento)",
+    "curiosidade": "Narra a conquista e a divisão da Terra Prometida."
+  },
+  {
+    "id": 325,
+    "fase": 325,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Rute?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Rute 1:1",
+    "curiosidade": "Rute possui 4 capítulo(s). Mostra a fidelidade de Rute e o resgate por Boaz."
+  },
+  {
+    "id": 326,
+    "fase": 326,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 326]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 327,
+    "fase": 327,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Neemias é classificado?",
+    "alternativas": [
+      "Cartas",
+      "Históricos",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "Neemias (Antigo Testamento)",
+    "curiosidade": "Descreve a reconstrução dos muros de Jerusalém."
+  },
+  {
+    "id": 328,
+    "fase": 328,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Porque o Senhor é bom, e eterna a sua ______. (Desafio #328)",
+    "alternativas": [
+      "misericórdia",
+      "ira",
+      "cidade",
+      "coroa"
+    ],
+    "correta": 0,
+    "referencia": "Salmos 100:5",
+    "curiosidade": "Versículo registrado em Salmos 100:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 329,
+    "fase": 329,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Reis?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "2 Reis 1:1",
+    "curiosidade": "2 Reis possui 25 capítulo(s). Narra os milagres de Eliseu e o exílio dos reinos."
+  },
+  {
+    "id": 330,
+    "fase": 330,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Esdras?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Esdras 1:1",
+    "curiosidade": "Esdras possui 10 capítulo(s). Relata o retorno do exílio e a reconstrução do Templo."
+  },
+  {
+    "id": 331,
+    "fase": 331,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Eclesiastes?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Eclesiastes 1:1",
+    "curiosidade": "Eclesiastes possui 12 capítulo(s). Reflete sobre o sentido da vida debaixo do sol."
+  },
+  {
+    "id": 332,
+    "fase": 332,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Ester?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Ester 1:1",
+    "curiosidade": "Ester possui 10 capítulo(s). Narra o livramento dos judeus na Pérsia."
+  },
+  {
+    "id": 333,
+    "fase": 333,
+    "tipo": "complete_versiculo",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Porque sou eu que conheço os planos que tenho para vocês, planos de fazê-los ______. (Desafio #333)",
+    "alternativas": [
+      "esquecer",
+      "temer",
+      "fugir",
+      "prosperar"
+    ],
+    "correta": 3,
+    "referencia": "Jeremias 29:11",
+    "curiosidade": "Versículo registrado em Jeremias 29:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 334,
+    "fase": 334,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Jó é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Cartas",
+      "Poéticos",
+      "Pentateuco"
+    ],
+    "correta": 2,
+    "referencia": "Jó (Antigo Testamento)",
+    "curiosidade": "Aborda a perseverança diante do sofrimento."
+  },
+  {
+    "id": 335,
+    "fase": 335,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jonas?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas possui 4 capítulo(s). Mostra a misericórdia de Deus alcançando a cidade de Nínive."
+  },
+  {
+    "id": 336,
+    "fase": 336,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 336]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 337,
+    "fase": 337,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Malaquias é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas",
+      "Reis e Profetas"
+    ],
+    "correta": 3,
+    "referencia": "Malaquias (Antigo Testamento)",
+    "curiosidade": "É o último livro do Antigo Testamento."
+  },
+  {
+    "id": 338,
+    "fase": 338,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "E eis que estou com vocês todos os ______, até o fim dos tempos. (Desafio #338)",
+    "alternativas": [
+      "sábados",
+      "anos",
+      "dias",
+      "meses"
+    ],
+    "correta": 2,
+    "referencia": "Mateus 28:20",
+    "curiosidade": "Versículo registrado em Mateus 28:20, muito usado para edificação e memorização."
+  },
+  {
+    "id": 339,
+    "fase": 339,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Daniel?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel possui 12 capítulo(s). Combina história na Babilônia com visões proféticas."
+  },
+  {
+    "id": 340,
+    "fase": 340,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Gálatas?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Gálatas 1:1",
+    "curiosidade": "Gálatas possui 6 capítulo(s). Destaca a liberdade cristã e o fruto do Espírito."
+  },
+  {
+    "id": 341,
+    "fase": 341,
+    "tipo": "quiz",
+    "categoria": "Atos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Atos dos Apóstolos?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Atos dos Apóstolos 1:1",
+    "curiosidade": "Atos dos Apóstolos possui 28 capítulo(s). Narra o nascimento da Igreja e as viagens missionárias."
+  },
+  {
+    "id": 342,
+    "fase": 342,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Mateus?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Mateus 1:1",
+    "curiosidade": "Mateus possui 28 capítulo(s). Apresenta Jesus como o Rei prometido e traz o Sermão do Monte."
+  },
+  {
+    "id": 343,
+    "fase": 343,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Porque vivemos por ______, e não pelo que vemos. (Desafio #343)",
+    "alternativas": [
+      "ouro",
+      "fé",
+      "sorte",
+      "força"
+    ],
+    "correta": 1,
+    "referencia": "2 Coríntios 5:7",
+    "curiosidade": "Versículo registrado em 2 Coríntios 5:7, muito usado para edificação e memorização."
+  },
+  {
+    "id": 344,
+    "fase": 344,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Marcos é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Pentateuco",
+      "Cartas",
+      "Reis e Profetas"
+    ],
+    "correta": 0,
+    "referencia": "Marcos (Novo Testamento)",
+    "curiosidade": "É o Evangelho mais curto e dinâmico, destacando as ações de Jesus."
+  },
+  {
+    "id": 345,
+    "fase": 345,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Pedro?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Pedro 1:1",
+    "curiosidade": "1 Pedro possui 5 capítulo(s). Fortalece cristãos que enfrentavam perseguição."
+  },
+  {
+    "id": 346,
+    "fase": 346,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 346]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 347,
+    "fase": 347,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Efésios é classificado?",
+    "alternativas": [
+      "Reis e Profetas",
+      "Cartas",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "Efésios (Novo Testamento)",
+    "curiosidade": "Apresenta a armadura de Deus e a unidade da Igreja."
+  },
+  {
+    "id": 348,
+    "fase": 348,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Lancem sobre ele toda a sua ______, porque ele tem cuidado de vocês. (Desafio #348)",
+    "alternativas": [
+      "ansiedade",
+      "vaidade",
+      "riqueza",
+      "culpa"
+    ],
+    "correta": 0,
+    "referencia": "1 Pedro 5:7",
+    "curiosidade": "Versículo registrado em 1 Pedro 5:7, muito usado para edificação e memorização."
+  },
+  {
+    "id": 349,
+    "fase": 349,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Coríntios?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "2 Coríntios 1:1",
+    "curiosidade": "2 Coríntios possui 13 capítulo(s). Mostra o coração pastoral de Paulo em meio às tribulações."
+  },
+  {
+    "id": 350,
+    "fase": 350,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Juízes?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Juízes 1:1",
+    "curiosidade": "Juízes possui 21 capítulo(s). Apresenta líderes como Débora, Gideão e Sansão."
+  },
+  {
+    "id": 351,
+    "fase": 351,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tito?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Tito 1:1",
+    "curiosidade": "Tito possui 3 capítulo(s). Orienta sobre boas obras e organização das igrejas em Creta."
+  },
+  {
+    "id": 352,
+    "fase": 352,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filipenses?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Filipenses 1:1",
+    "curiosidade": "Filipenses possui 4 capítulo(s). É conhecida como a carta da alegria."
+  },
+  {
+    "id": 353,
+    "fase": 353,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Deus é o nosso refúgio e fortaleza, ______ bem presente na angústia. (Desafio #353)",
+    "alternativas": [
+      "juiz",
+      "caminho",
+      "tesouro",
+      "socorro"
+    ],
+    "correta": 3,
+    "referencia": "Salmos 46:1",
+    "curiosidade": "Versículo registrado em Salmos 46:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 354,
+    "fase": 354,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Colossenses é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Reis e Profetas",
+      "Cartas",
+      "Pentateuco"
+    ],
+    "correta": 2,
+    "referencia": "Colossenses (Novo Testamento)",
+    "curiosidade": "Exalta a supremacia de Cristo sobre toda a criação."
+  },
+  {
+    "id": 355,
+    "fase": 355,
+    "tipo": "quiz",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Salmos?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Salmos possui 150 capítulo(s). É o maior livro da Bíblia em número de capítulos."
+  },
+  {
+    "id": 356,
+    "fase": 356,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 356]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 357,
+    "fase": 357,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de 1 João é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Reis e Profetas",
+      "Cartas"
+    ],
+    "correta": 3,
+    "referencia": "1 João (Novo Testamento)",
+    "curiosidade": "Reafirma que Deus é amor e luz."
+  },
+  {
+    "id": 358,
+    "fase": 358,
+    "tipo": "complete_versiculo",
+    "categoria": "Provérbios",
+    "dificuldade": 1,
+    "pergunta": "Torre forte é o nome do Senhor; para ela corre o ______ e está seguro. (Desafio #358)",
+    "alternativas": [
+      "forte",
+      "rei",
+      "justo",
+      "rico"
+    ],
+    "correta": 2,
+    "referencia": "Provérbios 18:10",
+    "curiosidade": "Versículo registrado em Provérbios 18:10, muito usado para edificação e memorização."
+  },
+  {
+    "id": 359,
+    "fase": 359,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tiago?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Tiago 1:1",
+    "curiosidade": "Tiago possui 5 capítulo(s). Ensina que a fé verdadeira se manifesta em obras."
+  },
+  {
+    "id": 360,
+    "fase": 360,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Lucas?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Lucas 1:1",
+    "curiosidade": "Lucas possui 24 capítulo(s). Escrito por um médico, destaca a compaixão de Jesus por todos."
+  },
+  {
+    "id": 361,
+    "fase": 361,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Levítico?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Levítico 1:1",
+    "curiosidade": "Levítico possui 27 capítulo(s). Traz orientações sobre santidade, ofertas e festas sagradas."
+  },
+  {
+    "id": 362,
+    "fase": 362,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Judas?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Judas 1:1",
+    "curiosidade": "Judas possui 1 capítulo(s). Exorta os fiéis a batalharem pela fé entregue aos santos."
+  },
+  {
+    "id": 363,
+    "fase": 363,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Peçam, e lhes será dado; busquem, e ______. (Desafio #363)",
+    "alternativas": [
+      "fugirão",
+      "encontrarão",
+      "descansarão",
+      "cantarão"
+    ],
+    "correta": 1,
+    "referencia": "Mateus 7:7",
+    "curiosidade": "Versículo registrado em Mateus 7:7, muito usado para edificação e memorização."
+  },
+  {
+    "id": 364,
+    "fase": 364,
+    "tipo": "quiz",
+    "categoria": "Apocalipse",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Apocalipse é classificado?",
+    "alternativas": [
+      "Apocalipse",
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas"
+    ],
+    "correta": 0,
+    "referencia": "Apocalipse (Novo Testamento)",
+    "curiosidade": "É o livro profético que encerra o Novo Testamento."
+  },
+  {
+    "id": 365,
+    "fase": 365,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Tessalonicenses?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Tessalonicenses 1:1",
+    "curiosidade": "1 Tessalonicenses possui 5 capítulo(s). Encoraja os cristãos sobre a volta de Jesus."
+  },
+  {
+    "id": 366,
+    "fase": 366,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 366]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 367,
+    "fase": 367,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Rute é classificado?",
+    "alternativas": [
+      "Cartas",
+      "Históricos",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "Rute (Antigo Testamento)",
+    "curiosidade": "Mostra a fidelidade de Rute e o resgate por Boaz."
+  },
+  {
+    "id": 368,
+    "fase": 368,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Sabemos que Deus age em todas as coisas para o ______ daqueles que o amam. (Desafio #368)",
+    "alternativas": [
+      "bem",
+      "medo",
+      "cansaço",
+      "silêncio"
+    ],
+    "correta": 0,
+    "referencia": "Romanos 8:28",
+    "curiosidade": "Versículo registrado em Romanos 8:28, muito usado para edificação e memorização."
+  },
+  {
+    "id": 369,
+    "fase": 369,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Josué?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Josué 1:1",
+    "curiosidade": "Josué possui 24 capítulo(s). Narra a conquista e a divisão da Terra Prometida."
+  },
+  {
+    "id": 370,
+    "fase": 370,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tiago?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Tiago 1:1",
+    "curiosidade": "Tiago possui 5 capítulo(s). Ensina que a fé verdadeira se manifesta em obras."
+  },
+  {
+    "id": 371,
+    "fase": 371,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Pedro?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "1 Pedro 1:1",
+    "curiosidade": "1 Pedro possui 5 capítulo(s). Fortalece cristãos que enfrentavam perseguição."
+  },
+  {
+    "id": 372,
+    "fase": 372,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Samuel?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel possui 31 capítulo(s). Relata a transição dos juízes para a monarquia com Saul e Davi."
+  },
+  {
+    "id": 373,
+    "fase": 373,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Vistam toda a ______ de Deus, para poderem ficar firmes contra as ciladas do diabo. (Desafio #373)",
+    "alternativas": [
+      "coroa",
+      "túnica",
+      "capa",
+      "armadura"
+    ],
+    "correta": 3,
+    "referencia": "Efésios 6:11",
+    "curiosidade": "Versículo registrado em Efésios 6:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 374,
+    "fase": 374,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Reis?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "1 Reis 1:1",
+    "curiosidade": "1 Reis possui 22 capítulo(s). Registra a construção do Templo por Salomão e o ministério de Elias."
+  },
+  {
+    "id": 375,
+    "fase": 375,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Gênesis?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Gênesis 1:1",
+    "curiosidade": "Gênesis possui 50 capítulo(s). Narra a criação do mundo, o dilúvio e os patriarcas."
+  },
+  {
+    "id": 376,
+    "fase": 376,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 376]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 377,
+    "fase": 377,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Levítico?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Levítico 1:1",
+    "curiosidade": "Levítico possui 27 capítulo(s). Traz orientações sobre santidade, ofertas e festas sagradas."
+  },
+  {
+    "id": 378,
+    "fase": 378,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Bem-aventurado o homem que não anda segundo o conselho dos ______. (Desafio #378)",
+    "alternativas": [
+      "sábios",
+      "escribas",
+      "ímpios",
+      "reis"
+    ],
+    "correta": 2,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Versículo registrado em Salmos 1:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 379,
+    "fase": 379,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jeremias?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Jeremias 1:1",
+    "curiosidade": "Jeremias possui 52 capítulo(s). Anunciou a Nova Aliança e o exílio na Babilônia."
+  },
+  {
+    "id": 380,
+    "fase": 380,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Josué?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Josué 1:1",
+    "curiosidade": "Josué possui 24 capítulo(s). Narra a conquista e a divisão da Terra Prometida."
+  },
+  {
+    "id": 381,
+    "fase": 381,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Juízes?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Juízes 1:1",
+    "curiosidade": "Juízes possui 21 capítulo(s). Apresenta líderes como Débora, Gideão e Sansão."
+  },
+  {
+    "id": 382,
+    "fase": 382,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Rute?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Rute 1:1",
+    "curiosidade": "Rute possui 4 capítulo(s). Mostra a fidelidade de Rute e o resgate por Boaz."
+  },
+  {
+    "id": 383,
+    "fase": 383,
+    "tipo": "complete_versiculo",
+    "categoria": "Provérbios",
+    "dificuldade": 1,
+    "pergunta": "Confia no Senhor de todo o teu ______, e não te estribes no teu próprio entendimento. (Desafio #383)",
+    "alternativas": [
+      "tempo",
+      "coração",
+      "braço",
+      "ouro"
+    ],
+    "correta": 1,
+    "referencia": "Provérbios 3:5",
+    "curiosidade": "Versículo registrado em Provérbios 3:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 384,
+    "fase": 384,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Coríntios?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "1 Coríntios 1:1",
+    "curiosidade": "1 Coríntios possui 16 capítulo(s). Orienta a igreja de Corinto sobre unidade, dons e amor."
+  },
+  {
+    "id": 385,
+    "fase": 385,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Reis?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Reis 1:1",
+    "curiosidade": "1 Reis possui 22 capítulo(s). Registra a construção do Templo por Salomão e o ministério de Elias."
+  },
+  {
+    "id": 386,
+    "fase": 386,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 386]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 387,
+    "fase": 387,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Esdras?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Esdras 1:1",
+    "curiosidade": "Esdras possui 10 capítulo(s). Relata o retorno do exílio e a reconstrução do Templo."
+  },
+  {
+    "id": 388,
+    "fase": 388,
+    "tipo": "complete_versiculo",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Seja forte e ______! Não se apavore, nem desanime. (Desafio #388)",
+    "alternativas": [
+      "corajoso",
+      "silencioso",
+      "veloz",
+      "rico"
+    ],
+    "correta": 0,
+    "referencia": "Josué 1:9",
+    "curiosidade": "Versículo registrado em Josué 1:9, muito usado para edificação e memorização."
+  },
+  {
+    "id": 389,
+    "fase": 389,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Hebreus?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Hebreus 1:1",
+    "curiosidade": "Hebreus possui 13 capítulo(s). Mostra a superioridade de Cristo sobre a antiga aliança."
+  },
+  {
+    "id": 390,
+    "fase": 390,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jó?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Jó 1:1",
+    "curiosidade": "Jó possui 42 capítulo(s). Aborda a perseverança diante do sofrimento."
+  },
+  {
+    "id": 391,
+    "fase": 391,
+    "tipo": "quiz",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Salmos?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Salmos possui 150 capítulo(s). É o maior livro da Bíblia em número de capítulos."
+  },
+  {
+    "id": 392,
+    "fase": 392,
+    "tipo": "quiz",
+    "categoria": "Provérbios",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Provérbios?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Provérbios 1:1",
+    "curiosidade": "Provérbios possui 31 capítulo(s). Reúne conselhos práticos de sabedoria para a vida diária."
+  },
+  {
+    "id": 393,
+    "fase": 393,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "E conhecerão a verdade, e a verdade os ______. (Desafio #393)",
+    "alternativas": [
+      "julgará",
+      "esconderá",
+      "calarão",
+      "libertará"
+    ],
+    "correta": 3,
+    "referencia": "João 8:32",
+    "curiosidade": "Versículo registrado em João 8:32, muito usado para edificação e memorização."
+  },
+  {
+    "id": 394,
+    "fase": 394,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Deuteronômio?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Deuteronômio 1:1",
+    "curiosidade": "Deuteronômio possui 34 capítulo(s). Contém os discursos finais de Moisés antes da entrada em Canaã."
+  },
+  {
+    "id": 395,
+    "fase": 395,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jeremias?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Jeremias 1:1",
+    "curiosidade": "Jeremias possui 52 capítulo(s). Anunciou a Nova Aliança e o exílio na Babilônia."
+  },
+  {
+    "id": 396,
+    "fase": 396,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 396]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 397,
+    "fase": 397,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jonas?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas possui 4 capítulo(s). Mostra a misericórdia de Deus alcançando a cidade de Nínive."
+  },
+  {
+    "id": 398,
+    "fase": 398,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Mas o fruto do Espírito é amor, alegria, paz, paciência, amabilidade, bondade e ______. (Desafio #398)",
+    "alternativas": [
+      "pressa",
+      "riqueza",
+      "fidelidade",
+      "orgulho"
+    ],
+    "correta": 2,
+    "referencia": "Gálatas 5:22",
+    "curiosidade": "Versículo registrado em Gálatas 5:22, muito usado para edificação e memorização."
+  },
+  {
+    "id": 399,
+    "fase": 399,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Mateus?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Mateus 1:1",
+    "curiosidade": "Mateus possui 28 capítulo(s). Apresenta Jesus como o Rei prometido e traz o Sermão do Monte."
+  },
+  {
+    "id": 400,
+    "fase": 400,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Marcos?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Marcos 1:1",
+    "curiosidade": "Marcos possui 16 capítulo(s). É o Evangelho mais curto e dinâmico, destacando as ações de Jesus."
+  },
+  {
+    "id": 401,
+    "fase": 401,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Lucas?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Lucas 1:1",
+    "curiosidade": "Lucas possui 24 capítulo(s). Escrito por um médico, destaca a compaixão de Jesus por todos."
+  },
+  {
+    "id": 402,
+    "fase": 402,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de João?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "João 1:1",
+    "curiosidade": "João possui 21 capítulo(s). Enfatiza a divindade de Jesus e seus sete sinais."
+  },
+  {
+    "id": 403,
+    "fase": 403,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Quem não ama não conhece a Deus, porque Deus é ______. (Desafio #403)",
+    "alternativas": [
+      "silêncio",
+      "amor",
+      "rigor",
+      "medo"
+    ],
+    "correta": 1,
+    "referencia": "1 João 4:8",
+    "curiosidade": "Versículo registrado em 1 João 4:8, muito usado para edificação e memorização."
+  },
+  {
+    "id": 404,
+    "fase": 404,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Romanos?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Romanos 1:1",
+    "curiosidade": "Romanos possui 16 capítulo(s). Explica profundamente a justificação pela fé."
+  },
+  {
+    "id": 405,
+    "fase": 405,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Coríntios?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Coríntios 1:1",
+    "curiosidade": "1 Coríntios possui 16 capítulo(s). Orienta a igreja de Corinto sobre unidade, dons e amor."
+  },
+  {
+    "id": 406,
+    "fase": 406,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 406]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 407,
+    "fase": 407,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Gálatas?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Gálatas 1:1",
+    "curiosidade": "Gálatas possui 6 capítulo(s). Destaca a liberdade cristã e o fruto do Espírito."
+  },
+  {
+    "id": 408,
+    "fase": 408,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 3,
+    "pergunta": "Aquele que habita no esconderijo do Altíssimo, à ______ do Onipotente descansará. (Desafio #408)",
+    "alternativas": [
+      "sombra",
+      "porta",
+      "mesa",
+      "frente"
+    ],
+    "correta": 0,
+    "referencia": "Salmos 91:1",
+    "curiosidade": "Versículo registrado em Salmos 91:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 409,
+    "fase": 409,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filipenses?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Filipenses 1:1",
+    "curiosidade": "Filipenses possui 4 capítulo(s). É conhecida como a carta da alegria."
+  },
+  {
+    "id": 410,
+    "fase": 410,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Colossenses?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Colossenses 1:1",
+    "curiosidade": "Colossenses possui 4 capítulo(s). Exalta a supremacia de Cristo sobre toda a criação."
+  },
+  {
+    "id": 411,
+    "fase": 411,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Tessalonicenses?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "1 Tessalonicenses 1:1",
+    "curiosidade": "1 Tessalonicenses possui 5 capítulo(s). Encoraja os cristãos sobre a volta de Jesus."
+  },
+  {
+    "id": 412,
+    "fase": 412,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Timóteo?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "1 Timóteo 1:1",
+    "curiosidade": "1 Timóteo possui 6 capítulo(s). Traz conselhos práticos para liderança na igreja."
+  },
+  {
+    "id": 413,
+    "fase": 413,
+    "tipo": "complete_versiculo",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Não temas, porque eu sou contigo; não te assombres, porque eu sou teu ______. (Desafio #413)",
+    "alternativas": [
+      "irmão",
+      "servo",
+      "profeta",
+      "Deus"
+    ],
+    "correta": 3,
+    "referencia": "Isaías 41:10",
+    "curiosidade": "Versículo registrado em Isaías 41:10, muito usado para edificação e memorização."
+  },
+  {
+    "id": 414,
+    "fase": 414,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filemom?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Filemom 1:1",
+    "curiosidade": "Filemom possui 1 capítulo(s). Pede perdão e acolhimento cristão para Onésimo."
+  },
+  {
+    "id": 415,
+    "fase": 415,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Hebreus?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Hebreus 1:1",
+    "curiosidade": "Hebreus possui 13 capítulo(s). Mostra a superioridade de Cristo sobre a antiga aliança."
+  },
+  {
+    "id": 416,
+    "fase": 416,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 416]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 417,
+    "fase": 417,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Pedro?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Pedro 1:1",
+    "curiosidade": "1 Pedro possui 5 capítulo(s). Fortalece cristãos que enfrentavam perseguição."
+  },
+  {
+    "id": 418,
+    "fase": 418,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Venham a mim, todos os que estão cansados e sobrecarregados, e eu lhes darei ______. (Desafio #418)",
+    "alternativas": [
+      "fama",
+      "poder",
+      "descanso",
+      "ouro"
+    ],
+    "correta": 2,
+    "referencia": "Mateus 11:28",
+    "curiosidade": "Versículo registrado em Mateus 11:28, muito usado para edificação e memorização."
+  },
+  {
+    "id": 419,
+    "fase": 419,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Judas?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Judas 1:1",
+    "curiosidade": "Judas possui 1 capítulo(s). Exorta os fiéis a batalharem pela fé entregue aos santos."
+  },
+  {
+    "id": 420,
+    "fase": 420,
+    "tipo": "quiz",
+    "categoria": "Apocalipse",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Apocalipse?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Apocalipse 1:1",
+    "curiosidade": "Apocalipse possui 22 capítulo(s). É o livro profético que encerra o Novo Testamento."
+  },
+  {
+    "id": 421,
+    "fase": 421,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Gênesis?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Gênesis 1:1",
+    "curiosidade": "Gênesis possui 50 capítulo(s). Narra a criação do mundo, o dilúvio e os patriarcas."
+  },
+  {
+    "id": 422,
+    "fase": 422,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Êxodo?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Êxodo 1:1",
+    "curiosidade": "Êxodo possui 40 capítulo(s). Relata a libertação de Israel do Egito e a entrega da Lei."
+  },
+  {
+    "id": 423,
+    "fase": 423,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Não se amoldem ao padrão deste mundo, mas transformem-se pela renovação da sua ______. (Desafio #423)",
+    "alternativas": [
+      "voz",
+      "mente",
+      "casa",
+      "roupa"
+    ],
+    "correta": 1,
+    "referencia": "Romanos 12:2",
+    "curiosidade": "Versículo registrado em Romanos 12:2, muito usado para edificação e memorização."
+  },
+  {
+    "id": 424,
+    "fase": 424,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Números?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Números 1:1",
+    "curiosidade": "Números possui 36 capítulo(s). Descreve os censos e a peregrinação pelo deserto."
+  },
+  {
+    "id": 425,
+    "fase": 425,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Deuteronômio?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Deuteronômio 1:1",
+    "curiosidade": "Deuteronômio possui 34 capítulo(s). Contém os discursos finais de Moisés antes da entrada em Canaã."
+  },
+  {
+    "id": 426,
+    "fase": 426,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 426]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 427,
+    "fase": 427,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Juízes?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Juízes 1:1",
+    "curiosidade": "Juízes possui 21 capítulo(s). Apresenta líderes como Débora, Gideão e Sansão."
+  },
+  {
+    "id": 428,
+    "fase": 428,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Se algum de vocês tem falta de ______, peça-a a Deus, que a todos dá livremente. (Desafio #428)",
+    "alternativas": [
+      "sabedoria",
+      "riqueza",
+      "terra",
+      "fama"
+    ],
+    "correta": 0,
+    "referencia": "Tiago 1:5",
+    "curiosidade": "Versículo registrado em Tiago 1:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 429,
+    "fase": 429,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Samuel?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel possui 31 capítulo(s). Relata a transição dos juízes para a monarquia com Saul e Davi."
+  },
+  {
+    "id": 430,
+    "fase": 430,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Samuel?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel possui 24 capítulo(s). Narra o reinado de Davi sobre todo o Israel."
+  },
+  {
+    "id": 431,
+    "fase": 431,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Reis?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "1 Reis 1:1",
+    "curiosidade": "1 Reis possui 22 capítulo(s). Registra a construção do Templo por Salomão e o ministério de Elias."
+  },
+  {
+    "id": 432,
+    "fase": 432,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Reis?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "2 Reis 1:1",
+    "curiosidade": "2 Reis possui 25 capítulo(s). Narra os milagres de Eliseu e o exílio dos reinos."
+  },
+  {
+    "id": 433,
+    "fase": 433,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "O Senhor é a minha luz e a minha ______; a quem temerei? (Desafio #433)",
+    "alternativas": [
+      "coroa",
+      "riqueza",
+      "espada",
+      "salvação"
+    ],
+    "correta": 3,
+    "referencia": "Salmos 27:1",
+    "curiosidade": "Versículo registrado em Salmos 27:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 434,
+    "fase": 434,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Neemias?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Neemias 1:1",
+    "curiosidade": "Neemias possui 13 capítulo(s). Descreve a reconstrução dos muros de Jerusalém."
+  },
+  {
+    "id": 435,
+    "fase": 435,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Ester?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Ester 1:1",
+    "curiosidade": "Ester possui 10 capítulo(s). Narra o livramento dos judeus na Pérsia."
+  },
+  {
+    "id": 436,
+    "fase": 436,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 436]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 437,
+    "fase": 437,
+    "tipo": "quiz",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Salmos?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Salmos possui 150 capítulo(s). É o maior livro da Bíblia em número de capítulos."
+  },
+  {
+    "id": 438,
+    "fase": 438,
+    "tipo": "complete_versiculo",
+    "categoria": "Provérbios",
+    "dificuldade": 2,
+    "pergunta": "Consagra ao Senhor tudo o que você faz, e os seus ______ serão bem-sucedidos. (Desafio #438)",
+    "alternativas": [
+      "sonhos",
+      "bens",
+      "planos",
+      "inimigos"
+    ],
+    "correta": 2,
+    "referencia": "Provérbios 16:3",
+    "curiosidade": "Versículo registrado em Provérbios 16:3, muito usado para edificação e memorização."
+  },
+  {
+    "id": 439,
+    "fase": 439,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Eclesiastes?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Eclesiastes 1:1",
+    "curiosidade": "Eclesiastes possui 12 capítulo(s). Reflete sobre o sentido da vida debaixo do sol."
+  },
+  {
+    "id": 440,
+    "fase": 440,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Isaías?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Isaías 1:1",
+    "curiosidade": "Isaías possui 66 capítulo(s). Contém muitas profecias messiânicas cumpridas em Jesus."
+  },
+  {
+    "id": 441,
+    "fase": 441,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jeremias?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Jeremias 1:1",
+    "curiosidade": "Jeremias possui 52 capítulo(s). Anunciou a Nova Aliança e o exílio na Babilônia."
+  },
+  {
+    "id": 442,
+    "fase": 442,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Daniel?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel possui 12 capítulo(s). Combina história na Babilônia com visões proféticas."
+  },
+  {
+    "id": 443,
+    "fase": 443,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Bem-aventurados os pacificadores, pois serão chamados ______ de Deus. (Desafio #443)",
+    "alternativas": [
+      "mestres",
+      "filhos",
+      "juízes",
+      "anjos"
+    ],
+    "correta": 1,
+    "referencia": "Mateus 5:9",
+    "curiosidade": "Versículo registrado em Mateus 5:9, muito usado para edificação e memorização."
+  },
+  {
+    "id": 444,
+    "fase": 444,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Malaquias?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Malaquias 1:1",
+    "curiosidade": "Malaquias possui 4 capítulo(s). É o último livro do Antigo Testamento."
+  },
+  {
+    "id": 445,
+    "fase": 445,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Mateus?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Mateus 1:1",
+    "curiosidade": "Mateus possui 28 capítulo(s). Apresenta Jesus como o Rei prometido e traz o Sermão do Monte."
+  },
+  {
+    "id": 446,
+    "fase": 446,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 446]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 447,
+    "fase": 447,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Lucas?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Lucas 1:1",
+    "curiosidade": "Lucas possui 24 capítulo(s). Escrito por um médico, destaca a compaixão de Jesus por todos."
+  },
+  {
+    "id": 448,
+    "fase": 448,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Eu sou o bom pastor. O bom pastor dá a sua vida pelas ______. (Desafio #448)",
+    "alternativas": [
+      "ovelhas",
+      "cidades",
+      "árvores",
+      "leis"
+    ],
+    "correta": 0,
+    "referencia": "João 10:11",
+    "curiosidade": "Versículo registrado em João 10:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 449,
+    "fase": 449,
+    "tipo": "quiz",
+    "categoria": "Atos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Atos dos Apóstolos?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Atos dos Apóstolos 1:1",
+    "curiosidade": "Atos dos Apóstolos possui 28 capítulo(s). Narra o nascimento da Igreja e as viagens missionárias."
+  },
+  {
+    "id": 450,
+    "fase": 450,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Romanos?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Romanos 1:1",
+    "curiosidade": "Romanos possui 16 capítulo(s). Explica profundamente a justificação pela fé."
+  },
+  {
+    "id": 451,
+    "fase": 451,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Coríntios?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "1 Coríntios 1:1",
+    "curiosidade": "1 Coríntios possui 16 capítulo(s). Orienta a igreja de Corinto sobre unidade, dons e amor."
+  },
+  {
+    "id": 452,
+    "fase": 452,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Coríntios?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "2 Coríntios 1:1",
+    "curiosidade": "2 Coríntios possui 13 capítulo(s). Mostra o coração pastoral de Paulo em meio às tribulações."
+  },
+  {
+    "id": 453,
+    "fase": 453,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Pois vocês são salvos pela ______, por meio da fé. (Desafio #453)",
+    "alternativas": [
+      "força",
+      "lei",
+      "fama",
+      "graça"
+    ],
+    "correta": 3,
+    "referencia": "Efésios 2:8",
+    "curiosidade": "Versículo registrado em Efésios 2:8, muito usado para edificação e memorização."
+  },
+  {
+    "id": 454,
+    "fase": 454,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Efésios?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Efésios 1:1",
+    "curiosidade": "Efésios possui 6 capítulo(s). Apresenta a armadura de Deus e a unidade da Igreja."
+  },
+  {
+    "id": 455,
+    "fase": 455,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filipenses?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Filipenses 1:1",
+    "curiosidade": "Filipenses possui 4 capítulo(s). É conhecida como a carta da alegria."
+  },
+  {
+    "id": 456,
+    "fase": 456,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 456]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 457,
+    "fase": 457,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Tessalonicenses?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Tessalonicenses 1:1",
+    "curiosidade": "1 Tessalonicenses possui 5 capítulo(s). Encoraja os cristãos sobre a volta de Jesus."
+  },
+  {
+    "id": 458,
+    "fase": 458,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalipse",
+    "dificuldade": 2,
+    "pergunta": "Eis que estou à ______ e bato; se alguém ouvir a minha voz e abrir, entrarei. (Desafio #458)",
+    "alternativas": [
+      "estrada",
+      "praça",
+      "porta",
+      "janela"
+    ],
+    "correta": 2,
+    "referencia": "Apocalipse 3:20",
+    "curiosidade": "Versículo registrado em Apocalipse 3:20, muito usado para edificação e memorização."
+  },
+  {
+    "id": 459,
+    "fase": 459,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tito?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Tito 1:1",
+    "curiosidade": "Tito possui 3 capítulo(s). Orienta sobre boas obras e organização das igrejas em Creta."
+  },
+  {
+    "id": 460,
+    "fase": 460,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filemom?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Filemom 1:1",
+    "curiosidade": "Filemom possui 1 capítulo(s). Pede perdão e acolhimento cristão para Onésimo."
+  },
+  {
+    "id": 461,
+    "fase": 461,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Hebreus?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Hebreus 1:1",
+    "curiosidade": "Hebreus possui 13 capítulo(s). Mostra a superioridade de Cristo sobre a antiga aliança."
+  },
+  {
+    "id": 462,
+    "fase": 462,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tiago?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Tiago 1:1",
+    "curiosidade": "Tiago possui 5 capítulo(s). Ensina que a fé verdadeira se manifesta em obras."
+  },
+  {
+    "id": 463,
+    "fase": 463,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Porque o Senhor é bom, e eterna a sua ______. (Desafio #463)",
+    "alternativas": [
+      "coroa",
+      "misericórdia",
+      "ira",
+      "cidade"
+    ],
+    "correta": 1,
+    "referencia": "Salmos 100:5",
+    "curiosidade": "Versículo registrado em Salmos 100:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 464,
+    "fase": 464,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 João?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "1 João 1:1",
+    "curiosidade": "1 João possui 5 capítulo(s). Reafirma que Deus é amor e luz."
+  },
+  {
+    "id": 465,
+    "fase": 465,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Judas?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Judas 1:1",
+    "curiosidade": "Judas possui 1 capítulo(s). Exorta os fiéis a batalharem pela fé entregue aos santos."
+  },
+  {
+    "id": 466,
+    "fase": 466,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 466]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 467,
+    "fase": 467,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Gênesis?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Gênesis 1:1",
+    "curiosidade": "Gênesis possui 50 capítulo(s). Narra a criação do mundo, o dilúvio e os patriarcas."
+  },
+  {
+    "id": 468,
+    "fase": 468,
+    "tipo": "complete_versiculo",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Porque sou eu que conheço os planos que tenho para vocês, planos de fazê-los ______. (Desafio #468)",
+    "alternativas": [
+      "prosperar",
+      "esquecer",
+      "temer",
+      "fugir"
+    ],
+    "correta": 0,
+    "referencia": "Jeremias 29:11",
+    "curiosidade": "Versículo registrado em Jeremias 29:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 469,
+    "fase": 469,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Levítico?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Levítico 1:1",
+    "curiosidade": "Levítico possui 27 capítulo(s). Traz orientações sobre santidade, ofertas e festas sagradas."
+  },
+  {
+    "id": 470,
+    "fase": 470,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Números?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Números 1:1",
+    "curiosidade": "Números possui 36 capítulo(s). Descreve os censos e a peregrinação pelo deserto."
+  },
+  {
+    "id": 471,
+    "fase": 471,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Deuteronômio?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Deuteronômio 1:1",
+    "curiosidade": "Deuteronômio possui 34 capítulo(s). Contém os discursos finais de Moisés antes da entrada em Canaã."
+  },
+  {
+    "id": 472,
+    "fase": 472,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Josué?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Josué 1:1",
+    "curiosidade": "Josué possui 24 capítulo(s). Narra a conquista e a divisão da Terra Prometida."
+  },
+  {
+    "id": 473,
+    "fase": 473,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "E eis que estou com vocês todos os ______, até o fim dos tempos. (Desafio #473)",
+    "alternativas": [
+      "meses",
+      "sábados",
+      "anos",
+      "dias"
+    ],
+    "correta": 3,
+    "referencia": "Mateus 28:20",
+    "curiosidade": "Versículo registrado em Mateus 28:20, muito usado para edificação e memorização."
+  },
+  {
+    "id": 474,
+    "fase": 474,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Rute?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Rute 1:1",
+    "curiosidade": "Rute possui 4 capítulo(s). Mostra a fidelidade de Rute e o resgate por Boaz."
+  },
+  {
+    "id": 475,
+    "fase": 475,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Samuel?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel possui 31 capítulo(s). Relata a transição dos juízes para a monarquia com Saul e Davi."
+  },
+  {
+    "id": 476,
+    "fase": 476,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 476]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 477,
+    "fase": 477,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Reis?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Reis 1:1",
+    "curiosidade": "1 Reis possui 22 capítulo(s). Registra a construção do Templo por Salomão e o ministério de Elias."
+  },
+  {
+    "id": 478,
+    "fase": 478,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Porque vivemos por ______, e não pelo que vemos. (Desafio #478)",
+    "alternativas": [
+      "força",
+      "ouro",
+      "fé",
+      "sorte"
+    ],
+    "correta": 2,
+    "referencia": "2 Coríntios 5:7",
+    "curiosidade": "Versículo registrado em 2 Coríntios 5:7, muito usado para edificação e memorização."
+  },
+  {
+    "id": 479,
+    "fase": 479,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Esdras?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Esdras 1:1",
+    "curiosidade": "Esdras possui 10 capítulo(s). Relata o retorno do exílio e a reconstrução do Templo."
+  },
+  {
+    "id": 480,
+    "fase": 480,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Neemias?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Neemias 1:1",
+    "curiosidade": "Neemias possui 13 capítulo(s). Descreve a reconstrução dos muros de Jerusalém."
+  },
+  {
+    "id": 481,
+    "fase": 481,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Ester?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Ester 1:1",
+    "curiosidade": "Ester possui 10 capítulo(s). Narra o livramento dos judeus na Pérsia."
+  },
+  {
+    "id": 482,
+    "fase": 482,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jó?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Jó 1:1",
+    "curiosidade": "Jó possui 42 capítulo(s). Aborda a perseverança diante do sofrimento."
+  },
+  {
+    "id": 483,
+    "fase": 483,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Lancem sobre ele toda a sua ______, porque ele tem cuidado de vocês. (Desafio #483)",
+    "alternativas": [
+      "culpa",
+      "ansiedade",
+      "vaidade",
+      "riqueza"
+    ],
+    "correta": 1,
+    "referencia": "1 Pedro 5:7",
+    "curiosidade": "Versículo registrado em 1 Pedro 5:7, muito usado para edificação e memorização."
+  },
+  {
+    "id": 484,
+    "fase": 484,
+    "tipo": "quiz",
+    "categoria": "Provérbios",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Provérbios?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Provérbios 1:1",
+    "curiosidade": "Provérbios possui 31 capítulo(s). Reúne conselhos práticos de sabedoria para a vida diária."
+  },
+  {
+    "id": 485,
+    "fase": 485,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Eclesiastes?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Eclesiastes 1:1",
+    "curiosidade": "Eclesiastes possui 12 capítulo(s). Reflete sobre o sentido da vida debaixo do sol."
+  },
+  {
+    "id": 486,
+    "fase": 486,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 486]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 487,
+    "fase": 487,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jeremias?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Jeremias 1:1",
+    "curiosidade": "Jeremias possui 52 capítulo(s). Anunciou a Nova Aliança e o exílio na Babilônia."
+  },
+  {
+    "id": 488,
+    "fase": 488,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 3,
+    "pergunta": "Deus é o nosso refúgio e fortaleza, ______ bem presente na angústia. (Desafio #488)",
+    "alternativas": [
+      "socorro",
+      "juiz",
+      "caminho",
+      "tesouro"
+    ],
+    "correta": 0,
+    "referencia": "Salmos 46:1",
+    "curiosidade": "Versículo registrado em Salmos 46:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 489,
+    "fase": 489,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jonas?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas possui 4 capítulo(s). Mostra a misericórdia de Deus alcançando a cidade de Nínive."
+  },
+  {
+    "id": 490,
+    "fase": 490,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Malaquias?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Malaquias 1:1",
+    "curiosidade": "Malaquias possui 4 capítulo(s). É o último livro do Antigo Testamento."
+  },
+  {
+    "id": 491,
+    "fase": 491,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Mateus?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Mateus 1:1",
+    "curiosidade": "Mateus possui 28 capítulo(s). Apresenta Jesus como o Rei prometido e traz o Sermão do Monte."
+  },
+  {
+    "id": 492,
+    "fase": 492,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Marcos?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Marcos 1:1",
+    "curiosidade": "Marcos possui 16 capítulo(s). É o Evangelho mais curto e dinâmico, destacando as ações de Jesus."
+  },
+  {
+    "id": 493,
+    "fase": 493,
+    "tipo": "complete_versiculo",
+    "categoria": "Provérbios",
+    "dificuldade": 2,
+    "pergunta": "Torre forte é o nome do Senhor; para ela corre o ______ e está seguro. (Desafio #493)",
+    "alternativas": [
+      "rico",
+      "forte",
+      "rei",
+      "justo"
+    ],
+    "correta": 3,
+    "referencia": "Provérbios 18:10",
+    "curiosidade": "Versículo registrado em Provérbios 18:10, muito usado para edificação e memorização."
+  },
+  {
+    "id": 494,
+    "fase": 494,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de João?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "João 1:1",
+    "curiosidade": "João possui 21 capítulo(s). Enfatiza a divindade de Jesus e seus sete sinais."
+  },
+  {
+    "id": 495,
+    "fase": 495,
+    "tipo": "quiz",
+    "categoria": "Atos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Atos dos Apóstolos?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Atos dos Apóstolos 1:1",
+    "curiosidade": "Atos dos Apóstolos possui 28 capítulo(s). Narra o nascimento da Igreja e as viagens missionárias."
+  },
+  {
+    "id": 496,
+    "fase": 496,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 496]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 497,
+    "fase": 497,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Coríntios?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Coríntios 1:1",
+    "curiosidade": "1 Coríntios possui 16 capítulo(s). Orienta a igreja de Corinto sobre unidade, dons e amor."
+  },
+  {
+    "id": 498,
+    "fase": 498,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Peçam, e lhes será dado; busquem, e ______. (Desafio #498)",
+    "alternativas": [
+      "cantarão",
+      "fugirão",
+      "encontrarão",
+      "descansarão"
+    ],
+    "correta": 2,
+    "referencia": "Mateus 7:7",
+    "curiosidade": "Versículo registrado em Mateus 7:7, muito usado para edificação e memorização."
+  },
+  {
+    "id": 499,
+    "fase": 499,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Gálatas?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Gálatas 1:1",
+    "curiosidade": "Gálatas possui 6 capítulo(s). Destaca a liberdade cristã e o fruto do Espírito."
+  },
+  {
+    "id": 500,
+    "fase": 500,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Efésios?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Efésios 1:1",
+    "curiosidade": "Efésios possui 6 capítulo(s). Apresenta a armadura de Deus e a unidade da Igreja."
+  },
+  {
+    "id": 501,
+    "fase": 501,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filipenses?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Filipenses 1:1",
+    "curiosidade": "Filipenses possui 4 capítulo(s). É conhecida como a carta da alegria."
+  },
+  {
+    "id": 502,
+    "fase": 502,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Colossenses?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Colossenses 1:1",
+    "curiosidade": "Colossenses possui 4 capítulo(s). Exalta a supremacia de Cristo sobre toda a criação."
+  },
+  {
+    "id": 503,
+    "fase": 503,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Sabemos que Deus age em todas as coisas para o ______ daqueles que o amam. (Desafio #503)",
+    "alternativas": [
+      "silêncio",
+      "bem",
+      "medo",
+      "cansaço"
+    ],
+    "correta": 1,
+    "referencia": "Romanos 8:28",
+    "curiosidade": "Versículo registrado em Romanos 8:28, muito usado para edificação e memorização."
+  },
+  {
+    "id": 504,
+    "fase": 504,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Timóteo?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "1 Timóteo 1:1",
+    "curiosidade": "1 Timóteo possui 6 capítulo(s). Traz conselhos práticos para liderança na igreja."
+  },
+  {
+    "id": 505,
+    "fase": 505,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tito?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Tito 1:1",
+    "curiosidade": "Tito possui 3 capítulo(s). Orienta sobre boas obras e organização das igrejas em Creta."
+  },
+  {
+    "id": 506,
+    "fase": 506,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 506]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 507,
+    "fase": 507,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Hebreus?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Hebreus 1:1",
+    "curiosidade": "Hebreus possui 13 capítulo(s). Mostra a superioridade de Cristo sobre a antiga aliança."
+  },
+  {
+    "id": 508,
+    "fase": 508,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Vistam toda a ______ de Deus, para poderem ficar firmes contra as ciladas do diabo. (Desafio #508)",
+    "alternativas": [
+      "armadura",
+      "coroa",
+      "túnica",
+      "capa"
+    ],
+    "correta": 0,
+    "referencia": "Efésios 6:11",
+    "curiosidade": "Versículo registrado em Efésios 6:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 509,
+    "fase": 509,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Pedro?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Pedro 1:1",
+    "curiosidade": "1 Pedro possui 5 capítulo(s). Fortalece cristãos que enfrentavam perseguição."
+  },
+  {
+    "id": 510,
+    "fase": 510,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 João?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "1 João 1:1",
+    "curiosidade": "1 João possui 5 capítulo(s). Reafirma que Deus é amor e luz."
+  },
+  {
+    "id": 511,
+    "fase": 511,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Judas?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Judas 1:1",
+    "curiosidade": "Judas possui 1 capítulo(s). Exorta os fiéis a batalharem pela fé entregue aos santos."
+  },
+  {
+    "id": 512,
+    "fase": 512,
+    "tipo": "quiz",
+    "categoria": "Apocalipse",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Apocalipse?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Apocalipse 1:1",
+    "curiosidade": "Apocalipse possui 22 capítulo(s). É o livro profético que encerra o Novo Testamento."
+  },
+  {
+    "id": 513,
+    "fase": 513,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Bem-aventurado o homem que não anda segundo o conselho dos ______. (Desafio #513)",
+    "alternativas": [
+      "reis",
+      "sábios",
+      "escribas",
+      "ímpios"
+    ],
+    "correta": 3,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Versículo registrado em Salmos 1:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 514,
+    "fase": 514,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Êxodo?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Êxodo 1:1",
+    "curiosidade": "Êxodo possui 40 capítulo(s). Relata a libertação de Israel do Egito e a entrega da Lei."
+  },
+  {
+    "id": 515,
+    "fase": 515,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Levítico?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Levítico 1:1",
+    "curiosidade": "Levítico possui 27 capítulo(s). Traz orientações sobre santidade, ofertas e festas sagradas."
+  },
+  {
+    "id": 516,
+    "fase": 516,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 516]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 517,
+    "fase": 517,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Deuteronômio?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Deuteronômio 1:1",
+    "curiosidade": "Deuteronômio possui 34 capítulo(s). Contém os discursos finais de Moisés antes da entrada em Canaã."
+  },
+  {
+    "id": 518,
+    "fase": 518,
+    "tipo": "complete_versiculo",
+    "categoria": "Provérbios",
+    "dificuldade": 2,
+    "pergunta": "Confia no Senhor de todo o teu ______, e não te estribes no teu próprio entendimento. (Desafio #518)",
+    "alternativas": [
+      "ouro",
+      "tempo",
+      "coração",
+      "braço"
+    ],
+    "correta": 2,
+    "referencia": "Provérbios 3:5",
+    "curiosidade": "Versículo registrado em Provérbios 3:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 519,
+    "fase": 519,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Juízes?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Juízes 1:1",
+    "curiosidade": "Juízes possui 21 capítulo(s). Apresenta líderes como Débora, Gideão e Sansão."
+  },
+  {
+    "id": 520,
+    "fase": 520,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Rute?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Rute 1:1",
+    "curiosidade": "Rute possui 4 capítulo(s). Mostra a fidelidade de Rute e o resgate por Boaz."
+  },
+  {
+    "id": 521,
+    "fase": 521,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Samuel?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel possui 31 capítulo(s). Relata a transição dos juízes para a monarquia com Saul e Davi."
+  },
+  {
+    "id": 522,
+    "fase": 522,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Samuel?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel possui 24 capítulo(s). Narra o reinado de Davi sobre todo o Israel."
+  },
+  {
+    "id": 523,
+    "fase": 523,
+    "tipo": "complete_versiculo",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Seja forte e ______! Não se apavore, nem desanime. (Desafio #523)",
+    "alternativas": [
+      "rico",
+      "corajoso",
+      "silencioso",
+      "veloz"
+    ],
+    "correta": 1,
+    "referencia": "Josué 1:9",
+    "curiosidade": "Versículo registrado em Josué 1:9, muito usado para edificação e memorização."
+  },
+  {
+    "id": 524,
+    "fase": 524,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Reis?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "2 Reis 1:1",
+    "curiosidade": "2 Reis possui 25 capítulo(s). Narra os milagres de Eliseu e o exílio dos reinos."
+  },
+  {
+    "id": 525,
+    "fase": 525,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Esdras?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Esdras 1:1",
+    "curiosidade": "Esdras possui 10 capítulo(s). Relata o retorno do exílio e a reconstrução do Templo."
+  },
+  {
+    "id": 526,
+    "fase": 526,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 526]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 527,
+    "fase": 527,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Ester?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Ester 1:1",
+    "curiosidade": "Ester possui 10 capítulo(s). Narra o livramento dos judeus na Pérsia."
+  },
+  {
+    "id": 528,
+    "fase": 528,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "E conhecerão a verdade, e a verdade os ______. (Desafio #528)",
+    "alternativas": [
+      "libertará",
+      "julgará",
+      "esconderá",
+      "calarão"
+    ],
+    "correta": 0,
+    "referencia": "João 8:32",
+    "curiosidade": "Versículo registrado em João 8:32, muito usado para edificação e memorização."
+  },
+  {
+    "id": 529,
+    "fase": 529,
+    "tipo": "quiz",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Salmos?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Salmos possui 150 capítulo(s). É o maior livro da Bíblia em número de capítulos."
+  },
+  {
+    "id": 530,
+    "fase": 530,
+    "tipo": "quiz",
+    "categoria": "Provérbios",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Provérbios?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Provérbios 1:1",
+    "curiosidade": "Provérbios possui 31 capítulo(s). Reúne conselhos práticos de sabedoria para a vida diária."
+  },
+  {
+    "id": 531,
+    "fase": 531,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Eclesiastes?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Eclesiastes 1:1",
+    "curiosidade": "Eclesiastes possui 12 capítulo(s). Reflete sobre o sentido da vida debaixo do sol."
+  },
+  {
+    "id": 532,
+    "fase": 532,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Isaías?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Isaías 1:1",
+    "curiosidade": "Isaías possui 66 capítulo(s). Contém muitas profecias messiânicas cumpridas em Jesus."
+  },
+  {
+    "id": 533,
+    "fase": 533,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Mas o fruto do Espírito é amor, alegria, paz, paciência, amabilidade, bondade e ______. (Desafio #533)",
+    "alternativas": [
+      "orgulho",
+      "pressa",
+      "riqueza",
+      "fidelidade"
+    ],
+    "correta": 3,
+    "referencia": "Gálatas 5:22",
+    "curiosidade": "Versículo registrado em Gálatas 5:22, muito usado para edificação e memorização."
+  },
+  {
+    "id": 534,
+    "fase": 534,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Daniel?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel possui 12 capítulo(s). Combina história na Babilônia com visões proféticas."
+  },
+  {
+    "id": 535,
+    "fase": 535,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jonas?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas possui 4 capítulo(s). Mostra a misericórdia de Deus alcançando a cidade de Nínive."
+  },
+  {
+    "id": 536,
+    "fase": 536,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 536]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 537,
+    "fase": 537,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Mateus?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Mateus 1:1",
+    "curiosidade": "Mateus possui 28 capítulo(s). Apresenta Jesus como o Rei prometido e traz o Sermão do Monte."
+  },
+  {
+    "id": 538,
+    "fase": 538,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Quem não ama não conhece a Deus, porque Deus é ______. (Desafio #538)",
+    "alternativas": [
+      "medo",
+      "silêncio",
+      "amor",
+      "rigor"
+    ],
+    "correta": 2,
+    "referencia": "1 João 4:8",
+    "curiosidade": "Versículo registrado em 1 João 4:8, muito usado para edificação e memorização."
+  },
+  {
+    "id": 539,
+    "fase": 539,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Lucas?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Lucas 1:1",
+    "curiosidade": "Lucas possui 24 capítulo(s). Escrito por um médico, destaca a compaixão de Jesus por todos."
+  },
+  {
+    "id": 540,
+    "fase": 540,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de João?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "João 1:1",
+    "curiosidade": "João possui 21 capítulo(s). Enfatiza a divindade de Jesus e seus sete sinais."
+  },
+  {
+    "id": 541,
+    "fase": 541,
+    "tipo": "quiz",
+    "categoria": "Atos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Atos dos Apóstolos?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Atos dos Apóstolos 1:1",
+    "curiosidade": "Atos dos Apóstolos possui 28 capítulo(s). Narra o nascimento da Igreja e as viagens missionárias."
+  },
+  {
+    "id": 542,
+    "fase": 542,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Romanos?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Romanos 1:1",
+    "curiosidade": "Romanos possui 16 capítulo(s). Explica profundamente a justificação pela fé."
+  },
+  {
+    "id": 543,
+    "fase": 543,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Aquele que habita no esconderijo do Altíssimo, à ______ do Onipotente descansará. (Desafio #543)",
+    "alternativas": [
+      "frente",
+      "sombra",
+      "porta",
+      "mesa"
+    ],
+    "correta": 1,
+    "referencia": "Salmos 91:1",
+    "curiosidade": "Versículo registrado em Salmos 91:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 544,
+    "fase": 544,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Coríntios?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "2 Coríntios 1:1",
+    "curiosidade": "2 Coríntios possui 13 capítulo(s). Mostra o coração pastoral de Paulo em meio às tribulações."
+  },
+  {
+    "id": 545,
+    "fase": 545,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Gálatas?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Gálatas 1:1",
+    "curiosidade": "Gálatas possui 6 capítulo(s). Destaca a liberdade cristã e o fruto do Espírito."
+  },
+  {
+    "id": 546,
+    "fase": 546,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 546]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 547,
+    "fase": 547,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filipenses?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Filipenses 1:1",
+    "curiosidade": "Filipenses possui 4 capítulo(s). É conhecida como a carta da alegria."
+  },
+  {
+    "id": 548,
+    "fase": 548,
+    "tipo": "complete_versiculo",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Não temas, porque eu sou contigo; não te assombres, porque eu sou teu ______. (Desafio #548)",
+    "alternativas": [
+      "Deus",
+      "irmão",
+      "servo",
+      "profeta"
+    ],
+    "correta": 0,
+    "referencia": "Isaías 41:10",
+    "curiosidade": "Versículo registrado em Isaías 41:10, muito usado para edificação e memorização."
+  },
+  {
+    "id": 549,
+    "fase": 549,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Tessalonicenses?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Tessalonicenses 1:1",
+    "curiosidade": "1 Tessalonicenses possui 5 capítulo(s). Encoraja os cristãos sobre a volta de Jesus."
+  },
+  {
+    "id": 550,
+    "fase": 550,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Timóteo?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "1 Timóteo 1:1",
+    "curiosidade": "1 Timóteo possui 6 capítulo(s). Traz conselhos práticos para liderança na igreja."
+  },
+  {
+    "id": 551,
+    "fase": 551,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tito?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Tito 1:1",
+    "curiosidade": "Tito possui 3 capítulo(s). Orienta sobre boas obras e organização das igrejas em Creta."
+  },
+  {
+    "id": 552,
+    "fase": 552,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filemom?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Filemom 1:1",
+    "curiosidade": "Filemom possui 1 capítulo(s). Pede perdão e acolhimento cristão para Onésimo."
+  },
+  {
+    "id": 553,
+    "fase": 553,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Venham a mim, todos os que estão cansados e sobrecarregados, e eu lhes darei ______. (Desafio #553)",
+    "alternativas": [
+      "ouro",
+      "fama",
+      "poder",
+      "descanso"
+    ],
+    "correta": 3,
+    "referencia": "Mateus 11:28",
+    "curiosidade": "Versículo registrado em Mateus 11:28, muito usado para edificação e memorização."
+  },
+  {
+    "id": 554,
+    "fase": 554,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tiago?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Tiago 1:1",
+    "curiosidade": "Tiago possui 5 capítulo(s). Ensina que a fé verdadeira se manifesta em obras."
+  },
+  {
+    "id": 555,
+    "fase": 555,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Pedro?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "1 Pedro 1:1",
+    "curiosidade": "1 Pedro possui 5 capítulo(s). Fortalece cristãos que enfrentavam perseguição."
+  },
+  {
+    "id": 556,
+    "fase": 556,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 556]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 557,
+    "fase": 557,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Judas?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Judas 1:1",
+    "curiosidade": "Judas possui 1 capítulo(s). Exorta os fiéis a batalharem pela fé entregue aos santos."
+  },
+  {
+    "id": 558,
+    "fase": 558,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Não se amoldem ao padrão deste mundo, mas transformem-se pela renovação da sua ______. (Desafio #558)",
+    "alternativas": [
+      "roupa",
+      "voz",
+      "mente",
+      "casa"
+    ],
+    "correta": 2,
+    "referencia": "Romanos 12:2",
+    "curiosidade": "Versículo registrado em Romanos 12:2, muito usado para edificação e memorização."
+  },
+  {
+    "id": 559,
+    "fase": 559,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Gênesis?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Gênesis 1:1",
+    "curiosidade": "Gênesis possui 50 capítulo(s). Narra a criação do mundo, o dilúvio e os patriarcas."
+  },
+  {
+    "id": 560,
+    "fase": 560,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Êxodo?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Êxodo 1:1",
+    "curiosidade": "Êxodo possui 40 capítulo(s). Relata a libertação de Israel do Egito e a entrega da Lei."
+  },
+  {
+    "id": 561,
+    "fase": 561,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Levítico?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Levítico 1:1",
+    "curiosidade": "Levítico possui 27 capítulo(s). Traz orientações sobre santidade, ofertas e festas sagradas."
+  },
+  {
+    "id": 562,
+    "fase": 562,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Números?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Números 1:1",
+    "curiosidade": "Números possui 36 capítulo(s). Descreve os censos e a peregrinação pelo deserto."
+  },
+  {
+    "id": 563,
+    "fase": 563,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Se algum de vocês tem falta de ______, peça-a a Deus, que a todos dá livremente. (Desafio #563)",
+    "alternativas": [
+      "fama",
+      "sabedoria",
+      "riqueza",
+      "terra"
+    ],
+    "correta": 1,
+    "referencia": "Tiago 1:5",
+    "curiosidade": "Versículo registrado em Tiago 1:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 564,
+    "fase": 564,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Josué?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Josué 1:1",
+    "curiosidade": "Josué possui 24 capítulo(s). Narra a conquista e a divisão da Terra Prometida."
+  },
+  {
+    "id": 565,
+    "fase": 565,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Juízes?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Juízes 1:1",
+    "curiosidade": "Juízes possui 21 capítulo(s). Apresenta líderes como Débora, Gideão e Sansão."
+  },
+  {
+    "id": 566,
+    "fase": 566,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 566]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 567,
+    "fase": 567,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Samuel?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel possui 31 capítulo(s). Relata a transição dos juízes para a monarquia com Saul e Davi."
+  },
+  {
+    "id": 568,
+    "fase": 568,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 3,
+    "pergunta": "O Senhor é a minha luz e a minha ______; a quem temerei? (Desafio #568)",
+    "alternativas": [
+      "salvação",
+      "coroa",
+      "riqueza",
+      "espada"
+    ],
+    "correta": 0,
+    "referencia": "Salmos 27:1",
+    "curiosidade": "Versículo registrado em Salmos 27:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 569,
+    "fase": 569,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Reis?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Reis 1:1",
+    "curiosidade": "1 Reis possui 22 capítulo(s). Registra a construção do Templo por Salomão e o ministério de Elias."
+  },
+  {
+    "id": 570,
+    "fase": 570,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Reis?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "2 Reis 1:1",
+    "curiosidade": "2 Reis possui 25 capítulo(s). Narra os milagres de Eliseu e o exílio dos reinos."
+  },
+  {
+    "id": 571,
+    "fase": 571,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Esdras?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Esdras 1:1",
+    "curiosidade": "Esdras possui 10 capítulo(s). Relata o retorno do exílio e a reconstrução do Templo."
+  },
+  {
+    "id": 572,
+    "fase": 572,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Neemias?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Neemias 1:1",
+    "curiosidade": "Neemias possui 13 capítulo(s). Descreve a reconstrução dos muros de Jerusalém."
+  },
+  {
+    "id": 573,
+    "fase": 573,
+    "tipo": "complete_versiculo",
+    "categoria": "Provérbios",
+    "dificuldade": 2,
+    "pergunta": "Consagra ao Senhor tudo o que você faz, e os seus ______ serão bem-sucedidos. (Desafio #573)",
+    "alternativas": [
+      "inimigos",
+      "sonhos",
+      "bens",
+      "planos"
+    ],
+    "correta": 3,
+    "referencia": "Provérbios 16:3",
+    "curiosidade": "Versículo registrado em Provérbios 16:3, muito usado para edificação e memorização."
+  },
+  {
+    "id": 574,
+    "fase": 574,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jó?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Jó 1:1",
+    "curiosidade": "Jó possui 42 capítulo(s). Aborda a perseverança diante do sofrimento."
+  },
+  {
+    "id": 575,
+    "fase": 575,
+    "tipo": "quiz",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Salmos?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Salmos possui 150 capítulo(s). É o maior livro da Bíblia em número de capítulos."
+  },
+  {
+    "id": 576,
+    "fase": 576,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 576]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 577,
+    "fase": 577,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Eclesiastes?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Eclesiastes 1:1",
+    "curiosidade": "Eclesiastes possui 12 capítulo(s). Reflete sobre o sentido da vida debaixo do sol."
+  },
+  {
+    "id": 578,
+    "fase": 578,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Bem-aventurados os pacificadores, pois serão chamados ______ de Deus. (Desafio #578)",
+    "alternativas": [
+      "anjos",
+      "mestres",
+      "filhos",
+      "juízes"
+    ],
+    "correta": 2,
+    "referencia": "Mateus 5:9",
+    "curiosidade": "Versículo registrado em Mateus 5:9, muito usado para edificação e memorização."
+  },
+  {
+    "id": 579,
+    "fase": 579,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jeremias?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Jeremias 1:1",
+    "curiosidade": "Jeremias possui 52 capítulo(s). Anunciou a Nova Aliança e o exílio na Babilônia."
+  },
+  {
+    "id": 580,
+    "fase": 580,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Daniel?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel possui 12 capítulo(s). Combina história na Babilônia com visões proféticas."
+  },
+  {
+    "id": 581,
+    "fase": 581,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jonas?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas possui 4 capítulo(s). Mostra a misericórdia de Deus alcançando a cidade de Nínive."
+  },
+  {
+    "id": 582,
+    "fase": 582,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Malaquias?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Malaquias 1:1",
+    "curiosidade": "Malaquias possui 4 capítulo(s). É o último livro do Antigo Testamento."
+  },
+  {
+    "id": 583,
+    "fase": 583,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Eu sou o bom pastor. O bom pastor dá a sua vida pelas ______. (Desafio #583)",
+    "alternativas": [
+      "leis",
+      "ovelhas",
+      "cidades",
+      "árvores"
+    ],
+    "correta": 1,
+    "referencia": "João 10:11",
+    "curiosidade": "Versículo registrado em João 10:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 584,
+    "fase": 584,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Marcos?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Marcos 1:1",
+    "curiosidade": "Marcos possui 16 capítulo(s). É o Evangelho mais curto e dinâmico, destacando as ações de Jesus."
+  },
+  {
+    "id": 585,
+    "fase": 585,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Lucas?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Lucas 1:1",
+    "curiosidade": "Lucas possui 24 capítulo(s). Escrito por um médico, destaca a compaixão de Jesus por todos."
+  },
+  {
+    "id": 586,
+    "fase": 586,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 586]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 587,
+    "fase": 587,
+    "tipo": "quiz",
+    "categoria": "Atos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Atos dos Apóstolos?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Atos dos Apóstolos 1:1",
+    "curiosidade": "Atos dos Apóstolos possui 28 capítulo(s). Narra o nascimento da Igreja e as viagens missionárias."
+  },
+  {
+    "id": 588,
+    "fase": 588,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Pois vocês são salvos pela ______, por meio da fé. (Desafio #588)",
+    "alternativas": [
+      "graça",
+      "força",
+      "lei",
+      "fama"
+    ],
+    "correta": 0,
+    "referencia": "Efésios 2:8",
+    "curiosidade": "Versículo registrado em Efésios 2:8, muito usado para edificação e memorização."
+  },
+  {
+    "id": 589,
+    "fase": 589,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Coríntios?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Coríntios 1:1",
+    "curiosidade": "1 Coríntios possui 16 capítulo(s). Orienta a igreja de Corinto sobre unidade, dons e amor."
+  },
+  {
+    "id": 590,
+    "fase": 590,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Coríntios?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "2 Coríntios 1:1",
+    "curiosidade": "2 Coríntios possui 13 capítulo(s). Mostra o coração pastoral de Paulo em meio às tribulações."
+  },
+  {
+    "id": 591,
+    "fase": 591,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Gálatas?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Gálatas 1:1",
+    "curiosidade": "Gálatas possui 6 capítulo(s). Destaca a liberdade cristã e o fruto do Espírito."
+  },
+  {
+    "id": 592,
+    "fase": 592,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Efésios?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Efésios 1:1",
+    "curiosidade": "Efésios possui 6 capítulo(s). Apresenta a armadura de Deus e a unidade da Igreja."
+  },
+  {
+    "id": 593,
+    "fase": 593,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalipse",
+    "dificuldade": 2,
+    "pergunta": "Eis que estou à ______ e bato; se alguém ouvir a minha voz e abrir, entrarei. (Desafio #593)",
+    "alternativas": [
+      "janela",
+      "estrada",
+      "praça",
+      "porta"
+    ],
+    "correta": 3,
+    "referencia": "Apocalipse 3:20",
+    "curiosidade": "Versículo registrado em Apocalipse 3:20, muito usado para edificação e memorização."
+  },
+  {
+    "id": 594,
+    "fase": 594,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Colossenses?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Colossenses 1:1",
+    "curiosidade": "Colossenses possui 4 capítulo(s). Exalta a supremacia de Cristo sobre toda a criação."
+  },
+  {
+    "id": 595,
+    "fase": 595,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Tessalonicenses?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "1 Tessalonicenses 1:1",
+    "curiosidade": "1 Tessalonicenses possui 5 capítulo(s). Encoraja os cristãos sobre a volta de Jesus."
+  },
+  {
+    "id": 596,
+    "fase": 596,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 596]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 597,
+    "fase": 597,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tito?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Tito 1:1",
+    "curiosidade": "Tito possui 3 capítulo(s). Orienta sobre boas obras e organização das igrejas em Creta."
+  },
+  {
+    "id": 598,
+    "fase": 598,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Porque o Senhor é bom, e eterna a sua ______. (Desafio #598)",
+    "alternativas": [
+      "cidade",
+      "coroa",
+      "misericórdia",
+      "ira"
+    ],
+    "correta": 2,
+    "referencia": "Salmos 100:5",
+    "curiosidade": "Versículo registrado em Salmos 100:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 599,
+    "fase": 599,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Hebreus?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Hebreus 1:1",
+    "curiosidade": "Hebreus possui 13 capítulo(s). Mostra a superioridade de Cristo sobre a antiga aliança."
+  },
+  {
+    "id": 600,
+    "fase": 600,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tiago?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Tiago 1:1",
+    "curiosidade": "Tiago possui 5 capítulo(s). Ensina que a fé verdadeira se manifesta em obras."
+  }
+]

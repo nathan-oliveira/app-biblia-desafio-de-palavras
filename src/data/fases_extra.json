@@ -1,0 +1,342 @@
+[
+  {
+    "id": 901,
+    "fase": 901,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jeremias?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Jeremias 1:1",
+    "curiosidade": "Jeremias possui 52 capítulo(s). Anunciou a Nova Aliança e o exílio na Babilônia."
+  },
+  {
+    "id": 902,
+    "fase": 902,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Daniel?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel possui 12 capítulo(s). Combina história na Babilônia com visões proféticas."
+  },
+  {
+    "id": 903,
+    "fase": 903,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Peçam, e lhes será dado; busquem, e ______. (Desafio #903)",
+    "alternativas": [
+      "fugirão",
+      "encontrarão",
+      "descansarão",
+      "cantarão"
+    ],
+    "correta": 1,
+    "referencia": "Mateus 7:7",
+    "curiosidade": "Versículo registrado em Mateus 7:7, muito usado para edificação e memorização."
+  },
+  {
+    "id": 904,
+    "fase": 904,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Malaquias?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Malaquias 1:1",
+    "curiosidade": "Malaquias possui 4 capítulo(s). É o último livro do Antigo Testamento."
+  },
+  {
+    "id": 905,
+    "fase": 905,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Mateus?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Mateus 1:1",
+    "curiosidade": "Mateus possui 28 capítulo(s). Apresenta Jesus como o Rei prometido e traz o Sermão do Monte."
+  },
+  {
+    "id": 906,
+    "fase": 906,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 906]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 907,
+    "fase": 907,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Lucas?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Lucas 1:1",
+    "curiosidade": "Lucas possui 24 capítulo(s). Escrito por um médico, destaca a compaixão de Jesus por todos."
+  },
+  {
+    "id": 908,
+    "fase": 908,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Sabemos que Deus age em todas as coisas para o ______ daqueles que o amam. (Desafio #908)",
+    "alternativas": [
+      "bem",
+      "medo",
+      "cansaço",
+      "silêncio"
+    ],
+    "correta": 0,
+    "referencia": "Romanos 8:28",
+    "curiosidade": "Versículo registrado em Romanos 8:28, muito usado para edificação e memorização."
+  },
+  {
+    "id": 909,
+    "fase": 909,
+    "tipo": "quiz",
+    "categoria": "Atos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Atos dos Apóstolos?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Atos dos Apóstolos 1:1",
+    "curiosidade": "Atos dos Apóstolos possui 28 capítulo(s). Narra o nascimento da Igreja e as viagens missionárias."
+  },
+  {
+    "id": 910,
+    "fase": 910,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Romanos?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Romanos 1:1",
+    "curiosidade": "Romanos possui 16 capítulo(s). Explica profundamente a justificação pela fé."
+  },
+  {
+    "id": 911,
+    "fase": 911,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Coríntios?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "1 Coríntios 1:1",
+    "curiosidade": "1 Coríntios possui 16 capítulo(s). Orienta a igreja de Corinto sobre unidade, dons e amor."
+  },
+  {
+    "id": 912,
+    "fase": 912,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Coríntios?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "2 Coríntios 1:1",
+    "curiosidade": "2 Coríntios possui 13 capítulo(s). Mostra o coração pastoral de Paulo em meio às tribulações."
+  },
+  {
+    "id": 913,
+    "fase": 913,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Vistam toda a ______ de Deus, para poderem ficar firmes contra as ciladas do diabo. (Desafio #913)",
+    "alternativas": [
+      "coroa",
+      "túnica",
+      "capa",
+      "armadura"
+    ],
+    "correta": 3,
+    "referencia": "Efésios 6:11",
+    "curiosidade": "Versículo registrado em Efésios 6:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 914,
+    "fase": 914,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Efésios?",
+    "alternativas": [
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento"
+    ],
+    "correta": 2,
+    "referencia": "Efésios 1:1",
+    "curiosidade": "Efésios possui 6 capítulo(s). Apresenta a armadura de Deus e a unidade da Igreja."
+  },
+  {
+    "id": 915,
+    "fase": 915,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filipenses?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Filipenses 1:1",
+    "curiosidade": "Filipenses possui 4 capítulo(s). É conhecida como a carta da alegria."
+  },
+  {
+    "id": 916,
+    "fase": 916,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 3,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 916]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 917,
+    "fase": 917,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 1 Tessalonicenses?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "1 Tessalonicenses 1:1",
+    "curiosidade": "1 Tessalonicenses possui 5 capítulo(s). Encoraja os cristãos sobre a volta de Jesus."
+  },
+  {
+    "id": 918,
+    "fase": 918,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Bem-aventurado o homem que não anda segundo o conselho dos ______. (Desafio #918)",
+    "alternativas": [
+      "sábios",
+      "escribas",
+      "ímpios",
+      "reis"
+    ],
+    "correta": 2,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Versículo registrado em Salmos 1:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 919,
+    "fase": 919,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Tito?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Tito 1:1",
+    "curiosidade": "Tito possui 3 capítulo(s). Orienta sobre boas obras e organização das igrejas em Creta."
+  },
+  {
+    "id": 920,
+    "fase": 920,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 3,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Filemom?",
+    "alternativas": [
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas"
+    ],
+    "correta": 0,
+    "referencia": "Filemom 1:1",
+    "curiosidade": "Filemom possui 1 capítulo(s). Pede perdão e acolhimento cristão para Onésimo."
+  }
+]

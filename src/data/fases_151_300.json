@@ -1,0 +1,2552 @@
+[
+  {
+    "id": 151,
+    "fase": 151,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Aborda a perseverança diante do sofrimento.\"?",
+    "alternativas": [
+      "Atos dos Apóstolos",
+      "Jó",
+      "Provérbios",
+      "Jonas"
+    ],
+    "correta": 1,
+    "referencia": "Jó 1",
+    "curiosidade": "O livro de Jó tem 42 capítulo(s) e pertence à seção Poéticos."
+  },
+  {
+    "id": 152,
+    "fase": 152,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Jó?",
+    "alternativas": [
+      "42 capítulos",
+      "44 capítulos",
+      "40 capítulos",
+      "47 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "Jó (Antigo Testamento)",
+    "curiosidade": "Jó faz parte do Antigo Testamento. Aborda a perseverança diante do sofrimento."
+  },
+  {
+    "id": 153,
+    "fase": 153,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Não se amoldem ao padrão deste mundo, mas transformem-se pela renovação da sua ______. (Desafio #153)",
+    "alternativas": [
+      "casa",
+      "roupa",
+      "voz",
+      "mente"
+    ],
+    "correta": 3,
+    "referencia": "Romanos 12:2",
+    "curiosidade": "Versículo registrado em Romanos 12:2, muito usado para edificação e memorização."
+  },
+  {
+    "id": 154,
+    "fase": 154,
+    "tipo": "quiz",
+    "categoria": "Provérbios",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Provérbios?",
+    "alternativas": [
+      "29 capítulos",
+      "36 capítulos",
+      "31 capítulos",
+      "33 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "Provérbios (Antigo Testamento)",
+    "curiosidade": "Provérbios faz parte do Antigo Testamento. Reúne conselhos práticos de sabedoria para a vida diária."
+  },
+  {
+    "id": 155,
+    "fase": 155,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Eclesiastes?",
+    "alternativas": [
+      "17 capítulos",
+      "12 capítulos",
+      "14 capítulos",
+      "10 capítulos"
+    ],
+    "correta": 1,
+    "referencia": "Eclesiastes (Antigo Testamento)",
+    "curiosidade": "Eclesiastes faz parte do Antigo Testamento. Reflete sobre o sentido da vida debaixo do sol."
+  },
+  {
+    "id": 156,
+    "fase": 156,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 156]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 157,
+    "fase": 157,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Combina história na Babilônia com visões proféticas.\"?",
+    "alternativas": [
+      "Malaquias",
+      "Atos dos Apóstolos",
+      "Filipenses",
+      "Daniel"
+    ],
+    "correta": 3,
+    "referencia": "Daniel 1",
+    "curiosidade": "O livro de Daniel tem 12 capítulo(s) e pertence à seção Reis e Profetas."
+  },
+  {
+    "id": 158,
+    "fase": 158,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Se algum de vocês tem falta de ______, peça-a a Deus, que a todos dá livremente. (Desafio #158)",
+    "alternativas": [
+      "terra",
+      "fama",
+      "sabedoria",
+      "riqueza"
+    ],
+    "correta": 2,
+    "referencia": "Tiago 1:5",
+    "curiosidade": "Versículo registrado em Tiago 1:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 159,
+    "fase": 159,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Jonas?",
+    "alternativas": [
+      "9 capítulos",
+      "4 capítulos",
+      "6 capítulos",
+      "2 capítulos"
+    ],
+    "correta": 1,
+    "referencia": "Jonas (Antigo Testamento)",
+    "curiosidade": "Jonas faz parte do Antigo Testamento. Mostra a misericórdia de Deus alcançando a cidade de Nínive."
+  },
+  {
+    "id": 160,
+    "fase": 160,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Malaquias?",
+    "alternativas": [
+      "4 capítulos",
+      "6 capítulos",
+      "2 capítulos",
+      "9 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "Malaquias (Antigo Testamento)",
+    "curiosidade": "Malaquias faz parte do Antigo Testamento. É o último livro do Antigo Testamento."
+  },
+  {
+    "id": 161,
+    "fase": 161,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"É o Evangelho mais curto e dinâmico, destacando as ações de Jesus.\"?",
+    "alternativas": [
+      "João",
+      "Gálatas",
+      "Tito",
+      "Marcos"
+    ],
+    "correta": 3,
+    "referencia": "Marcos 1",
+    "curiosidade": "O livro de Marcos tem 16 capítulo(s) e pertence à seção Evangelhos."
+  },
+  {
+    "id": 162,
+    "fase": 162,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Marcos?",
+    "alternativas": [
+      "14 capítulos",
+      "21 capítulos",
+      "16 capítulos",
+      "18 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "Marcos (Novo Testamento)",
+    "curiosidade": "Marcos faz parte do Novo Testamento. É o Evangelho mais curto e dinâmico, destacando as ações de Jesus."
+  },
+  {
+    "id": 163,
+    "fase": 163,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "O Senhor é a minha luz e a minha ______; a quem temerei? (Desafio #163)",
+    "alternativas": [
+      "espada",
+      "salvação",
+      "coroa",
+      "riqueza"
+    ],
+    "correta": 1,
+    "referencia": "Salmos 27:1",
+    "curiosidade": "Versículo registrado em Salmos 27:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 164,
+    "fase": 164,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de João?",
+    "alternativas": [
+      "21 capítulos",
+      "23 capítulos",
+      "19 capítulos",
+      "26 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "João (Novo Testamento)",
+    "curiosidade": "João faz parte do Novo Testamento. Enfatiza a divindade de Jesus e seus sete sinais."
+  },
+  {
+    "id": 165,
+    "fase": 165,
+    "tipo": "quiz",
+    "categoria": "Atos",
+    "dificuldade": 2,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Atos dos Apóstolos?",
+    "alternativas": [
+      "30 capítulos",
+      "26 capítulos",
+      "33 capítulos",
+      "28 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "Atos dos Apóstolos (Novo Testamento)",
+    "curiosidade": "Atos dos Apóstolos faz parte do Novo Testamento. Narra o nascimento da Igreja e as viagens missionárias."
+  },
+  {
+    "id": 166,
+    "fase": 166,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 166]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 167,
+    "fase": 167,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Mostra o coração pastoral de Paulo em meio às tribulações.\"?",
+    "alternativas": [
+      "Judas",
+      "2 Coríntios",
+      "Efésios",
+      "Tito"
+    ],
+    "correta": 1,
+    "referencia": "2 Coríntios 1",
+    "curiosidade": "O livro de 2 Coríntios tem 13 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 168,
+    "fase": 168,
+    "tipo": "complete_versiculo",
+    "categoria": "Provérbios",
+    "dificuldade": 2,
+    "pergunta": "Consagra ao Senhor tudo o que você faz, e os seus ______ serão bem-sucedidos. (Desafio #168)",
+    "alternativas": [
+      "planos",
+      "inimigos",
+      "sonhos",
+      "bens"
+    ],
+    "correta": 0,
+    "referencia": "Provérbios 16:3",
+    "curiosidade": "Versículo registrado em Provérbios 16:3, muito usado para edificação e memorização."
+  },
+  {
+    "id": 169,
+    "fase": 169,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Gálatas?",
+    "alternativas": [
+      "8 capítulos",
+      "4 capítulos",
+      "11 capítulos",
+      "6 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "Gálatas (Novo Testamento)",
+    "curiosidade": "Gálatas faz parte do Novo Testamento. Destaca a liberdade cristã e o fruto do Espírito."
+  },
+  {
+    "id": 170,
+    "fase": 170,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Efésios?",
+    "alternativas": [
+      "4 capítulos",
+      "11 capítulos",
+      "6 capítulos",
+      "8 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "Efésios (Novo Testamento)",
+    "curiosidade": "Efésios faz parte do Novo Testamento. Apresenta a armadura de Deus e a unidade da Igreja."
+  },
+  {
+    "id": 171,
+    "fase": 171,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Exalta a supremacia de Cristo sobre toda a criação.\"?",
+    "alternativas": [
+      "Levítico",
+      "Colossenses",
+      "1 Timóteo",
+      "1 Pedro"
+    ],
+    "correta": 1,
+    "referencia": "Colossenses 1",
+    "curiosidade": "O livro de Colossenses tem 4 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 172,
+    "fase": 172,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Colossenses?",
+    "alternativas": [
+      "4 capítulos",
+      "6 capítulos",
+      "2 capítulos",
+      "9 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "Colossenses (Novo Testamento)",
+    "curiosidade": "Colossenses faz parte do Novo Testamento. Exalta a supremacia de Cristo sobre toda a criação."
+  },
+  {
+    "id": 173,
+    "fase": 173,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Bem-aventurados os pacificadores, pois serão chamados ______ de Deus. (Desafio #173)",
+    "alternativas": [
+      "juízes",
+      "anjos",
+      "mestres",
+      "filhos"
+    ],
+    "correta": 3,
+    "referencia": "Mateus 5:9",
+    "curiosidade": "Versículo registrado em Mateus 5:9, muito usado para edificação e memorização."
+  },
+  {
+    "id": 174,
+    "fase": 174,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Quantos capítulos possui o livro bíblico de 1 Timóteo?",
+    "alternativas": [
+      "4 capítulos",
+      "11 capítulos",
+      "6 capítulos",
+      "8 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "1 Timóteo (Novo Testamento)",
+    "curiosidade": "1 Timóteo faz parte do Novo Testamento. Traz conselhos práticos para liderança na igreja."
+  },
+  {
+    "id": 175,
+    "fase": 175,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Tito?",
+    "alternativas": [
+      "8 capítulos",
+      "3 capítulos",
+      "5 capítulos",
+      "1 capítulo"
+    ],
+    "correta": 1,
+    "referencia": "Tito (Novo Testamento)",
+    "curiosidade": "Tito faz parte do Novo Testamento. Orienta sobre boas obras e organização das igrejas em Creta."
+  },
+  {
+    "id": 176,
+    "fase": 176,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 176]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 177,
+    "fase": 177,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Ensina que a fé verdadeira se manifesta em obras.\"?",
+    "alternativas": [
+      "1 João",
+      "Levítico",
+      "1 Samuel",
+      "Tiago"
+    ],
+    "correta": 3,
+    "referencia": "Tiago 1",
+    "curiosidade": "O livro de Tiago tem 5 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 178,
+    "fase": 178,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Eu sou o bom pastor. O bom pastor dá a sua vida pelas ______. (Desafio #178)",
+    "alternativas": [
+      "árvores",
+      "leis",
+      "ovelhas",
+      "cidades"
+    ],
+    "correta": 2,
+    "referencia": "João 10:11",
+    "curiosidade": "Versículo registrado em João 10:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 179,
+    "fase": 179,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de 1 Pedro?",
+    "alternativas": [
+      "10 capítulos",
+      "5 capítulos",
+      "7 capítulos",
+      "3 capítulos"
+    ],
+    "correta": 1,
+    "referencia": "1 Pedro (Novo Testamento)",
+    "curiosidade": "1 Pedro faz parte do Novo Testamento. Fortalece cristãos que enfrentavam perseguição."
+  },
+  {
+    "id": 180,
+    "fase": 180,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Quantos capítulos possui o livro bíblico de 1 João?",
+    "alternativas": [
+      "5 capítulos",
+      "7 capítulos",
+      "3 capítulos",
+      "10 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "1 João (Novo Testamento)",
+    "curiosidade": "1 João faz parte do Novo Testamento. Reafirma que Deus é amor e luz."
+  },
+  {
+    "id": 181,
+    "fase": 181,
+    "tipo": "quiz",
+    "categoria": "Apocalipse",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"É o livro profético que encerra o Novo Testamento.\"?",
+    "alternativas": [
+      "Êxodo",
+      "Juízes",
+      "Esdras",
+      "Apocalipse"
+    ],
+    "correta": 3,
+    "referencia": "Apocalipse 1",
+    "curiosidade": "O livro de Apocalipse tem 22 capítulo(s) e pertence à seção Apocalipse."
+  },
+  {
+    "id": 182,
+    "fase": 182,
+    "tipo": "quiz",
+    "categoria": "Apocalipse",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Apocalipse?",
+    "alternativas": [
+      "20 capítulos",
+      "27 capítulos",
+      "22 capítulos",
+      "24 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "Apocalipse (Novo Testamento)",
+    "curiosidade": "Apocalipse faz parte do Novo Testamento. É o livro profético que encerra o Novo Testamento."
+  },
+  {
+    "id": 183,
+    "fase": 183,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Pois vocês são salvos pela ______, por meio da fé. (Desafio #183)",
+    "alternativas": [
+      "fama",
+      "graça",
+      "força",
+      "lei"
+    ],
+    "correta": 1,
+    "referencia": "Efésios 2:8",
+    "curiosidade": "Versículo registrado em Efésios 2:8, muito usado para edificação e memorização."
+  },
+  {
+    "id": 184,
+    "fase": 184,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Êxodo?",
+    "alternativas": [
+      "40 capítulos",
+      "42 capítulos",
+      "38 capítulos",
+      "45 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "Êxodo (Antigo Testamento)",
+    "curiosidade": "Êxodo faz parte do Antigo Testamento. Relata a libertação de Israel do Egito e a entrega da Lei."
+  },
+  {
+    "id": 185,
+    "fase": 185,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Levítico?",
+    "alternativas": [
+      "29 capítulos",
+      "25 capítulos",
+      "32 capítulos",
+      "27 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "Levítico (Antigo Testamento)",
+    "curiosidade": "Levítico faz parte do Antigo Testamento. Traz orientações sobre santidade, ofertas e festas sagradas."
+  },
+  {
+    "id": 186,
+    "fase": 186,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 186]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 187,
+    "fase": 187,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Narra a conquista e a divisão da Terra Prometida.\"?",
+    "alternativas": [
+      "Isaías",
+      "Josué",
+      "1 Samuel",
+      "Neemias"
+    ],
+    "correta": 1,
+    "referencia": "Josué 1",
+    "curiosidade": "O livro de Josué tem 24 capítulo(s) e pertence à seção Históricos."
+  },
+  {
+    "id": 188,
+    "fase": 188,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalipse",
+    "dificuldade": 1,
+    "pergunta": "Eis que estou à ______ e bato; se alguém ouvir a minha voz e abrir, entrarei. (Desafio #188)",
+    "alternativas": [
+      "porta",
+      "janela",
+      "estrada",
+      "praça"
+    ],
+    "correta": 0,
+    "referencia": "Apocalipse 3:20",
+    "curiosidade": "Versículo registrado em Apocalipse 3:20, muito usado para edificação e memorização."
+  },
+  {
+    "id": 189,
+    "fase": 189,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Mostra a fidelidade de Rute e o resgate por Boaz.\"?",
+    "alternativas": [
+      "1 Reis",
+      "Jó",
+      "Daniel",
+      "Rute"
+    ],
+    "correta": 3,
+    "referencia": "Rute 1",
+    "curiosidade": "O livro de Rute tem 4 capítulo(s) e pertence à seção Históricos."
+  },
+  {
+    "id": 190,
+    "fase": 190,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Relata a transição dos juízes para a monarquia com Saul e Davi.\"?",
+    "alternativas": [
+      "Salmos",
+      "Jonas",
+      "1 Samuel",
+      "2 Reis"
+    ],
+    "correta": 2,
+    "referencia": "1 Samuel 1",
+    "curiosidade": "O livro de 1 Samuel tem 31 capítulo(s) e pertence à seção Reis e Profetas."
+  },
+  {
+    "id": 191,
+    "fase": 191,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Narra o reinado de Davi sobre todo o Israel.\"?",
+    "alternativas": [
+      "Malaquias",
+      "2 Samuel",
+      "Esdras",
+      "Provérbios"
+    ],
+    "correta": 1,
+    "referencia": "2 Samuel 1",
+    "curiosidade": "O livro de 2 Samuel tem 24 capítulo(s) e pertence à seção Reis e Profetas."
+  },
+  {
+    "id": 192,
+    "fase": 192,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Registra a construção do Templo por Salomão e o ministério de Elias.\"?",
+    "alternativas": [
+      "1 Reis",
+      "Neemias",
+      "Eclesiastes",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "1 Reis 1",
+    "curiosidade": "O livro de 1 Reis tem 22 capítulo(s) e pertence à seção Reis e Profetas."
+  },
+  {
+    "id": 193,
+    "fase": 193,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Porque o Senhor é bom, e eterna a sua ______. (Desafio #193)",
+    "alternativas": [
+      "ira",
+      "cidade",
+      "coroa",
+      "misericórdia"
+    ],
+    "correta": 3,
+    "referencia": "Salmos 100:5",
+    "curiosidade": "Versículo registrado em Salmos 100:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 194,
+    "fase": 194,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de 2 Reis?",
+    "alternativas": [
+      "23 capítulos",
+      "30 capítulos",
+      "25 capítulos",
+      "27 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "2 Reis (Antigo Testamento)",
+    "curiosidade": "2 Reis faz parte do Antigo Testamento. Narra os milagres de Eliseu e o exílio dos reinos."
+  },
+  {
+    "id": 195,
+    "fase": 195,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Descreve a reconstrução dos muros de Jerusalém.\"?",
+    "alternativas": [
+      "João",
+      "Neemias",
+      "Salmos",
+      "Daniel"
+    ],
+    "correta": 1,
+    "referencia": "Neemias 1",
+    "curiosidade": "O livro de Neemias tem 13 capítulo(s) e pertence à seção Históricos."
+  },
+  {
+    "id": 196,
+    "fase": 196,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 196]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 197,
+    "fase": 197,
+    "tipo": "quiz",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Salmos é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas",
+      "Salmos"
+    ],
+    "correta": 3,
+    "referencia": "Salmos (Antigo Testamento)",
+    "curiosidade": "É o maior livro da Bíblia em número de capítulos."
+  },
+  {
+    "id": 198,
+    "fase": 198,
+    "tipo": "complete_versiculo",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Porque sou eu que conheço os planos que tenho para vocês, planos de fazê-los ______. (Desafio #198)",
+    "alternativas": [
+      "temer",
+      "fugir",
+      "prosperar",
+      "esquecer"
+    ],
+    "correta": 2,
+    "referencia": "Jeremias 29:11",
+    "curiosidade": "Versículo registrado em Jeremias 29:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 199,
+    "fase": 199,
+    "tipo": "quiz",
+    "categoria": "Provérbios",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Reúne conselhos práticos de sabedoria para a vida diária.\"?",
+    "alternativas": [
+      "2 Coríntios",
+      "Provérbios",
+      "Jeremias",
+      "Marcos"
+    ],
+    "correta": 1,
+    "referencia": "Provérbios 1",
+    "curiosidade": "O livro de Provérbios tem 31 capítulo(s) e pertence à seção Provérbios."
+  },
+  {
+    "id": 200,
+    "fase": 200,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Reflete sobre o sentido da vida debaixo do sol.\"?",
+    "alternativas": [
+      "Eclesiastes",
+      "Daniel",
+      "Lucas",
+      "Gálatas"
+    ],
+    "correta": 0,
+    "referencia": "Eclesiastes 1",
+    "curiosidade": "O livro de Eclesiastes tem 12 capítulo(s) e pertence à seção Poéticos."
+  },
+  {
+    "id": 201,
+    "fase": 201,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Contém muitas profecias messiânicas cumpridas em Jesus.\"?",
+    "alternativas": [
+      "Jonas",
+      "João",
+      "Efésios",
+      "Isaías"
+    ],
+    "correta": 3,
+    "referencia": "Isaías 1",
+    "curiosidade": "O livro de Isaías tem 66 capítulo(s) e pertence à seção Reis e Profetas."
+  },
+  {
+    "id": 202,
+    "fase": 202,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Anunciou a Nova Aliança e o exílio na Babilônia.\"?",
+    "alternativas": [
+      "Atos dos Apóstolos",
+      "Filipenses",
+      "Jeremias",
+      "Malaquias"
+    ],
+    "correta": 2,
+    "referencia": "Jeremias 1",
+    "curiosidade": "O livro de Jeremias tem 52 capítulo(s) e pertence à seção Reis e Profetas."
+  },
+  {
+    "id": 203,
+    "fase": 203,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "E eis que estou com vocês todos os ______, até o fim dos tempos. (Desafio #203)",
+    "alternativas": [
+      "anos",
+      "dias",
+      "meses",
+      "sábados"
+    ],
+    "correta": 1,
+    "referencia": "Mateus 28:20",
+    "curiosidade": "Versículo registrado em Mateus 28:20, muito usado para edificação e memorização."
+  },
+  {
+    "id": 204,
+    "fase": 204,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Daniel?",
+    "alternativas": [
+      "12 capítulos",
+      "14 capítulos",
+      "10 capítulos",
+      "17 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "Daniel (Antigo Testamento)",
+    "curiosidade": "Daniel faz parte do Antigo Testamento. Combina história na Babilônia com visões proféticas."
+  },
+  {
+    "id": 205,
+    "fase": 205,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"É o último livro do Antigo Testamento.\"?",
+    "alternativas": [
+      "Lucas",
+      "2 Coríntios",
+      "1 Timóteo",
+      "Malaquias"
+    ],
+    "correta": 3,
+    "referencia": "Malaquias 1",
+    "curiosidade": "O livro de Malaquias tem 4 capítulo(s) e pertence à seção Reis e Profetas."
+  },
+  {
+    "id": 206,
+    "fase": 206,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 206]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 207,
+    "fase": 207,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Lucas é classificado?",
+    "alternativas": [
+      "Reis e Profetas",
+      "Evangelhos",
+      "Pentateuco",
+      "Cartas"
+    ],
+    "correta": 1,
+    "referencia": "Lucas (Novo Testamento)",
+    "curiosidade": "Escrito por um médico, destaca a compaixão de Jesus por todos."
+  },
+  {
+    "id": 208,
+    "fase": 208,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Porque vivemos por ______, e não pelo que vemos. (Desafio #208)",
+    "alternativas": [
+      "fé",
+      "sorte",
+      "força",
+      "ouro"
+    ],
+    "correta": 0,
+    "referencia": "2 Coríntios 5:7",
+    "curiosidade": "Versículo registrado em 2 Coríntios 5:7, muito usado para edificação e memorização."
+  },
+  {
+    "id": 209,
+    "fase": 209,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Enfatiza a divindade de Jesus e seus sete sinais.\"?",
+    "alternativas": [
+      "1 Coríntios",
+      "Colossenses",
+      "Tiago",
+      "João"
+    ],
+    "correta": 3,
+    "referencia": "João 1",
+    "curiosidade": "O livro de João tem 21 capítulo(s) e pertence à seção Evangelhos."
+  },
+  {
+    "id": 210,
+    "fase": 210,
+    "tipo": "quiz",
+    "categoria": "Atos",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Narra o nascimento da Igreja e as viagens missionárias.\"?",
+    "alternativas": [
+      "1 Tessalonicenses",
+      "1 Pedro",
+      "Atos dos Apóstolos",
+      "2 Coríntios"
+    ],
+    "correta": 2,
+    "referencia": "Atos dos Apóstolos 1",
+    "curiosidade": "O livro de Atos dos Apóstolos tem 28 capítulo(s) e pertence à seção Atos."
+  },
+  {
+    "id": 211,
+    "fase": 211,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Explica profundamente a justificação pela fé.\"?",
+    "alternativas": [
+      "1 João",
+      "Romanos",
+      "Gálatas",
+      "1 Timóteo"
+    ],
+    "correta": 1,
+    "referencia": "Romanos 1",
+    "curiosidade": "O livro de Romanos tem 16 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 212,
+    "fase": 212,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Orienta a igreja de Corinto sobre unidade, dons e amor.\"?",
+    "alternativas": [
+      "1 Coríntios",
+      "Efésios",
+      "Tito",
+      "Judas"
+    ],
+    "correta": 0,
+    "referencia": "1 Coríntios 1",
+    "curiosidade": "O livro de 1 Coríntios tem 16 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 213,
+    "fase": 213,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Lancem sobre ele toda a sua ______, porque ele tem cuidado de vocês. (Desafio #213)",
+    "alternativas": [
+      "vaidade",
+      "riqueza",
+      "culpa",
+      "ansiedade"
+    ],
+    "correta": 3,
+    "referencia": "1 Pedro 5:7",
+    "curiosidade": "Versículo registrado em 1 Pedro 5:7, muito usado para edificação e memorização."
+  },
+  {
+    "id": 214,
+    "fase": 214,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de 2 Coríntios?",
+    "alternativas": [
+      "11 capítulos",
+      "18 capítulos",
+      "13 capítulos",
+      "15 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "2 Coríntios (Novo Testamento)",
+    "curiosidade": "2 Coríntios faz parte do Novo Testamento. Mostra o coração pastoral de Paulo em meio às tribulações."
+  },
+  {
+    "id": 215,
+    "fase": 215,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Apresenta a armadura de Deus e a unidade da Igreja.\"?",
+    "alternativas": [
+      "Êxodo",
+      "Efésios",
+      "1 Tessalonicenses",
+      "Tiago"
+    ],
+    "correta": 1,
+    "referencia": "Efésios 1",
+    "curiosidade": "O livro de Efésios tem 6 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 216,
+    "fase": 216,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 216]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 217,
+    "fase": 217,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de 1 Tessalonicenses é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Reis e Profetas",
+      "Cartas"
+    ],
+    "correta": 3,
+    "referencia": "1 Tessalonicenses (Novo Testamento)",
+    "curiosidade": "Encoraja os cristãos sobre a volta de Jesus."
+  },
+  {
+    "id": 218,
+    "fase": 218,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Deus é o nosso refúgio e fortaleza, ______ bem presente na angústia. (Desafio #218)",
+    "alternativas": [
+      "caminho",
+      "tesouro",
+      "socorro",
+      "juiz"
+    ],
+    "correta": 2,
+    "referencia": "Salmos 46:1",
+    "curiosidade": "Versículo registrado em Salmos 46:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 219,
+    "fase": 219,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Traz conselhos práticos para liderança na igreja.\"?",
+    "alternativas": [
+      "Josué",
+      "1 Timóteo",
+      "Hebreus",
+      "Apocalipse"
+    ],
+    "correta": 1,
+    "referencia": "1 Timóteo 1",
+    "curiosidade": "O livro de 1 Timóteo tem 6 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 220,
+    "fase": 220,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Orienta sobre boas obras e organização das igrejas em Creta.\"?",
+    "alternativas": [
+      "Tito",
+      "Tiago",
+      "Gênesis",
+      "Juízes"
+    ],
+    "correta": 0,
+    "referencia": "Tito 1",
+    "curiosidade": "O livro de Tito tem 3 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 221,
+    "fase": 221,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Pede perdão e acolhimento cristão para Onésimo.\"?",
+    "alternativas": [
+      "1 Pedro",
+      "Êxodo",
+      "Rute",
+      "Filemom"
+    ],
+    "correta": 3,
+    "referencia": "Filemom 1",
+    "curiosidade": "O livro de Filemom tem 1 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 222,
+    "fase": 222,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Mostra a superioridade de Cristo sobre a antiga aliança.\"?",
+    "alternativas": [
+      "Levítico",
+      "1 Samuel",
+      "Hebreus",
+      "1 João"
+    ],
+    "correta": 2,
+    "referencia": "Hebreus 1",
+    "curiosidade": "O livro de Hebreus tem 13 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 223,
+    "fase": 223,
+    "tipo": "complete_versiculo",
+    "categoria": "Provérbios",
+    "dificuldade": 1,
+    "pergunta": "Torre forte é o nome do Senhor; para ela corre o ______ e está seguro. (Desafio #223)",
+    "alternativas": [
+      "rei",
+      "justo",
+      "rico",
+      "forte"
+    ],
+    "correta": 1,
+    "referencia": "Provérbios 18:10",
+    "curiosidade": "Versículo registrado em Provérbios 18:10, muito usado para edificação e memorização."
+  },
+  {
+    "id": 224,
+    "fase": 224,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Tiago?",
+    "alternativas": [
+      "5 capítulos",
+      "7 capítulos",
+      "3 capítulos",
+      "10 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "Tiago (Novo Testamento)",
+    "curiosidade": "Tiago faz parte do Novo Testamento. Ensina que a fé verdadeira se manifesta em obras."
+  },
+  {
+    "id": 225,
+    "fase": 225,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Reafirma que Deus é amor e luz.\"?",
+    "alternativas": [
+      "Gênesis",
+      "Josué",
+      "2 Reis",
+      "1 João"
+    ],
+    "correta": 3,
+    "referencia": "1 João 1",
+    "curiosidade": "O livro de 1 João tem 5 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 226,
+    "fase": 226,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 226]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 227,
+    "fase": 227,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Gênesis é classificado?",
+    "alternativas": [
+      "Reis e Profetas",
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas"
+    ],
+    "correta": 1,
+    "referencia": "Gênesis (Antigo Testamento)",
+    "curiosidade": "Narra a criação do mundo, o dilúvio e os patriarcas."
+  },
+  {
+    "id": 228,
+    "fase": 228,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Peçam, e lhes será dado; busquem, e ______. (Desafio #228)",
+    "alternativas": [
+      "encontrarão",
+      "descansarão",
+      "cantarão",
+      "fugirão"
+    ],
+    "correta": 0,
+    "referencia": "Mateus 7:7",
+    "curiosidade": "Versículo registrado em Mateus 7:7, muito usado para edificação e memorização."
+  },
+  {
+    "id": 229,
+    "fase": 229,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Relata a libertação de Israel do Egito e a entrega da Lei.\"?",
+    "alternativas": [
+      "Josué",
+      "1 Reis",
+      "Salmos",
+      "Êxodo"
+    ],
+    "correta": 3,
+    "referencia": "Êxodo 1",
+    "curiosidade": "O livro de Êxodo tem 40 capítulo(s) e pertence à seção Pentateuco."
+  },
+  {
+    "id": 230,
+    "fase": 230,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Traz orientações sobre santidade, ofertas e festas sagradas.\"?",
+    "alternativas": [
+      "2 Reis",
+      "Provérbios",
+      "Levítico",
+      "Juízes"
+    ],
+    "correta": 2,
+    "referencia": "Levítico 1",
+    "curiosidade": "O livro de Levítico tem 27 capítulo(s) e pertence à seção Pentateuco."
+  },
+  {
+    "id": 231,
+    "fase": 231,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Descreve os censos e a peregrinação pelo deserto.\"?",
+    "alternativas": [
+      "Eclesiastes",
+      "Números",
+      "Rute",
+      "Esdras"
+    ],
+    "correta": 1,
+    "referencia": "Números 1",
+    "curiosidade": "O livro de Números tem 36 capítulo(s) e pertence à seção Pentateuco."
+  },
+  {
+    "id": 232,
+    "fase": 232,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Contém os discursos finais de Moisés antes da entrada em Canaã.\"?",
+    "alternativas": [
+      "Deuteronômio",
+      "1 Samuel",
+      "Neemias",
+      "Isaías"
+    ],
+    "correta": 0,
+    "referencia": "Deuteronômio 1",
+    "curiosidade": "O livro de Deuteronômio tem 34 capítulo(s) e pertence à seção Pentateuco."
+  },
+  {
+    "id": 233,
+    "fase": 233,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Sabemos que Deus age em todas as coisas para o ______ daqueles que o amam. (Desafio #233)",
+    "alternativas": [
+      "medo",
+      "cansaço",
+      "silêncio",
+      "bem"
+    ],
+    "correta": 3,
+    "referencia": "Romanos 8:28",
+    "curiosidade": "Versículo registrado em Romanos 8:28, muito usado para edificação e memorização."
+  },
+  {
+    "id": 234,
+    "fase": 234,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Quantos capítulos possui o livro bíblico de Josué?",
+    "alternativas": [
+      "22 capítulos",
+      "29 capítulos",
+      "24 capítulos",
+      "26 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "Josué (Antigo Testamento)",
+    "curiosidade": "Josué faz parte do Antigo Testamento. Narra a conquista e a divisão da Terra Prometida."
+  },
+  {
+    "id": 235,
+    "fase": 235,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de 1 Samuel é classificado?",
+    "alternativas": [
+      "Cartas",
+      "Reis e Profetas",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel (Antigo Testamento)",
+    "curiosidade": "Relata a transição dos juízes para a monarquia com Saul e Davi."
+  },
+  {
+    "id": 236,
+    "fase": 236,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 236]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 237,
+    "fase": 237,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de 1 Reis é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas",
+      "Reis e Profetas"
+    ],
+    "correta": 3,
+    "referencia": "1 Reis (Antigo Testamento)",
+    "curiosidade": "Registra a construção do Templo por Salomão e o ministério de Elias."
+  },
+  {
+    "id": 238,
+    "fase": 238,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Vistam toda a ______ de Deus, para poderem ficar firmes contra as ciladas do diabo. (Desafio #238)",
+    "alternativas": [
+      "túnica",
+      "capa",
+      "armadura",
+      "coroa"
+    ],
+    "correta": 2,
+    "referencia": "Efésios 6:11",
+    "curiosidade": "Versículo registrado em Efésios 6:11, muito usado para edificação e memorização."
+  },
+  {
+    "id": 239,
+    "fase": 239,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Esdras é classificado?",
+    "alternativas": [
+      "Cartas",
+      "Históricos",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "Esdras (Antigo Testamento)",
+    "curiosidade": "Relata o retorno do exílio e a reconstrução do Templo."
+  },
+  {
+    "id": 240,
+    "fase": 240,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Relata o retorno do exílio e a reconstrução do Templo.\"?",
+    "alternativas": [
+      "Esdras",
+      "Salmos",
+      "Daniel",
+      "João"
+    ],
+    "correta": 0,
+    "referencia": "Esdras 1",
+    "curiosidade": "O livro de Esdras tem 10 capítulo(s) e pertence à seção Históricos."
+  },
+  {
+    "id": 241,
+    "fase": 241,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Ester é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas",
+      "Históricos"
+    ],
+    "correta": 3,
+    "referencia": "Ester (Antigo Testamento)",
+    "curiosidade": "Narra o livramento dos judeus na Pérsia."
+  },
+  {
+    "id": 242,
+    "fase": 242,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Narra o livramento dos judeus na Pérsia.\"?",
+    "alternativas": [
+      "Malaquias",
+      "Romanos",
+      "Ester",
+      "Eclesiastes"
+    ],
+    "correta": 2,
+    "referencia": "Ester 1",
+    "curiosidade": "O livro de Ester tem 10 capítulo(s) e pertence à seção Históricos."
+  },
+  {
+    "id": 243,
+    "fase": 243,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Bem-aventurado o homem que não anda segundo o conselho dos ______. (Desafio #243)",
+    "alternativas": [
+      "escribas",
+      "ímpios",
+      "reis",
+      "sábios"
+    ],
+    "correta": 1,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Versículo registrado em Salmos 1:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 244,
+    "fase": 244,
+    "tipo": "quiz",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"É o maior livro da Bíblia em número de capítulos.\"?",
+    "alternativas": [
+      "Salmos",
+      "Jeremias",
+      "Marcos",
+      "2 Coríntios"
+    ],
+    "correta": 0,
+    "referencia": "Salmos 1",
+    "curiosidade": "O livro de Salmos tem 150 capítulo(s) e pertence à seção Salmos."
+  },
+  {
+    "id": 245,
+    "fase": 245,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Eclesiastes é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas",
+      "Poéticos"
+    ],
+    "correta": 3,
+    "referencia": "Eclesiastes (Antigo Testamento)",
+    "curiosidade": "Reflete sobre o sentido da vida debaixo do sol."
+  },
+  {
+    "id": 246,
+    "fase": 246,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 246]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 247,
+    "fase": 247,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Jeremias é classificado?",
+    "alternativas": [
+      "Cartas",
+      "Reis e Profetas",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "Jeremias (Antigo Testamento)",
+    "curiosidade": "Anunciou a Nova Aliança e o exílio na Babilônia."
+  },
+  {
+    "id": 248,
+    "fase": 248,
+    "tipo": "complete_versiculo",
+    "categoria": "Provérbios",
+    "dificuldade": 1,
+    "pergunta": "Confia no Senhor de todo o teu ______, e não te estribes no teu próprio entendimento. (Desafio #248)",
+    "alternativas": [
+      "coração",
+      "braço",
+      "ouro",
+      "tempo"
+    ],
+    "correta": 0,
+    "referencia": "Provérbios 3:5",
+    "curiosidade": "Versículo registrado em Provérbios 3:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 249,
+    "fase": 249,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Jonas é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas",
+      "Reis e Profetas"
+    ],
+    "correta": 3,
+    "referencia": "Jonas (Antigo Testamento)",
+    "curiosidade": "Mostra a misericórdia de Deus alcançando a cidade de Nínive."
+  },
+  {
+    "id": 250,
+    "fase": 250,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Mostra a misericórdia de Deus alcançando a cidade de Nínive.\"?",
+    "alternativas": [
+      "2 Coríntios",
+      "1 Timóteo",
+      "Jonas",
+      "Lucas"
+    ],
+    "correta": 2,
+    "referencia": "Jonas 1",
+    "curiosidade": "O livro de Jonas tem 4 capítulo(s) e pertence à seção Reis e Profetas."
+  },
+  {
+    "id": 251,
+    "fase": 251,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Mateus é classificado?",
+    "alternativas": [
+      "Reis e Profetas",
+      "Evangelhos",
+      "Pentateuco",
+      "Cartas"
+    ],
+    "correta": 1,
+    "referencia": "Mateus (Novo Testamento)",
+    "curiosidade": "Apresenta Jesus como o Rei prometido e traz o Sermão do Monte."
+  },
+  {
+    "id": 252,
+    "fase": 252,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Apresenta Jesus como o Rei prometido e traz o Sermão do Monte.\"?",
+    "alternativas": [
+      "Mateus",
+      "Atos dos Apóstolos",
+      "Efésios",
+      "Filemom"
+    ],
+    "correta": 0,
+    "referencia": "Mateus 1",
+    "curiosidade": "O livro de Mateus tem 28 capítulo(s) e pertence à seção Evangelhos."
+  },
+  {
+    "id": 253,
+    "fase": 253,
+    "tipo": "complete_versiculo",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Seja forte e ______! Não se apavore, nem desanime. (Desafio #253)",
+    "alternativas": [
+      "silencioso",
+      "veloz",
+      "rico",
+      "corajoso"
+    ],
+    "correta": 3,
+    "referencia": "Josué 1:9",
+    "curiosidade": "Versículo registrado em Josué 1:9, muito usado para edificação e memorização."
+  },
+  {
+    "id": 254,
+    "fase": 254,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Escrito por um médico, destaca a compaixão de Jesus por todos.\"?",
+    "alternativas": [
+      "Colossenses",
+      "Tiago",
+      "Lucas",
+      "1 Coríntios"
+    ],
+    "correta": 2,
+    "referencia": "Lucas 1",
+    "curiosidade": "O livro de Lucas tem 24 capítulo(s) e pertence à seção Evangelhos."
+  },
+  {
+    "id": 255,
+    "fase": 255,
+    "tipo": "quiz",
+    "categoria": "Atos",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Atos dos Apóstolos é classificado?",
+    "alternativas": [
+      "Cartas",
+      "Atos",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "Atos dos Apóstolos (Novo Testamento)",
+    "curiosidade": "Narra o nascimento da Igreja e as viagens missionárias."
+  },
+  {
+    "id": 256,
+    "fase": 256,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 256]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 257,
+    "fase": 257,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de 1 Coríntios é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Reis e Profetas",
+      "Cartas"
+    ],
+    "correta": 3,
+    "referencia": "1 Coríntios (Novo Testamento)",
+    "curiosidade": "Orienta a igreja de Corinto sobre unidade, dons e amor."
+  },
+  {
+    "id": 258,
+    "fase": 258,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "E conhecerão a verdade, e a verdade os ______. (Desafio #258)",
+    "alternativas": [
+      "esconderá",
+      "calarão",
+      "libertará",
+      "julgará"
+    ],
+    "correta": 2,
+    "referencia": "João 8:32",
+    "curiosidade": "Versículo registrado em João 8:32, muito usado para edificação e memorização."
+  },
+  {
+    "id": 259,
+    "fase": 259,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Gálatas é classificado?",
+    "alternativas": [
+      "Reis e Profetas",
+      "Cartas",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "Gálatas (Novo Testamento)",
+    "curiosidade": "Destaca a liberdade cristã e o fruto do Espírito."
+  },
+  {
+    "id": 260,
+    "fase": 260,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Destaca a liberdade cristã e o fruto do Espírito.\"?",
+    "alternativas": [
+      "Gálatas",
+      "1 Tessalonicenses",
+      "Tiago",
+      "Êxodo"
+    ],
+    "correta": 0,
+    "referencia": "Gálatas 1",
+    "curiosidade": "O livro de Gálatas tem 6 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 261,
+    "fase": 261,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Filipenses é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Reis e Profetas",
+      "Cartas"
+    ],
+    "correta": 3,
+    "referencia": "Filipenses (Novo Testamento)",
+    "curiosidade": "É conhecida como a carta da alegria."
+  },
+  {
+    "id": 262,
+    "fase": 262,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"É conhecida como a carta da alegria.\"?",
+    "alternativas": [
+      "1 João",
+      "Números",
+      "Filipenses",
+      "Tito"
+    ],
+    "correta": 2,
+    "referencia": "Filipenses 1",
+    "curiosidade": "O livro de Filipenses tem 4 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 263,
+    "fase": 263,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Mas o fruto do Espírito é amor, alegria, paz, paciência, amabilidade, bondade e ______. (Desafio #263)",
+    "alternativas": [
+      "riqueza",
+      "fidelidade",
+      "orgulho",
+      "pressa"
+    ],
+    "correta": 1,
+    "referencia": "Gálatas 5:22",
+    "curiosidade": "Versículo registrado em Gálatas 5:22, muito usado para edificação e memorização."
+  },
+  {
+    "id": 264,
+    "fase": 264,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Encoraja os cristãos sobre a volta de Jesus.\"?",
+    "alternativas": [
+      "1 Tessalonicenses",
+      "Hebreus",
+      "Apocalipse",
+      "Josué"
+    ],
+    "correta": 0,
+    "referencia": "1 Tessalonicenses 1",
+    "curiosidade": "O livro de 1 Tessalonicenses tem 5 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 265,
+    "fase": 265,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Tito é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Reis e Profetas",
+      "Cartas"
+    ],
+    "correta": 3,
+    "referencia": "Tito (Novo Testamento)",
+    "curiosidade": "Orienta sobre boas obras e organização das igrejas em Creta."
+  },
+  {
+    "id": 266,
+    "fase": 266,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 266]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 267,
+    "fase": 267,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Hebreus é classificado?",
+    "alternativas": [
+      "Reis e Profetas",
+      "Cartas",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "Hebreus (Novo Testamento)",
+    "curiosidade": "Mostra a superioridade de Cristo sobre a antiga aliança."
+  },
+  {
+    "id": 268,
+    "fase": 268,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Quem não ama não conhece a Deus, porque Deus é ______. (Desafio #268)",
+    "alternativas": [
+      "amor",
+      "rigor",
+      "medo",
+      "silêncio"
+    ],
+    "correta": 0,
+    "referencia": "1 João 4:8",
+    "curiosidade": "Versículo registrado em 1 João 4:8, muito usado para edificação e memorização."
+  },
+  {
+    "id": 269,
+    "fase": 269,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de 1 Pedro é classificado?",
+    "alternativas": [
+      "Pentateuco",
+      "Evangelhos",
+      "Reis e Profetas",
+      "Cartas"
+    ],
+    "correta": 3,
+    "referencia": "1 Pedro (Novo Testamento)",
+    "curiosidade": "Fortalece cristãos que enfrentavam perseguição."
+  },
+  {
+    "id": 270,
+    "fase": 270,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Fortalece cristãos que enfrentavam perseguição.\"?",
+    "alternativas": [
+      "Josué",
+      "2 Reis",
+      "1 Pedro",
+      "Gênesis"
+    ],
+    "correta": 2,
+    "referencia": "1 Pedro 1",
+    "curiosidade": "O livro de 1 Pedro tem 5 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 271,
+    "fase": 271,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Judas é classificado?",
+    "alternativas": [
+      "Reis e Profetas",
+      "Cartas",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "Judas (Novo Testamento)",
+    "curiosidade": "Exorta os fiéis a batalharem pela fé entregue aos santos."
+  },
+  {
+    "id": 272,
+    "fase": 272,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Novo Testamento corresponde à descrição: \"Exorta os fiéis a batalharem pela fé entregue aos santos.\"?",
+    "alternativas": [
+      "Judas",
+      "Levítico",
+      "Rute",
+      "Neemias"
+    ],
+    "correta": 0,
+    "referencia": "Judas 1",
+    "curiosidade": "O livro de Judas tem 1 capítulo(s) e pertence à seção Cartas."
+  },
+  {
+    "id": 273,
+    "fase": 273,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Aquele que habita no esconderijo do Altíssimo, à ______ do Onipotente descansará. (Desafio #273)",
+    "alternativas": [
+      "porta",
+      "mesa",
+      "frente",
+      "sombra"
+    ],
+    "correta": 3,
+    "referencia": "Salmos 91:1",
+    "curiosidade": "Versículo registrado em Salmos 91:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 274,
+    "fase": 274,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Narra a criação do mundo, o dilúvio e os patriarcas.\"?",
+    "alternativas": [
+      "1 Reis",
+      "Salmos",
+      "Gênesis",
+      "Josué"
+    ],
+    "correta": 2,
+    "referencia": "Gênesis 1",
+    "curiosidade": "O livro de Gênesis tem 50 capítulo(s) e pertence à seção Pentateuco."
+  },
+  {
+    "id": 275,
+    "fase": 275,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Levítico é classificado?",
+    "alternativas": [
+      "Reis e Profetas",
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas"
+    ],
+    "correta": 1,
+    "referencia": "Levítico (Antigo Testamento)",
+    "curiosidade": "Traz orientações sobre santidade, ofertas e festas sagradas."
+  },
+  {
+    "id": 276,
+    "fase": 276,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 276]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 277,
+    "fase": 277,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Deuteronômio é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Cartas",
+      "Reis e Profetas",
+      "Pentateuco"
+    ],
+    "correta": 3,
+    "referencia": "Deuteronômio (Antigo Testamento)",
+    "curiosidade": "Contém os discursos finais de Moisés antes da entrada em Canaã."
+  },
+  {
+    "id": 278,
+    "fase": 278,
+    "tipo": "complete_versiculo",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Não temas, porque eu sou contigo; não te assombres, porque eu sou teu ______. (Desafio #278)",
+    "alternativas": [
+      "servo",
+      "profeta",
+      "Deus",
+      "irmão"
+    ],
+    "correta": 2,
+    "referencia": "Isaías 41:10",
+    "curiosidade": "Versículo registrado em Isaías 41:10, muito usado para edificação e memorização."
+  },
+  {
+    "id": 279,
+    "fase": 279,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Juízes é classificado?",
+    "alternativas": [
+      "Cartas",
+      "Históricos",
+      "Pentateuco",
+      "Evangelhos"
+    ],
+    "correta": 1,
+    "referencia": "Juízes (Antigo Testamento)",
+    "curiosidade": "Apresenta líderes como Débora, Gideão e Sansão."
+  },
+  {
+    "id": 280,
+    "fase": 280,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 1,
+    "pergunta": "Qual livro do Antigo Testamento corresponde à descrição: \"Apresenta líderes como Débora, Gideão e Sansão.\"?",
+    "alternativas": [
+      "Juízes",
+      "2 Reis",
+      "Salmos",
+      "Jonas"
+    ],
+    "correta": 0,
+    "referencia": "Juízes 1",
+    "curiosidade": "O livro de Juízes tem 21 capítulo(s) e pertence à seção Históricos."
+  },
+  {
+    "id": 281,
+    "fase": 281,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de 2 Samuel?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel possui 24 capítulo(s). Narra o reinado de Davi sobre todo o Israel."
+  },
+  {
+    "id": 282,
+    "fase": 282,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de 2 Samuel é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Cartas",
+      "Reis e Profetas",
+      "Pentateuco"
+    ],
+    "correta": 2,
+    "referencia": "2 Samuel (Antigo Testamento)",
+    "curiosidade": "Narra o reinado de Davi sobre todo o Israel."
+  },
+  {
+    "id": 283,
+    "fase": 283,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Venham a mim, todos os que estão cansados e sobrecarregados, e eu lhes darei ______. (Desafio #283)",
+    "alternativas": [
+      "poder",
+      "descanso",
+      "ouro",
+      "fama"
+    ],
+    "correta": 1,
+    "referencia": "Mateus 11:28",
+    "curiosidade": "Versículo registrado em Mateus 11:28, muito usado para edificação e memorização."
+  },
+  {
+    "id": 284,
+    "fase": 284,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de 2 Reis é classificado?",
+    "alternativas": [
+      "Reis e Profetas",
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas"
+    ],
+    "correta": 0,
+    "referencia": "2 Reis (Antigo Testamento)",
+    "curiosidade": "Narra os milagres de Eliseu e o exílio dos reinos."
+  },
+  {
+    "id": 285,
+    "fase": 285,
+    "tipo": "quiz",
+    "categoria": "Históricos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Neemias?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Neemias 1:1",
+    "curiosidade": "Neemias possui 13 capítulo(s). Descreve a reconstrução dos muros de Jerusalém."
+  },
+  {
+    "id": 286,
+    "fase": 286,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 286]",
+    "alternativas": [
+      "André",
+      "Mateus",
+      "Simão Pedro",
+      "Tiago"
+    ],
+    "correta": 2,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 287,
+    "fase": 287,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Jó?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Jó 1:1",
+    "curiosidade": "Jó possui 42 capítulo(s). Aborda a perseverança diante do sofrimento."
+  },
+  {
+    "id": 288,
+    "fase": 288,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Não se amoldem ao padrão deste mundo, mas transformem-se pela renovação da sua ______. (Desafio #288)",
+    "alternativas": [
+      "mente",
+      "casa",
+      "roupa",
+      "voz"
+    ],
+    "correta": 0,
+    "referencia": "Romanos 12:2",
+    "curiosidade": "Versículo registrado em Romanos 12:2, muito usado para edificação e memorização."
+  },
+  {
+    "id": 289,
+    "fase": 289,
+    "tipo": "quiz",
+    "categoria": "Provérbios",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Provérbios?",
+    "alternativas": [
+      "Novo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Antigo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Provérbios 1:1",
+    "curiosidade": "Provérbios possui 31 capítulo(s). Reúne conselhos práticos de sabedoria para a vida diária."
+  },
+  {
+    "id": 290,
+    "fase": 290,
+    "tipo": "quiz",
+    "categoria": "Provérbios",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Provérbios é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Cartas",
+      "Provérbios",
+      "Pentateuco"
+    ],
+    "correta": 2,
+    "referencia": "Provérbios (Antigo Testamento)",
+    "curiosidade": "Reúne conselhos práticos de sabedoria para a vida diária."
+  },
+  {
+    "id": 291,
+    "fase": 291,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Isaías?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Isaías 1:1",
+    "curiosidade": "Isaías possui 66 capítulo(s). Contém muitas profecias messiânicas cumpridas em Jesus."
+  },
+  {
+    "id": 292,
+    "fase": 292,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual grupo bíblico o livro de Isaías é classificado?",
+    "alternativas": [
+      "Reis e Profetas",
+      "Pentateuco",
+      "Evangelhos",
+      "Cartas"
+    ],
+    "correta": 0,
+    "referencia": "Isaías (Antigo Testamento)",
+    "curiosidade": "Contém muitas profecias messiânicas cumpridas em Jesus."
+  },
+  {
+    "id": 293,
+    "fase": 293,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Se algum de vocês tem falta de ______, peça-a a Deus, que a todos dá livremente. (Desafio #293)",
+    "alternativas": [
+      "riqueza",
+      "terra",
+      "fama",
+      "sabedoria"
+    ],
+    "correta": 3,
+    "referencia": "Tiago 1:5",
+    "curiosidade": "Versículo registrado em Tiago 1:5, muito usado para edificação e memorização."
+  },
+  {
+    "id": 294,
+    "fase": 294,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de Daniel é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Cartas",
+      "Reis e Profetas",
+      "Pentateuco"
+    ],
+    "correta": 2,
+    "referencia": "Daniel (Antigo Testamento)",
+    "curiosidade": "Combina história na Babilônia com visões proféticas."
+  },
+  {
+    "id": 295,
+    "fase": 295,
+    "tipo": "quiz",
+    "categoria": "Reis e Profetas",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Malaquias?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Antigo Testamento",
+      "Novo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "Malaquias 1:1",
+    "curiosidade": "Malaquias possui 4 capítulo(s). É o último livro do Antigo Testamento."
+  },
+  {
+    "id": 296,
+    "fase": 296,
+    "tipo": "quem_disse",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Quem disse: \"Aonde iremos nós? Tu tens as palavras de vida eterna\"? [Fase 296]",
+    "alternativas": [
+      "Simão Pedro",
+      "Tiago",
+      "André",
+      "Mateus"
+    ],
+    "correta": 0,
+    "referencia": "João 6:68",
+    "curiosidade": "Pedro reconheceu em Jesus o Santo de Deus."
+  },
+  {
+    "id": 297,
+    "fase": 297,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de Marcos?",
+    "alternativas": [
+      "Antigo Testamento",
+      "Apócrifos Históricos",
+      "Cartas Extracanônicas",
+      "Novo Testamento"
+    ],
+    "correta": 3,
+    "referencia": "Marcos 1:1",
+    "curiosidade": "Marcos possui 16 capítulo(s). É o Evangelho mais curto e dinâmico, destacando as ações de Jesus."
+  },
+  {
+    "id": 298,
+    "fase": 298,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "O Senhor é a minha luz e a minha ______; a quem temerei? (Desafio #298)",
+    "alternativas": [
+      "riqueza",
+      "espada",
+      "salvação",
+      "coroa"
+    ],
+    "correta": 2,
+    "referencia": "Salmos 27:1",
+    "curiosidade": "Versículo registrado em Salmos 27:1, muito usado para edificação e memorização."
+  },
+  {
+    "id": 299,
+    "fase": 299,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 1,
+    "pergunta": "Em qual testamento da Bíblia está localizado o livro de João?",
+    "alternativas": [
+      "Cartas Extracanônicas",
+      "Novo Testamento",
+      "Antigo Testamento",
+      "Apócrifos Históricos"
+    ],
+    "correta": 1,
+    "referencia": "João 1:1",
+    "curiosidade": "João possui 21 capítulo(s). Enfatiza a divindade de Jesus e seus sete sinais."
+  },
+  {
+    "id": 300,
+    "fase": 300,
+    "tipo": "quiz",
+    "categoria": "Evangelhos",
+    "dificuldade": 2,
+    "pergunta": "Em qual grupo bíblico o livro de João é classificado?",
+    "alternativas": [
+      "Evangelhos",
+      "Pentateuco",
+      "Cartas",
+      "Reis e Profetas"
+    ],
+    "correta": 0,
+    "referencia": "João (Novo Testamento)",
+    "curiosidade": "Enfatiza a divindade de Jesus e seus sete sinais."
+  }
+]
