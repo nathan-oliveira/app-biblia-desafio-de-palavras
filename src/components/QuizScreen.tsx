@@ -667,7 +667,7 @@ export default function QuizScreen({
                       color: 'var(--cyan)',
                     }}
                   >
-                    <Film size={12} /> Vídeo
+                    <Film size={14} />
                   </span>
                 </button>
               )}
