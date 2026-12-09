@@ -75,6 +75,13 @@ export interface PlayerSettings {
   traducaoBase: string;
 }
 
+export interface MenuTutorialsState {
+  mapa: boolean;
+  patentes: boolean;
+  conquistas: boolean;
+  revisao: boolean;
+}
+
 export interface PlayerProgress {
   versaoSave: number;
   faseAtual: number;
@@ -98,4 +105,7 @@ export interface PlayerProgress {
   conquistasDesbloqueadas: string[];
   estatisticas: PlayerStats;
   configuracoes: PlayerSettings;
+  tutorialConcluido: boolean;
+  tutorialQuizConcluido: boolean;
+  tutoriaisMenus: MenuTutorialsState;
 }

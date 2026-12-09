@@ -142,4 +142,12 @@ export const INITIAL_PROGRESS: PlayerProgress = {
     tamanhoFonte: 'normal',
     traducaoBase: 'NVI / Almeida',
   },
+  tutorialConcluido: false,
+  tutorialQuizConcluido: false,
+  tutoriaisMenus: {
+    mapa: false,
+    patentes: false,
+    conquistas: false,
+    revisao: false,
+  },
 };

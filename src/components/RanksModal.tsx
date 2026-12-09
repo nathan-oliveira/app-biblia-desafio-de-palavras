@@ -1,31 +1,53 @@
-import { ShieldCheck, Trophy, X } from 'lucide-react';
+import { ShieldCheck } from 'lucide-react';
 import { RANK_TIERS } from '../data/gameConfig';
 import { PlayerProgress } from '../types/game';
+import { TrophyGoldIcon } from './GameIcons';
+import MenuGuideCard, { TourCloseButton } from './MenuGuideCard';
 import RankEmblem from './RankEmblem';
 
 interface RanksModalProps {
   progress: PlayerProgress;
+  showGuide: boolean;
+  highlightClose?: boolean;
+  onDismissGuide: () => void;
   onClose: () => void;
 }
 
-export default function RanksModal({ progress, onClose }: RanksModalProps) {
+export default function RanksModal({
+  progress,
+  showGuide,
+  highlightClose = false,
+  onDismissGuide,
+  onClose,
+}: RanksModalProps) {
   return (
     <div className="modal-backdrop" role="dialog" aria-modal="true">
       <div className="modal-card">
         <div className="row-between">
           <div className="row-center">
-            <Trophy size={20} color="var(--gold)" />
-            <h2 style={{ margin: 0, fontSize: '1.12em' }}>Patentes (21 Níveis)</h2>
+            <TrophyGoldIcon size={22} />
+            <h2 className="title-gold" style={{ margin: 0, fontSize: '1.14em' }}>Patentes (21 Níveis)</h2>
           </div>
-          <button className="icon-circle-btn" onClick={onClose} aria-label="Fechar">
-            <X size={18} />
-          </button>
+          <TourCloseButton onClick={onClose} highlight={highlightClose} ariaLabel="Fechar" />
         </div>
 
         <p className="muted" style={{ margin: 0 }}>
           Sua pontuação atual: <strong className="tabular">{progress.pontosPatente} pts</strong>.
           Ao subir de patente, você ganha 2 rodadas de proteção contra rebaixamento.
         </p>
+
+        {showGuide && (
+          <MenuGuideCard
+            icon={<TrophyGoldIcon size={20} />}
+            title="Como funcionam as Patentes"
+            tips={[
+              'São 21 níveis bíblicos — de Ouvinte I até Guardião da Palavra.',
+              'Acertar perguntas soma pontos de patente; errar sem proteção pode reduzir pontos.',
+              'Ao subir de nível você ganha 2 rodadas de proteção e pode conquistar o selo Invicto.',
+            ]}
+            onDismiss={onDismissGuide}
+          />
+        )}
 
         <div className="rank-timeline">
           {RANK_TIERS.map((r) => {

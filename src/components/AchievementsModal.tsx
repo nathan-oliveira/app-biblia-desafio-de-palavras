@@ -1,10 +1,15 @@
-import { Award, CheckCircle2, Film, X } from 'lucide-react';
+import { CheckCircle2, Film } from 'lucide-react';
 import { ACHIEVEMENTS } from '../data/gameConfig';
 import { PlayerProgress } from '../types/game';
+import { RibbonMedalIcon } from './GameIcons';
+import MenuGuideCard, { TourCloseButton } from './MenuGuideCard';
 
 interface AchievementsModalProps {
   progress: PlayerProgress;
   doubledIds: string[];
+  showGuide: boolean;
+  highlightClose?: boolean;
+  onDismissGuide: () => void;
   onDoubleAchievement: (achievementId: string, coins: number) => void;
   onClose: () => void;
 }
@@ -12,6 +17,9 @@ interface AchievementsModalProps {
 export default function AchievementsModal({
   progress,
   doubledIds,
+  showGuide,
+  highlightClose = false,
+  onDismissGuide,
   onDoubleAchievement,
   onClose,
 }: AchievementsModalProps) {
@@ -20,15 +28,25 @@ export default function AchievementsModal({
       <div className="modal-card">
         <div className="row-between">
           <div className="row-center">
-            <Award size={20} color="var(--gold)" />
-            <h2 style={{ margin: 0, fontSize: '1.1em' }}>Conquistas</h2>
+            <RibbonMedalIcon size={22} />
+            <h2 className="title-gold" style={{ margin: 0, fontSize: '1.14em' }}>Conquistas</h2>
           </div>
-          <button className="icon-circle-btn" onClick={onClose} aria-label="Fechar">
-            <X size={18} />
-          </button>
+          <TourCloseButton onClick={onClose} highlight={highlightClose} ariaLabel="Fechar" />
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+          {showGuide && (
+            <MenuGuideCard
+              icon={<RibbonMedalIcon size={20} />}
+              title="Como funcionam as Conquistas"
+              tips={[
+                'Complete metas especiais enquanto joga para desbloquear medalhas permanentes.',
+                'Cada conquista dá Moedas de Sabedoria como recompensa.',
+                'Após desbloquear, você pode tocar em Resgatar em Dobro para ganhar o dobro de moedas!',
+              ]}
+              onDismiss={onDismissGuide}
+            />
+          )}
           {ACHIEVEMENTS.map((ach) => {
             const unlocked = progress.conquistasDesbloqueadas.includes(ach.id);
             const alreadyDoubled = doubledIds.includes(ach.id);

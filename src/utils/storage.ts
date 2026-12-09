@@ -64,6 +64,18 @@ function mergeProgress(parsed: Partial<PlayerProgress>): PlayerProgress {
     conquistasDesbloqueadas: Array.isArray(parsed.conquistasDesbloqueadas)
       ? parsed.conquistasDesbloqueadas
       : [],
+    tutorialConcluido:
+      typeof parsed.tutorialConcluido === 'boolean'
+        ? parsed.tutorialConcluido
+        : (parsed.faseAtual ?? 1) > 1 || (parsed.estatisticas?.totalRespondidas ?? 0) > 0,
+    tutorialQuizConcluido:
+      typeof parsed.tutorialQuizConcluido === 'boolean'
+        ? parsed.tutorialQuizConcluido
+        : (parsed.faseAtual ?? 1) > 1 || (parsed.estatisticas?.totalRespondidas ?? 0) > 0,
+    tutoriaisMenus: {
+      ...INITIAL_PROGRESS.tutoriaisMenus,
+      ...(parsed.tutoriaisMenus || {}),
+    },
   };
 
   // Reset diário do Desafio Diário preservando dias seguidos se jogou ontem

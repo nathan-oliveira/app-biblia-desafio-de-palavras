@@ -1,4 +1,5 @@
-import { Check, Compass, Lock, Play, X } from 'lucide-react';
+import { ArrowUp, Check, Lock, X } from 'lucide-react';
+import { CompassGoldIcon, PlayBadgeIcon } from './GameIcons';
 import { useEffect, useRef, useState } from 'react';
 import {
   BIBLICAL_CITIES,
@@ -9,15 +10,22 @@ import {
 import { PlayerProgress } from '../types/game';
 import LionMascot from './LionMascot';
 import { MapLandmark } from './MapLandmark';
+import MenuGuideCard, { TourCloseButton } from './MenuGuideCard';
 
 interface JourneyMapModalProps {
   progress: PlayerProgress;
+  showGuide: boolean;
+  highlightClose?: boolean;
+  onDismissGuide: () => void;
   onPlayFromMap: () => void;
   onClose: () => void;
 }
 
 export default function JourneyMapModal({
   progress,
+  showGuide,
+  highlightClose = false,
+  onDismissGuide,
   onPlayFromMap,
   onClose,
 }: JourneyMapModalProps) {
@@ -25,7 +33,17 @@ export default function JourneyMapModal({
   const [selectedChapter, setSelectedChapter] = useState<1 | 2 | 3>(currentCity.mapChapter);
   const [previewCity, setPreviewCity] = useState<BiblicalCity | null>(null);
   const [mapImgFailed, setMapImgFailed] = useState<Record<number, boolean>>({});
+  const [visitedMaps, setVisitedMaps] = useState<Record<1 | 2 | 3, boolean>>({
+    1: currentCity.mapChapter === 1,
+    2: currentCity.mapChapter === 2,
+    3: currentCity.mapChapter === 3,
+  });
   const currentCityRef = useRef<HTMLDivElement | null>(null);
+
+  const nextGuideMapId = showGuide
+    ? (([2, 3, 1].find((id) => !visitedMaps[id as 1 | 2 | 3]) as 1 | 2 | 3 | undefined) ?? null)
+    : null;
+  const allMapsVisited = visitedMaps[1] && visitedMaps[2] && visitedMaps[3];
 
   const citiesInChapter = BIBLICAL_CITIES.filter((c) => c.mapChapter === selectedChapter);
   const completedCitiesCount = BIBLICAL_CITIES.filter(
@@ -85,13 +103,11 @@ export default function JourneyMapModal({
         >
           <div className="row-between">
             <div className="row-center">
-              <button className="icon-circle-btn" onClick={onClose} aria-label="Voltar">
-                <X size={18} />
-              </button>
+              <TourCloseButton onClick={onClose} highlight={highlightClose} ariaLabel="Voltar" />
               <div>
                 <div className="row-center">
-                  <Compass size={18} color="var(--gold)" />
-                  <h2 style={{ margin: 0, fontSize: '1.08em' }}>O Caminho</h2>
+                  <CompassGoldIcon size={20} />
+                  <h2 className="title-gold" style={{ margin: 0, fontSize: '1.12em' }}>O Caminho</h2>
                 </div>
                 <span className="muted" style={{ fontSize: '0.78em' }}>
                   {activeChapterInfo.title}
@@ -105,20 +121,83 @@ export default function JourneyMapModal({
           </div>
 
           <div className="grid-3">
-            {MAP_CHAPTERS.map((chap) => (
-              <button
-                key={chap.id}
-                className={`btn ${selectedChapter === chap.id ? 'btn-gold' : 'btn-secondary'}`}
-                style={{ padding: '7px 6px', fontSize: '0.76em', borderRadius: 10 }}
-                onClick={() => {
-                  setPreviewCity(null);
-                  setSelectedChapter(chap.id);
-                }}
-              >
-                {chap.shortLabel}
-              </button>
-            ))}
+            {MAP_CHAPTERS.map((chap) => {
+              const isHighlightedTab = nextGuideMapId === chap.id;
+              const isVisitedTab = showGuide && visitedMaps[chap.id];
+              return (
+                <div key={chap.id} style={{ position: 'relative' }}>
+                  <button
+                    className={`btn btn-full ${selectedChapter === chap.id ? 'btn-gold' : 'btn-secondary'}`}
+                    style={{
+                      padding: '8px 6px',
+                      fontSize: '0.8em',
+                      fontWeight: 700,
+                      borderRadius: 10,
+                      letterSpacing: '0.01em',
+                      borderColor: isHighlightedTab ? 'var(--gold-bright)' : undefined,
+                      boxShadow: isHighlightedTab ? '0 0 14px rgba(245, 196, 81, 0.55)' : undefined,
+                    }}
+                    onClick={() => {
+                      setPreviewCity(null);
+                      setSelectedChapter(chap.id);
+                      if (showGuide) {
+                        setVisitedMaps((prev) => ({ ...prev, [chap.id]: true }));
+                      }
+                    }}
+                  >
+                    <span>{chap.shortLabel}</span>
+                    {isVisitedTab && <Check size={13} strokeWidth={2.8} />}
+                  </button>
+                  {isHighlightedTab && (
+                    <div
+                      aria-hidden="true"
+                      style={{
+                        position: 'absolute',
+                        left: '50%',
+                        top: 'calc(100% + 4px)',
+                        zIndex: 20,
+                        pointerEvents: 'none',
+                        animation: 'tourArrowBounce 0.9s ease-in-out infinite',
+                        filter: 'drop-shadow(0 3px 8px rgba(0, 0, 0, 0.6))',
+                      }}
+                    >
+                      <div
+                        style={{
+                          width: 24,
+                          height: 24,
+                          borderRadius: '50%',
+                          background: 'linear-gradient(180deg, #ffe07d 0%, #e7a424 100%)',
+                          border: '2px solid #fff6cf',
+                          color: '#1c1104',
+                          display: 'flex',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                        }}
+                      >
+                        <ArrowUp size={14} strokeWidth={2.8} />
+                      </div>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
           </div>
+
+          {showGuide && (
+            <MenuGuideCard
+              icon={<CompassGoldIcon size={20} />}
+              title="Como funciona O Caminho"
+              tips={[
+                nextGuideMapId
+                  ? `Toque na aba "${MAP_CHAPTERS.find((m) => m.id === nextGuideMapId)?.shortLabel}" acima para conhecer os 3 mapas.`
+                  : 'Você explorou os 3 mapas: Jesus, Apóstolos e Profetas (30 cidades ao todo)!',
+                'O leãozinho mostra em qual cidade você está agora; cada cidade tem 30 fases.',
+                'Toque em qualquer cidade desbloqueada para ver detalhes ou no botão dourado abaixo para jogar.',
+              ]}
+              showDismissArrow={allMapsVisited}
+              onDismiss={onDismissGuide}
+            />
+          )}
         </div>
 
         {/* Área Rolável com Aspect Ratio Fixo (400 / 900) para nunca desalinhar */}
@@ -258,7 +337,7 @@ export default function JourneyMapModal({
                         marginBottom: 2,
                       }}
                     >
-                      <Play size={12} /> CONTINUAR AQUI
+                      <PlayBadgeIcon size={14} dark /> CONTINUAR AQUI
                     </button>
                   )}
 
@@ -387,7 +466,7 @@ export default function JourneyMapModal({
             zIndex: 6,
           }}
         >
-          <Play size={22} />
+          <PlayBadgeIcon size={24} dark />
         </button>
       </div>
     </div>

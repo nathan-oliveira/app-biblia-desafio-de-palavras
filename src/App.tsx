@@ -4,6 +4,7 @@ import BiblicalBackdrop from './components/BiblicalBackdrop';
 import DailyChallengeModal from './components/DailyChallengeModal';
 import HomeScreen from './components/HomeScreen';
 import JourneyMapModal from './components/JourneyMapModal';
+import OnboardingTour from './components/OnboardingTour';
 import QuizScreen, { QuizAnswerOutcome } from './components/QuizScreen';
 import RanksModal from './components/RanksModal';
 import ReviewErrorsModal from './components/ReviewErrorsModal';
@@ -57,6 +58,7 @@ export default function App() {
   const [modal, setModal] = useState<ActiveModal>(null);
   const [giftBusy, setGiftBusy] = useState(false);
   const [doubledAchIds, setDoubledAchIds] = useState<string[]>([]);
+  const [tourStep, setTourStep] = useState(0);
 
   useEffect(() => {
     void initAdMob();
@@ -340,6 +342,10 @@ export default function App() {
             onGrantBonusCoins={handleGrantBonusCoins}
             onGrantHonorPoints={handleGrantHonorPoints}
             onDoubleChest={handleDoubleChest}
+            showQuizTutorial={!progress.tutorialQuizConcluido}
+            onFinishQuizTutorial={() =>
+              commitProgress({ ...progress, tutorialQuizConcluido: true })
+            }
           />
         ) : (
           <HomeScreen
@@ -360,6 +366,14 @@ export default function App() {
       {modal === 'map' && (
         <JourneyMapModal
           progress={progress}
+          showGuide={!progress.tutoriaisMenus.mapa}
+          highlightClose={!progress.tutorialConcluido && progress.tutoriaisMenus.mapa}
+          onDismissGuide={() =>
+            commitProgress({
+              ...progress,
+              tutoriaisMenus: { ...progress.tutoriaisMenus, mapa: true },
+            })
+          }
           onPlayFromMap={() => setInQuiz(true)}
           onClose={() => setModal(null)}
         />
@@ -378,12 +392,33 @@ export default function App() {
         />
       )}
 
-      {modal === 'ranks' && <RanksModal progress={progress} onClose={() => setModal(null)} />}
+      {modal === 'ranks' && (
+        <RanksModal
+          progress={progress}
+          showGuide={!progress.tutoriaisMenus.patentes}
+          highlightClose={!progress.tutorialConcluido && progress.tutoriaisMenus.patentes}
+          onDismissGuide={() =>
+            commitProgress({
+              ...progress,
+              tutoriaisMenus: { ...progress.tutoriaisMenus, patentes: true },
+            })
+          }
+          onClose={() => setModal(null)}
+        />
+      )}
 
       {modal === 'achievements' && (
         <AchievementsModal
           progress={progress}
           doubledIds={doubledAchIds}
+          showGuide={!progress.tutoriaisMenus.conquistas}
+          highlightClose={!progress.tutorialConcluido && progress.tutoriaisMenus.conquistas}
+          onDismissGuide={() =>
+            commitProgress({
+              ...progress,
+              tutoriaisMenus: { ...progress.tutoriaisMenus, conquistas: true },
+            })
+          }
           onDoubleAchievement={handleDoubleAchievement}
           onClose={() => setModal(null)}
         />
@@ -393,8 +428,21 @@ export default function App() {
         <ReviewErrorsModal
           errorIds={progress.errosRecentesIds}
           vibracaoAtiva={progress.configuracoes.vibracaoAtiva}
+          showGuide={!progress.tutoriaisMenus.revisao}
+          highlightClose={!progress.tutorialConcluido && progress.tutoriaisMenus.revisao}
+          onDismissGuide={() =>
+            commitProgress({
+              ...progress,
+              tutoriaisMenus: { ...progress.tutoriaisMenus, revisao: true },
+            })
+          }
           onResolvedQuestion={handleResolvedReview}
-          onClose={() => setModal(null)}
+          onClose={() => {
+            setModal(null);
+            if (!progress.tutorialConcluido && tourStep === 8) {
+              setTourStep(9);
+            }
+          }}
         />
       )}
 
@@ -413,8 +461,45 @@ export default function App() {
             setProgress(restored);
             return true;
           }}
+          onReplayTutorial={() => {
+            setModal(null);
+            setTourStep(0);
+            commitProgress({
+              ...progress,
+              tutorialConcluido: false,
+              tutorialQuizConcluido: false,
+              tutoriaisMenus: {
+                mapa: false,
+                patentes: false,
+                conquistas: false,
+                revisao: false,
+              },
+            });
+          }}
           onResetAll={() => setProgress(resetProgress())}
           onClose={() => setModal(null)}
+        />
+      )}
+
+      {!inQuiz && !modal && !progress.tutorialConcluido && (
+        <OnboardingTour
+          stepIndex={tourStep}
+          onStepChange={setTourStep}
+          onSelectDockMenu={(menu) => {
+            if (menu !== 'review') {
+              setTourStep((s) => s + 1);
+            }
+            setModal(menu);
+          }}
+          onStartFirstPhase={() => {
+            setTourStep(0);
+            commitProgress({ ...progress, tutorialConcluido: true });
+            setInQuiz(true);
+          }}
+          onFinish={() => {
+            setTourStep(0);
+            commitProgress({ ...progress, tutorialConcluido: true });
+          }}
         />
       )}
     </div>

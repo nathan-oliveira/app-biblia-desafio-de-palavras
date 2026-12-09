@@ -2,7 +2,6 @@ import {
   ArrowLeft,
   BookOpen,
   CheckCircle2,
-  Clock,
   Coins,
   Eye,
   Film,
@@ -27,8 +26,9 @@ import { canSkipPhaseInBlock, getSkipPhaseCost } from '../utils/economyLogic';
 import { vibratePattern } from '../utils/haptics';
 import { getQuestionForPhase } from '../utils/questionLoader';
 import { getRankById, isSpecialPhase } from '../utils/rankLogic';
-import { ChestIcon, CoinIcon, StreakFlameIcon } from './GameIcons';
+import { ChestIcon, CoinIcon, SparkleStarIcon, StreakFlameIcon } from './GameIcons';
 import LionMascot from './LionMascot';
+import QuizTutorialOverlay from './QuizTutorialOverlay';
 
 export interface QuizAnswerOutcome {
   pointsDelta: number;
@@ -57,6 +57,8 @@ interface QuizScreenProps {
   onGrantBonusCoins: (coins: number) => void;
   onGrantHonorPoints: (pts: number) => void;
   onDoubleChest: () => void;
+  showQuizTutorial?: boolean;
+  onFinishQuizTutorial?: () => void;
 }
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D'];
@@ -74,6 +76,8 @@ export default function QuizScreen({
   onGrantBonusCoins,
   onGrantHonorPoints,
   onDoubleChest,
+  showQuizTutorial = false,
+  onFinishQuizTutorial,
 }: QuizScreenProps) {
   const [question, setQuestion] = useState<Question | null>(null);
   const [loading, setLoading] = useState(true);
@@ -244,7 +248,7 @@ export default function QuizScreen({
         </button>
 
         <div style={{ textAlign: 'center' }}>
-          <strong style={{ fontSize: '0.92em' }}>{currentCity.name}</strong>
+          <strong className="display-serif text-gold" style={{ fontSize: '0.96em' }}>{currentCity.name}</strong>
           <div className="muted" style={{ fontSize: '0.72em' }}>
             {rank.tituloCompleto}
           </div>
@@ -281,7 +285,7 @@ export default function QuizScreen({
         />
         {special && (
           <div className="badge badge-gold tabular">
-            <Clock size={13} /> Especial 2x • {timerLeft}s
+            <SparkleStarIcon size={14} /> Especial 2x • {timerLeft}s
           </div>
         )}
       </div>
@@ -290,7 +294,7 @@ export default function QuizScreen({
         <div className="card">Carregando desafio bíblico...</div>
       ) : (
         <div className="quiz-body question-enter" key={fase}>
-          <section className="question-card-pro">
+          <section data-quiz-tour="question" className="question-card-pro">
             <div className="question-card-banner">
               <span className="tabular">
                 Fase {fase} • {question.categoria}
@@ -348,7 +352,7 @@ export default function QuizScreen({
           </div>
 
           {selected === null && !secondChanceOffered && (
-            <div className="grid-3 quiz-footer-dock">
+            <div data-quiz-tour="powerups" className="grid-3 quiz-footer-dock">
               <button
                 className="powerup-btn"
                 onClick={handleFiftyFifty}
@@ -567,6 +571,10 @@ export default function QuizScreen({
             </div>
           )}
         </div>
+      )}
+
+      {fase === 1 && showQuizTutorial && !loading && question && onFinishQuizTutorial && (
+        <QuizTutorialOverlay onFinish={onFinishQuizTutorial} />
       )}
     </>
   );

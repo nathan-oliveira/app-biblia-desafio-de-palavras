@@ -1,12 +1,17 @@
-import { BookOpen, CheckCircle2, RotateCcw, X, XCircle } from 'lucide-react';
+import { BookOpen, CheckCircle2, XCircle } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { Question } from '../types/game';
 import { vibratePattern } from '../utils/haptics';
 import { getQuestionsByIds } from '../utils/questionLoader';
+import { ReviewCyanIcon } from './GameIcons';
+import MenuGuideCard, { TourCloseButton } from './MenuGuideCard';
 
 interface ReviewErrorsModalProps {
   errorIds: number[];
   vibracaoAtiva: boolean;
+  showGuide: boolean;
+  highlightClose?: boolean;
+  onDismissGuide: () => void;
   onResolvedQuestion: (questionId: number) => void;
   onClose: () => void;
 }
@@ -14,6 +19,9 @@ interface ReviewErrorsModalProps {
 export default function ReviewErrorsModal({
   errorIds,
   vibracaoAtiva,
+  showGuide,
+  highlightClose = false,
+  onDismissGuide,
   onResolvedQuestion,
   onClose,
 }: ReviewErrorsModalProps) {
@@ -62,13 +70,23 @@ export default function ReviewErrorsModal({
       <div className="modal-card">
         <div className="row-between">
           <div className="row-center">
-            <RotateCcw size={20} color="var(--primary)" />
-            <h2 style={{ margin: 0, fontSize: '1.1em' }}>Revisão de Erros</h2>
+            <ReviewCyanIcon size={22} />
+            <h2 className="display-serif text-cyan" style={{ margin: 0, fontSize: '1.12em' }}>Revisão de Erros</h2>
           </div>
-          <button className="icon-circle-btn" onClick={onClose} aria-label="Fechar">
-            <X size={18} />
-          </button>
+          <TourCloseButton onClick={onClose} highlight={highlightClose} ariaLabel="Fechar" />
         </div>
+
+        {showGuide && (
+          <MenuGuideCard
+            icon={<ReviewCyanIcon size={20} />}
+            title="Como funciona a Revisão"
+            tips={[
+              'Sempre que você errar uma pergunta nas fases, ela é salva automaticamente aqui.',
+              'Quando acertar uma pergunta na Revisão, ela sai da lista e você fixa o conteúdo bíblico.',
+            ]}
+            onDismiss={onDismissGuide}
+          />
+        )}
 
         {loading ? (
           <p className="muted">Carregando perguntas...</p>

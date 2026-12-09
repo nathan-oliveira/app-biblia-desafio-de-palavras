@@ -1,10 +1,11 @@
-import { Calendar, CheckCircle2, Film, Sparkles, X, XCircle } from 'lucide-react';
+import { CheckCircle2, Film, Sparkles, X, XCircle } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { REWARD_DESAFIO_DIARIO_MOEDAS } from '../data/gameConfig';
 import { PlayerProgress, Question } from '../types/game';
 import { vibratePattern } from '../utils/haptics';
 import { getDailyChallengeQuestion } from '../utils/questionLoader';
 import { getTodayKey } from '../utils/storage';
+import { CalendarGoldIcon } from './GameIcons';
 
 interface DailyChallengeModalProps {
   progress: PlayerProgress;
@@ -59,8 +60,8 @@ export default function DailyChallengeModal({
       <div className="modal-card">
         <div className="row-between">
           <div className="row-center">
-            <Calendar size={20} color="var(--primary)" />
-            <h2 style={{ margin: 0, fontSize: '1.1em' }}>Desafio Diário</h2>
+            <CalendarGoldIcon size={22} />
+            <h2 className="title-gold" style={{ margin: 0, fontSize: '1.14em' }}>Desafio Diário</h2>
           </div>
           <button className="icon-circle-btn" onClick={onClose} aria-label="Fechar">
             <X size={18} />

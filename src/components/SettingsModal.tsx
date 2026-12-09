@@ -1,4 +1,4 @@
-import { Copy, Download, Moon, RotateCcw, Sun, Upload, Vibrate, X } from 'lucide-react';
+import { Copy, Download, HelpCircle, Moon, RotateCcw, Sun, Upload, Vibrate, X } from 'lucide-react';
 import { useState } from 'react';
 import { FontScale, PlayerProgress, ThemeMode } from '../types/game';
 import { exportProgressBase64 } from '../utils/storage';
@@ -7,6 +7,7 @@ interface SettingsModalProps {
   progress: PlayerProgress;
   onUpdateSettings: (partial: Partial<PlayerProgress['configuracoes']>) => void;
   onImportBase64: (code: string) => boolean;
+  onReplayTutorial: () => void;
   onResetAll: () => void;
   onClose: () => void;
 }
@@ -15,6 +16,7 @@ export default function SettingsModal({
   progress,
   onUpdateSettings,
   onImportBase64,
+  onReplayTutorial,
   onResetAll,
   onClose,
 }: SettingsModalProps) {
@@ -143,6 +145,10 @@ export default function SettingsModal({
         </div>
 
         {feedback && <div className="badge badge-success">{feedback}</div>}
+
+        <button className="btn btn-secondary btn-full" onClick={onReplayTutorial}>
+          <HelpCircle size={16} color="var(--gold)" /> Rever Tutorial Inicial
+        </button>
 
         <button className="btn btn-secondary btn-full" onClick={handleReset} style={{ color: 'var(--danger)' }}>
           <RotateCcw size={16} /> Zerar Progresso

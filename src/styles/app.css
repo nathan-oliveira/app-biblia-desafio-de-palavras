@@ -71,8 +71,39 @@ body,
   font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
 }
 
-.question-text {
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.question-text,
+.display-serif,
+h1,
+h2 {
   font-family: 'Lora', Georgia, serif;
+}
+
+.title-gold {
+  color: #7c470b;
+}
+
+.theme-escuro .title-gold {
+  background: linear-gradient(180deg, #fff6d6 0%, #f5c451 58%, #d6931a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gold {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.text-cyan {
+  color: var(--cyan);
+  font-weight: 700;
 }
 
 .question-enter {
@@ -341,9 +372,23 @@ body,
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
-  color: var(--primary-text);
-  box-shadow: var(--glow-gold);
+  background: linear-gradient(180deg, #ffd66b 0%, #e7a424 55%, #c7820d 100%);
+  color: #1c1104;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    0 4px 0 #8a5608,
+    0 8px 20px rgba(229, 163, 36, 0.3);
+}
+
+.btn-primary:active:not(:disabled),
+.btn-gold:active:not(:disabled) {
+  transform: translateY(2px) scale(0.99);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    0 2px 0 #8a5608,
+    0 4px 10px rgba(229, 163, 36, 0.25);
 }
 
 .btn-cta-shimmer::after {
@@ -353,7 +398,7 @@ body,
   left: -60%;
   width: 45%;
   height: 200%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.32), transparent);
   transform: rotate(22deg);
   animation: shimmerSweep 3.4s ease-in-out infinite;
 }
@@ -362,13 +407,17 @@ body,
   background: var(--bg-card);
   color: var(--text);
   border: 1px solid var(--border);
-  box-shadow: var(--shadow);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), var(--shadow);
 }
 
 .btn-gold {
-  background: linear-gradient(135deg, #f5c451 0%, #c68616 100%);
+  background: linear-gradient(180deg, #ffe07d 0%, #f0b232 55%, #c68616 100%);
   color: #1a1205;
-  box-shadow: var(--glow-gold);
+  font-weight: 800;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    0 3px 0 #8a5608,
+    var(--glow-gold);
 }
 
 .btn-full {
@@ -542,15 +591,37 @@ body,
   background: var(--bg-card);
   backdrop-filter: blur(12px);
   color: var(--text);
-  padding: 12px 8px;
+  padding: 10px 6px 11px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
-  font-size: 0.8em;
+  gap: 5px;
+  font-size: 0.78em;
   font-weight: 700;
+  letter-spacing: 0.01em;
   cursor: pointer;
-  box-shadow: var(--shadow);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), var(--shadow);
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+
+.dock-btn:active {
+  transform: scale(0.96);
+}
+
+.dock-icon-wrap {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: rgba(245, 196, 81, 0.1);
+  border: 1px solid rgba(245, 196, 81, 0.22);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dock-icon-wrap.cyan {
+  background: rgba(56, 189, 248, 0.1);
+  border-color: rgba(56, 189, 248, 0.26);
 }
 
 .dock-count {
@@ -803,4 +874,9 @@ body,
 @keyframes questionEnter {
   from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes tourArrowBounce {
+  0%, 100% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, -9px); }
 }
