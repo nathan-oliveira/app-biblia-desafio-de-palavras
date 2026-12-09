@@ -82,7 +82,7 @@ export default function DailyChallengeModal({
             </p>
             {!progress.desafioDiario.rodadaExtraUsadaHoje && (
               <button className="btn btn-gold btn-full" onClick={handleStartExtra}>
-                <Film size={17} /> Jogar Rodada Extra (Anúncio)
+                <Film size={17} /> Jogar Rodada Extra
               </button>
             )}
           </div>
@@ -135,7 +135,7 @@ export default function DailyChallengeModal({
                         setDoubled(true);
                       }}
                     >
-                      <Sparkles size={16} /> Dobrar +{REWARD_DESAFIO_DIARIO_MOEDAS} Moedas (Anúncio)
+                      <Sparkles size={16} /> Dobrar Recompensa (+{REWARD_DESAFIO_DIARIO_MOEDAS})
                     </button>
                   )}
                   <button className="btn btn-primary btn-full" onClick={onClose}>

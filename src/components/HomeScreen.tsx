@@ -2,9 +2,7 @@ import {
   Award,
   BookOpen,
   Calendar,
-  Coins,
   Compass,
-  Flame,
   Gift,
   MapPin,
   Play,
@@ -21,6 +19,7 @@ import {
 import { getCityForPhase } from '../data/journeyMapData';
 import { PlayerProgress } from '../types/game';
 import { getNextRank, getRankById, isSpecialPhase } from '../utils/rankLogic';
+import { CoinIcon, StreakFlameIcon } from './GameIcons';
 import RankEmblem from './RankEmblem';
 
 interface HomeScreenProps {
@@ -74,11 +73,11 @@ export default function HomeScreen({
       <header className="row-between">
         <div className="row-center">
           <div className="hud-pill hud-pill-gold tabular">
-            <Coins size={16} />
+            <CoinIcon size={17} />
             <span>{progress.moedasSabedoria}</span>
           </div>
           <div className="hud-pill tabular">
-            <Flame size={15} color="#f97316" />
+            <StreakFlameIcon size={16} />
             <span>{progress.streakAtual}</span>
           </div>
         </div>

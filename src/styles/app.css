@@ -68,7 +68,15 @@ body,
   margin: 0;
   padding: 0;
   min-height: 100%;
-  font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.question-text {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.question-enter {
+  animation: questionEnter 0.28s ease;
 }
 
 .tabular {
@@ -790,4 +798,9 @@ body,
 @keyframes mascotBounce {
   from { transform: translateY(0) scale(1); }
   to { transform: translateY(-7px) scale(1.05); }
+}
+
+@keyframes questionEnter {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
 }

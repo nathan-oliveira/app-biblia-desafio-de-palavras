@@ -128,3 +128,15 @@
   * **U3:** Ícones customizados duotone/metálicos (`GameIcons.tsx`);
   * **U4:** Fundos com mais profundidade (`BiblicalBackdrop.tsx`) + integração com `plano_mapa_ilustrado.md`;
   * **U5:** Micro-animações de transição entre perguntas e polimento final.
+
+### UI v2, Mapa Alinhado e Plano de Imagens Executados (2026-12-09)
+* **Executado `plano_ui_geral_v2.md` (U1–U5):**
+  * Removidos todos os `"(Anúncio)"` restantes em `AchievementsModal.tsx`, `DailyChallengeModal.tsx` e `QuizScreen.tsx` (mantendo os anúncios ativos).
+  * Instaladas fontes locais offline `@fontsource/plus-jakarta-sans` e `@fontsource/lora` em `src/main.tsx` + `src/styles/app.css`.
+  * Criado `src/components/GameIcons.tsx` (`CoinIcon`, `StreakFlameIcon`, `ChestIcon`) e aplicada animação `questionEnter`.
+* **Executado `plano_mapa_ilustrado.md` (M1–M4):**
+  * Atualizado `src/data/journeyMapData.ts` com `landmarkType` e coordenadas em `%` (`xPct`, `yPct`).
+  * Criado `src/components/MapLandmark.tsx` desenhando construções/ilhas alinhadas abaixo de cada pino.
+  * Atualizado `src/components/JourneyMapModal.tsx` com `aspect-ratio: 400 / 900`, suporte a `public/assets/maps/mapa_1..3.jpg`, auto-scroll para a cidade atual, preview ao clicar nas cidades e botão flutuante rápido.
+* **Criado `plano_imagens_assets.md`** listando todas as imagens futuras (`playstore-icon-512.png`, `playstore-banner-1024x500.png`, `mascot.png`, `scenes/scene_0..5.jpg`, `maps/mapa_1..3.jpg`) com dimensões e prompts.
+* Validado com `npm run build` + `npx cap sync` (`0` erros).

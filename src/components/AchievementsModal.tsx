@@ -53,7 +53,7 @@ export default function AchievementsModal({
                     style={{ marginTop: 10, padding: '8px 12px', fontSize: '0.86em' }}
                     onClick={() => onDoubleAchievement(ach.id, ach.recompensaMoedas)}
                   >
-                    <Film size={15} /> Resgatar +{ach.recompensaMoedas} Moedas em Dobro (Anúncio)
+                    <Film size={15} /> Resgatar em Dobro (+{ach.recompensaMoedas})
                   </button>
                 )}
               </div>

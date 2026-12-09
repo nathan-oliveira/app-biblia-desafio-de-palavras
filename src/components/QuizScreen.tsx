@@ -6,7 +6,6 @@ import {
   Coins,
   Eye,
   Film,
-  Flame,
   Scissors,
   ShieldAlert,
   SkipForward,
@@ -28,6 +27,7 @@ import { canSkipPhaseInBlock, getSkipPhaseCost } from '../utils/economyLogic';
 import { vibratePattern } from '../utils/haptics';
 import { getQuestionForPhase } from '../utils/questionLoader';
 import { getRankById, isSpecialPhase } from '../utils/rankLogic';
+import { ChestIcon, CoinIcon, StreakFlameIcon } from './GameIcons';
 import LionMascot from './LionMascot';
 
 export interface QuizAnswerOutcome {
@@ -252,10 +252,10 @@ export default function QuizScreen({
 
         <div className="row-center">
           <span className="hud-pill tabular" style={{ padding: '5px 10px' }}>
-            <Flame size={14} color="#f97316" /> {progress.streakAtual}
+            <StreakFlameIcon size={15} /> {progress.streakAtual}
           </span>
           <span className="hud-pill hud-pill-gold tabular" style={{ padding: '5px 10px' }}>
-            <Coins size={14} /> {progress.moedasSabedoria}
+            <CoinIcon size={16} /> {progress.moedasSabedoria}
           </span>
         </div>
       </header>
@@ -289,7 +289,7 @@ export default function QuizScreen({
       {loading || !question ? (
         <div className="card">Carregando desafio bíblico...</div>
       ) : (
-        <div className="quiz-body">
+        <div className="quiz-body question-enter" key={fase}>
           <section className="question-card-pro">
             <div className="question-card-banner">
               <span className="tabular">
@@ -304,7 +304,7 @@ export default function QuizScreen({
               </span>
             </div>
             <div className="question-card-body">
-              <h2 style={{ margin: 0, fontSize: '1.14em', lineHeight: 1.45, fontWeight: 600 }}>
+              <h2 className="question-text" style={{ margin: 0, fontSize: '1.16em', lineHeight: 1.48, fontWeight: 700 }}>
                 {question.pergunta}
               </h2>
               {showRefHint && (
@@ -489,7 +489,10 @@ export default function QuizScreen({
                     gap: 8,
                   }}
                 >
-                  <strong>Baú de Sabedoria (Bloco de 25 Fases)!</strong>
+                  <div className="row-center">
+                    <ChestIcon size={22} />
+                    <strong>Baú de Sabedoria (Bloco de 25 Fases)!</strong>
+                  </div>
                   <span className="muted">
                     Você ganhou +{BAU_SABEDORIA_MOEDAS} moedas + 1 dica 50/50 pela sua precisão!
                   </span>
@@ -504,7 +507,7 @@ export default function QuizScreen({
                         }
                       }}
                     >
-                      <Film size={16} /> Abrir Baú em Dobro (Anúncio)
+                      <Film size={16} /> Abrir Baú em Dobro
                     </button>
                   )}
                 </div>
@@ -554,7 +557,7 @@ export default function QuizScreen({
                     }
                   }}
                 >
-                  <Sparkles size={15} /> Bônus de Honra: +25 pts de Patente (Anúncio)
+                  <Sparkles size={15} /> Bônus de Honra (+25 pts)
                 </button>
               )}
 
