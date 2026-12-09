@@ -5,11 +5,8 @@ import {
   CheckCircle2,
   Clock,
   Coins,
-  Eye,
   Film,
-  Scissors,
   ShieldAlert,
-  SkipForward,
   Sparkles,
   Trophy,
   XCircle,
@@ -28,7 +25,16 @@ import { canSkipPhaseInBlock, getSkipPhaseCost } from '../utils/economyLogic';
 import { vibratePattern } from '../utils/haptics';
 import { getQuestionForPhase } from '../utils/questionLoader';
 import { getRankById, isSpecialPhase } from '../utils/rankLogic';
-import { CelebrationIcon, ChestIcon, CoinIcon, SparkleStarIcon, StreakFlameIcon } from './GameIcons';
+import {
+  CelebrationIcon,
+  ChestIcon,
+  CoinIcon,
+  ReferenceEyeIcon,
+  ScissorsGoldIcon,
+  SkipGoldIcon,
+  SparkleStarIcon,
+  StreakFlameIcon,
+} from './GameIcons';
 import LionMascot from './LionMascot';
 import QuizTutorialOverlay from './QuizTutorialOverlay';
 
@@ -163,14 +169,19 @@ export default function QuizScreen({
     setQuizzesInSession((c) => c + 1);
   };
 
-  const handleSkipAfterErrorWithAd = async () => {
+  const handleSkipAfterError = async () => {
     if (!question) return;
+    if (progress.moedasSabedoria >= skipCost) {
+      setSecondChanceOffered(false);
+      setQuizzesInSession((c) => c + 1);
+      await onSkipPhase(skipCost, false);
+      return;
+    }
     const ok = await onRewardedAd();
     if (!ok) return;
-    onSubmitAnswer(question, false, usedHintThisPhase, false);
     setSecondChanceOffered(false);
     setQuizzesInSession((c) => c + 1);
-    await onAdvancePhase(fase);
+    await onSkipPhase(0, false);
   };
 
   const handleSecondChanceWithCoins = () => {
@@ -413,11 +424,13 @@ export default function QuizScreen({
                 onClick={handleFiftyFifty}
                 disabled={eliminatedIndices.length > 0}
               >
-                <Scissors size={18} color="var(--gold)" />
-                <span>50/50</span>
-                <span className="powerup-sub tabular">
-                  <Film size={13} />
+                <span className="powerup-badge tabular">
+                  <Film size={11} />
                 </span>
+                <span className="dock-icon-wrap">
+                  <ScissorsGoldIcon size={20} />
+                </span>
+                <span>50/50</span>
               </button>
 
               <button
@@ -425,36 +438,40 @@ export default function QuizScreen({
                 onClick={handleShowRef}
                 disabled={showRefHint}
               >
-                <Eye size={18} color="var(--cyan)" />
-                <span>Referência</span>
-                <span className="powerup-sub tabular">
+                <span className="powerup-badge tabular" style={{ color: 'var(--cyan)' }}>
                   {progress.dicasDisponiveis.verReferencia > 0 ? (
                     `x${progress.dicasDisponiveis.verReferencia}`
                   ) : progress.moedasSabedoria >= COST_VER_REFERENCIA ? (
                     `${COST_VER_REFERENCIA}m`
                   ) : (
-                    <Film size={13} />
+                    <Film size={11} />
                   )}
                 </span>
+                <span className="dock-icon-wrap cyan">
+                  <ReferenceEyeIcon size={20} />
+                </span>
+                <span>Referência</span>
               </button>
 
               <button
                 className="powerup-btn"
                 onClick={handleSkip}
               >
-                <SkipForward size={18} color={!canSkip ? 'var(--gold)' : 'var(--text)'} />
-                <span>Pular</span>
-                <span className="powerup-sub tabular">
+                <span className="powerup-badge tabular">
                   {!canSkip ? (
-                    <Film size={13} />
+                    <Film size={11} />
                   ) : progress.dicasDisponiveis.pularFase > 0 && !special ? (
                     `x${progress.dicasDisponiveis.pularFase}`
                   ) : progress.moedasSabedoria >= skipCost ? (
                     `${skipCost}m`
                   ) : (
-                    <Film size={13} />
+                    <Film size={11} />
                   )}
                 </span>
+                <span className="dock-icon-wrap">
+                  <SkipGoldIcon size={20} />
+                </span>
+                <span>Pular</span>
               </button>
             </div>
           )}
@@ -476,8 +493,7 @@ export default function QuizScreen({
               <p className="muted" style={{ margin: 0 }}>
                 Escolha uma opção para continuar:
               </p>
-              {fase % 5 === 0 ||
-              progress.moedasSabedoria < COST_SEGUNDA_CHANCE ||
+              {progress.moedasSabedoria < COST_SEGUNDA_CHANCE ||
               (progress.tentativasSegundaChance ?? 0) >= 5 ? (
                 <button className="btn btn-gold btn-full" onClick={handleSecondChanceWithAd}>
                   <Film size={16} /> Tentar Novamente
@@ -487,8 +503,16 @@ export default function QuizScreen({
                   <Coins size={16} /> Tentar ({COST_SEGUNDA_CHANCE}m)
                 </button>
               )}
-              <button className="btn btn-secondary btn-full" onClick={handleSkipAfterErrorWithAd}>
-                <SkipForward size={16} /> Pular para Próxima Fase
+              <button className="btn btn-secondary btn-full" onClick={handleSkipAfterError}>
+                {progress.moedasSabedoria >= skipCost ? (
+                  <>
+                    <SkipGoldIcon size={17} /> Pular para Próxima Fase ({skipCost}m)
+                  </>
+                ) : (
+                  <>
+                    <Film size={15} /> Pular para Próxima Fase
+                  </>
+                )}
               </button>
             </div>
           )}

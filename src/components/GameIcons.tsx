@@ -296,3 +296,69 @@ export function CelebrationIcon({ size = 21 }: { size?: number }) {
     </svg>
   );
 }
+
+export function ScissorsGoldIcon({ size = 20 }: { size?: number }) {
+  const uid = useId();
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={{ flexShrink: 0 }}>
+      <defs>
+        <linearGradient id={`scisGrad-${uid}`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#fff3b0" />
+          <stop offset="60%" stopColor="#f5c451" />
+          <stop offset="100%" stopColor="#b87a0e" />
+        </linearGradient>
+      </defs>
+      <circle cx="6.5" cy="6.5" r="2.8" fill="none" stroke={`url(#scisGrad-${uid})`} strokeWidth="2.1" />
+      <circle cx="6.5" cy="17.5" r="2.8" fill="none" stroke={`url(#scisGrad-${uid})`} strokeWidth="2.1" />
+      <path d="M8.8 8.3 L19.5 17.2" stroke={`url(#scisGrad-${uid})`} strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M8.8 15.7 L19.5 6.8" stroke={`url(#scisGrad-${uid})`} strokeWidth="2.2" strokeLinecap="round" />
+      <circle cx="12.6" cy="12" r="1.2" fill="#fff8dc" />
+    </svg>
+  );
+}
+
+export function ReferenceEyeIcon({ size = 20 }: { size?: number }) {
+  const uid = useId();
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={{ flexShrink: 0 }}>
+      <defs>
+        <linearGradient id={`eyeGrad-${uid}`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#bae6fd" />
+          <stop offset="55%" stopColor="#38bdf8" />
+          <stop offset="100%" stopColor="#0284c7" />
+        </linearGradient>
+      </defs>
+      <path
+        d="M2.4 12 C4.8 7.5 8.2 5.5 12 5.5 C15.8 5.5 19.2 7.5 21.6 12 C19.2 16.5 15.8 18.5 12 18.5 C8.2 18.5 4.8 16.5 2.4 12 Z"
+        fill="rgba(56, 189, 248, 0.22)"
+        stroke={`url(#eyeGrad-${uid})`}
+        strokeWidth="1.8"
+      />
+      <circle cx="12" cy="12" r="3.4" fill={`url(#eyeGrad-${uid})`} />
+      <circle cx="12" cy="12" r="1.4" fill="#0f172a" />
+      <circle cx="13" cy="11" r="0.7" fill="#ffffff" />
+    </svg>
+  );
+}
+
+export function SkipGoldIcon({ size = 20 }: { size?: number }) {
+  const uid = useId();
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={{ flexShrink: 0 }}>
+      <defs>
+        <linearGradient id={`skipGrad-${uid}`} x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#fff3b0" />
+          <stop offset="55%" stopColor="#f5c451" />
+          <stop offset="100%" stopColor="#b87a0e" />
+        </linearGradient>
+      </defs>
+      <path
+        d="M5 6.4 C5 5.6 5.9 5.2 6.5 5.6 L14.5 11.2 C15 11.6 15 12.4 14.5 12.8 L6.5 18.4 C5.9 18.8 5 18.4 5 17.6 Z"
+        fill={`url(#skipGrad-${uid})`}
+        stroke="#8c5a06"
+        strokeWidth="1"
+      />
+      <rect x="16.5" y="5.8" width="2.8" height="12.4" rx="1.2" fill={`url(#skipGrad-${uid})`} stroke="#8c5a06" strokeWidth="0.8" />
+    </svg>
+  );
+}
