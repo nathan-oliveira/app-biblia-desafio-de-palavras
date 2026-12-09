@@ -69,16 +69,18 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
       });
     };
 
-    const timer = window.setTimeout(updateRect, 60);
+    // Aguarda a animação .question-enter (280ms) terminar para alinhar sem deslocamento
+    const timerImmediate = window.setTimeout(updateRect, 20);
+    const timerSettled = window.setTimeout(updateRect, 310);
     window.addEventListener('resize', updateRect);
     return () => {
-      window.clearTimeout(timer);
+      window.clearTimeout(timerImmediate);
+      window.clearTimeout(timerSettled);
       window.removeEventListener('resize', updateRect);
     };
   }, [step.target]);
 
   const placeAbove = targetRect ? targetRect.top + targetRect.height / 2 > window.innerHeight * 0.54 : false;
-  const arrowGap = step.showHintsLegend ? 44 : 12;
 
   const tooltipStyle: React.CSSProperties = !targetRect
     ? {
@@ -92,14 +94,14 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
     ? {
         position: 'fixed',
         left: '50%',
-        bottom: `${Math.max(12, window.innerHeight - targetRect.top + arrowGap)}px`,
+        bottom: `${Math.max(12, window.innerHeight - targetRect.top + 14)}px`,
         transform: 'translateX(-50%)',
         width: 'min(92vw, 400px)',
       }
     : {
         position: 'fixed',
         left: '50%',
-        top: `${Math.min(window.innerHeight - 240, targetRect.top + targetRect.height + 12)}px`,
+        top: `${Math.min(window.innerHeight - 250, targetRect.top + targetRect.height + 14)}px`,
         transform: 'translateX(-50%)',
         width: 'min(92vw, 400px)',
       };
@@ -131,37 +133,6 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
             transition: 'all 0.24s ease',
           }}
         />
-      )}
-
-      {step.showHintsLegend && targetRect && (
-        <div
-          aria-hidden="true"
-          style={{
-            position: 'fixed',
-            left: targetRect.left + targetRect.width / 2,
-            top: Math.max(8, targetRect.top - 36),
-            zIndex: 94,
-            pointerEvents: 'none',
-            animation: 'tourArrowBounce 0.9s ease-in-out infinite',
-            filter: 'drop-shadow(0 4px 10px rgba(0, 0, 0, 0.6))',
-          }}
-        >
-          <div
-            style={{
-              width: 30,
-              height: 30,
-              borderRadius: '50%',
-              background: 'linear-gradient(180deg, #ffe07d 0%, #e7a424 100%)',
-              border: '2px solid #fff6cf',
-              color: '#1c1104',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-            }}
-          >
-            <ArrowDown size={17} strokeWidth={2.8} />
-          </div>
-        </div>
       )}
 
       <div
@@ -229,7 +200,7 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
           </div>
         )}
 
-        <div className="row-between" style={{ gap: 10, marginTop: 2 }}>
+        <div className="row-between" style={{ gap: 10, marginTop: 10 }}>
           {stepIndex > 0 ? (
             <button
               className="btn btn-secondary"
@@ -242,20 +213,50 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
             <span />
           )}
 
-          <button
-            className="btn btn-primary"
-            onClick={() => {
-              if (isLast) {
-                onFinish();
-              } else {
-                setStepIndex((i) => i + 1);
-              }
-            }}
-            style={{ padding: '9px 16px', fontSize: '0.88em', marginLeft: 'auto' }}
-          >
-            {isLast ? 'Começar Fase 1!' : 'Próximo'}
-            {!isLast && <ChevronRight size={16} />}
-          </button>
+          <div style={{ position: 'relative', marginLeft: 'auto' }}>
+            <div
+              aria-hidden="true"
+              style={{
+                position: 'absolute',
+                left: '50%',
+                top: -20,
+                zIndex: 5,
+                pointerEvents: 'none',
+                animation: 'tourArrowBounce 0.9s ease-in-out infinite',
+                filter: 'drop-shadow(0 3px 8px rgba(0, 0, 0, 0.55))',
+              }}
+            >
+              <div
+                style={{
+                  width: 24,
+                  height: 24,
+                  borderRadius: '50%',
+                  background: 'linear-gradient(180deg, #ffe07d 0%, #e7a424 100%)',
+                  border: '2px solid #fff6cf',
+                  color: '#1c1104',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                }}
+              >
+                <ArrowDown size={14} strokeWidth={2.8} />
+              </div>
+            </div>
+            <button
+              className="btn btn-primary"
+              onClick={() => {
+                if (isLast) {
+                  onFinish();
+                } else {
+                  setStepIndex((i) => i + 1);
+                }
+              }}
+              style={{ padding: '9px 16px', fontSize: '0.88em' }}
+            >
+              {isLast ? 'Começar Fase 1!' : 'Próximo'}
+              {!isLast && <ChevronRight size={16} />}
+            </button>
+          </div>
         </div>
       </div>
     </div>

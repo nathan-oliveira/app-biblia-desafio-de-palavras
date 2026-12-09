@@ -26,7 +26,7 @@ import { canSkipPhaseInBlock, getSkipPhaseCost } from '../utils/economyLogic';
 import { vibratePattern } from '../utils/haptics';
 import { getQuestionForPhase } from '../utils/questionLoader';
 import { getRankById, isSpecialPhase } from '../utils/rankLogic';
-import { ChestIcon, CoinIcon, SparkleStarIcon, StreakFlameIcon } from './GameIcons';
+import { CelebrationIcon, ChestIcon, CoinIcon, SparkleStarIcon, StreakFlameIcon } from './GameIcons';
 import LionMascot from './LionMascot';
 import QuizTutorialOverlay from './QuizTutorialOverlay';
 
@@ -566,7 +566,8 @@ export default function QuizScreen({
               )}
 
               <button className="btn btn-primary btn-cta-shimmer btn-full" onClick={handleNext}>
-                Próxima Fase (Fase {fase + 1})
+                <CelebrationIcon size={21} />
+                <span className="display-serif">Próxima Fase</span>
               </button>
             </div>
           )}

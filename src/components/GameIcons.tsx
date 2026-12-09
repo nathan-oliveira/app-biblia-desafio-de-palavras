@@ -275,3 +275,24 @@ export function SparkleStarIcon({ size = 18 }: { size?: number }) {
     </svg>
   );
 }
+
+export function CelebrationIcon({ size = 21 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" style={{ flexShrink: 0 }}>
+      <path
+        d="M4.2 19.8 L8.4 8.8 L15.2 15.6 Z"
+        fill="#dc2626"
+        stroke="#451a03"
+        strokeWidth="1.3"
+        strokeLinejoin="round"
+      />
+      <path d="M6.8 13 L11 17.2" stroke="#fef08a" strokeWidth="1.6" strokeLinecap="round" />
+      <path d="M8.1 9.8 L14.2 15.9" stroke="#ffffff" strokeWidth="1.3" strokeLinecap="round" opacity="0.8" />
+      <path d="M12 4.5 C13.2 5.8 13 7.6 11.6 8.8" fill="none" stroke="#1d4ed8" strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M16.5 4.2 L17.3 6.2 L19.4 6.5 L17.8 7.9 L18.2 10 L16.5 8.9 L14.8 10 L15.2 7.9 L13.6 6.5 L15.7 6.2 Z" fill="#fef08a" stroke="#78350f" strokeWidth="0.8" />
+      <circle cx="19.5" cy="12.5" r="1.4" fill="#16a34a" stroke="#14532d" strokeWidth="0.6" />
+      <circle cx="9" cy="4.8" r="1.2" fill="#2563eb" />
+      <path d="M19.5 16.5 L21.2 17.5" stroke="#7c2d12" strokeWidth="1.7" strokeLinecap="round" />
+    </svg>
+  );
+}
