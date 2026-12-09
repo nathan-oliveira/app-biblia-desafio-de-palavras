@@ -70,6 +70,7 @@ export interface PlayerStats {
 
 export interface PlayerSettings {
   vibracaoAtiva: boolean;
+  somAtivo: boolean;
   tema: ThemeMode;
   tamanhoFonte: FontScale;
   traducaoBase: string;

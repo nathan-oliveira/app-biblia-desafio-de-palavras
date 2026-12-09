@@ -139,6 +139,7 @@ export const INITIAL_PROGRESS: PlayerProgress = {
   },
   configuracoes: {
     vibracaoAtiva: true,
+    somAtivo: true,
     tema: 'escuro',
     tamanhoFonte: 'normal',
     traducaoBase: 'NVI / Almeida',

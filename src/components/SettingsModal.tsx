@@ -1,4 +1,4 @@
-import { Copy, Download, HelpCircle, Moon, RotateCcw, Sun, Upload, Vibrate, X } from 'lucide-react';
+import { Copy, Download, HelpCircle, Moon, RotateCcw, Sun, Upload, Vibrate, Volume2, VolumeX, X } from 'lucide-react';
 import { useState } from 'react';
 import { FontScale, PlayerProgress, ThemeMode } from '../types/game';
 import { exportProgressBase64 } from '../utils/storage';
@@ -108,6 +108,21 @@ export default function SettingsModal({
             }
           >
             {progress.configuracoes.vibracaoAtiva ? 'Ativa' : 'Desligada'}
+          </button>
+        </div>
+
+        <div className="row-between card" style={{ padding: '12px' }}>
+          <div className="row-center">
+            {progress.configuracoes.somAtivo ? <Volume2 size={18} /> : <VolumeX size={18} />}
+            <span>Efeitos sonoros</span>
+          </div>
+          <button
+            className={`btn ${progress.configuracoes.somAtivo ? 'btn-primary' : 'btn-secondary'}`}
+            onClick={() =>
+              onUpdateSettings({ somAtivo: !progress.configuracoes.somAtivo })
+            }
+          >
+            {progress.configuracoes.somAtivo ? 'Ativo' : 'Desligado'}
           </button>
         </div>
 

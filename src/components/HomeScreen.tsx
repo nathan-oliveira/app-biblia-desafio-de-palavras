@@ -94,14 +94,76 @@ export default function HomeScreen({
         </button>
       </header>
 
-      <div style={{ textAlign: 'center', padding: '2px 0' }}>
-        <div className="row-center" style={{ justifyContent: 'center' }}>
-          <BibleBookIcon size={23} />
-          <h1 className="title-gold" style={{ margin: 0, fontSize: '1.24em', letterSpacing: '-0.01em' }}>
+      <div
+        style={{
+          textAlign: 'center',
+          padding: '6px 10px 4px',
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          gap: 7,
+        }}
+      >
+        <div
+          className="row-center"
+          style={{
+            justifyContent: 'center',
+            gap: 10,
+            filter: 'drop-shadow(0 2px 10px rgba(0, 0, 0, 0.55))',
+          }}
+        >
+          <BibleBookIcon size={27} />
+          <h1
+            className="title-gold"
+            style={{
+              margin: 0,
+              fontSize: '1.34em',
+              letterSpacing: '-0.01em',
+              lineHeight: 1.15,
+            }}
+          >
             Bíblia: Desafio de Palavras
           </h1>
         </div>
-        <span className="chip-upper">Edição Offline • +900 Fases</span>
+
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: 10,
+            width: '100%',
+            maxWidth: 320,
+          }}
+        >
+          <span
+            style={{
+              flex: 1,
+              height: 1,
+              background: 'linear-gradient(90deg, transparent, var(--border-glow))',
+            }}
+          />
+          <span
+            className="badge badge-gold"
+            style={{
+              fontSize: '0.7em',
+              fontWeight: 800,
+              letterSpacing: '0.09em',
+              textTransform: 'uppercase',
+              padding: '3px 11px',
+              background: 'rgba(18, 16, 32, 0.72)',
+            }}
+          >
+            <SparkleStarIcon size={12} /> +900 Fases • 30 Cidades
+          </span>
+          <span
+            style={{
+              flex: 1,
+              height: 1,
+              background: 'linear-gradient(90deg, var(--border-glow), transparent)',
+            }}
+          />
+        </div>
       </div>
 
       <section data-tour="rank" className="card card-hero" style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>

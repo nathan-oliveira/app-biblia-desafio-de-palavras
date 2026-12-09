@@ -435,6 +435,7 @@ export default function App() {
         <ReviewErrorsModal
           errorIds={progress.errosRecentesIds}
           vibracaoAtiva={progress.configuracoes.vibracaoAtiva}
+          somAtivo={progress.configuracoes.somAtivo}
           showGuide={!progress.tutoriaisMenus.revisao}
           highlightClose={!progress.tutorialConcluido && progress.tutoriaisMenus.revisao}
           onDismissGuide={() =>

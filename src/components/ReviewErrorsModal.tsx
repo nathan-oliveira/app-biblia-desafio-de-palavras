@@ -3,12 +3,14 @@ import { useEffect, useState } from 'react';
 import { Question } from '../types/game';
 import { vibratePattern } from '../utils/haptics';
 import { getQuestionsByIds } from '../utils/questionLoader';
+import { playSuccessChime } from '../utils/sound';
 import { ReviewCyanIcon } from './GameIcons';
 import MenuGuideCard, { TourCloseButton } from './MenuGuideCard';
 
 interface ReviewErrorsModalProps {
   errorIds: number[];
   vibracaoAtiva: boolean;
+  somAtivo: boolean;
   showGuide: boolean;
   highlightClose?: boolean;
   onDismissGuide: () => void;
@@ -19,6 +21,7 @@ interface ReviewErrorsModalProps {
 export default function ReviewErrorsModal({
   errorIds,
   vibracaoAtiva,
+  somAtivo,
   showGuide,
   highlightClose = false,
   onDismissGuide,
@@ -52,6 +55,7 @@ export default function ReviewErrorsModal({
     const isRight = optIdx === current.correta;
     vibratePattern(vibracaoAtiva, isRight ? 35 : [50, 40, 50]);
     if (isRight) {
+      playSuccessChime(somAtivo);
       onResolvedQuestion(current.id);
     }
   };

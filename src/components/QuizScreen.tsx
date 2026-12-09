@@ -25,6 +25,7 @@ import { canSkipPhaseInBlock, getSkipPhaseCost } from '../utils/economyLogic';
 import { vibratePattern } from '../utils/haptics';
 import { getQuestionForPhase } from '../utils/questionLoader';
 import { getRankById, isSpecialPhase } from '../utils/rankLogic';
+import { playSuccessChime } from '../utils/sound';
 import {
   CelebrationIcon,
   ChestIcon,
@@ -165,6 +166,7 @@ export default function QuizScreen({
     }
 
     const res = onSubmitAnswer(question, isCorrect, usedHintThisPhase, special && timerLeft > 0);
+    playSuccessChime(progress.configuracoes.somAtivo, special || Boolean(res.promotedTo));
     setOutcome(res);
     setQuizzesInSession((c) => c + 1);
   };

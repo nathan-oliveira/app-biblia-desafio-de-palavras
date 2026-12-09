@@ -51,6 +51,10 @@ function mergeProgress(parsed: Partial<PlayerProgress>): PlayerProgress {
     configuracoes: {
       ...INITIAL_PROGRESS.configuracoes,
       ...(parsed.configuracoes || {}),
+      somAtivo:
+        typeof parsed.configuracoes?.somAtivo === 'boolean'
+          ? parsed.configuracoes.somAtivo
+          : true,
     },
     patentesInvictasIds: Array.isArray(parsed.patentesInvictasIds)
       ? parsed.patentesInvictasIds

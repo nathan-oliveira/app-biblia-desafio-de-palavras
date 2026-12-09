@@ -4,6 +4,7 @@ import { REWARD_DESAFIO_DIARIO_MOEDAS } from '../data/gameConfig';
 import { PlayerProgress, Question } from '../types/game';
 import { vibratePattern } from '../utils/haptics';
 import { getDailyChallengeQuestion } from '../utils/questionLoader';
+import { playSuccessChime } from '../utils/sound';
 import { getTodayKey } from '../utils/storage';
 import { CalendarGoldIcon } from './GameIcons';
 
@@ -45,6 +46,9 @@ export default function DailyChallengeModal({
     setSelected(idx);
     const isRight = idx === question.correta;
     vibratePattern(progress.configuracoes.vibracaoAtiva, isRight ? 40 : [60, 40, 60]);
+    if (isRight) {
+      playSuccessChime(progress.configuracoes.somAtivo, true);
+    }
     onCompleteDaily(question.id, isRight, isExtraSession);
   };
 
