@@ -1,5 +1,6 @@
 import {
   ArrowLeft,
+  ArrowRight,
   BookOpen,
   CheckCircle2,
   Coins,
@@ -453,16 +454,25 @@ export default function QuizScreen({
 
           {outcome && (
             <div className="card card-hero" style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-              <div className="row-between">
+              <div className="row-between" style={{ gap: 8, flexWrap: 'wrap' }}>
                 <strong
                   className="tabular"
-                  style={{ color: outcome.pointsDelta >= 0 ? 'var(--success)' : 'var(--danger)' }}
+                  style={{
+                    color: outcome.pointsDelta >= 0 ? 'var(--success)' : 'var(--danger)',
+                    fontSize: '0.86em',
+                    whiteSpace: 'nowrap',
+                  }}
                 >
                   {outcome.pointsDelta >= 0
                     ? `Correto! +${outcome.pointsDelta} pts • +${outcome.coinsEarned} moedas`
                     : `Incorreto (${outcome.pointsDelta} pts)`}
                 </strong>
-                <span className="badge badge-gold">{question.referencia}</span>
+                <span
+                  className="badge badge-gold"
+                  style={{ whiteSpace: 'nowrap', flexShrink: 0, fontSize: '0.74em', padding: '4px 9px' }}
+                >
+                  {question.referencia}
+                </span>
               </div>
 
               <p className="muted" style={{ margin: 0 }}>
@@ -552,7 +562,7 @@ export default function QuizScreen({
 
               {!special && outcome.pointsDelta > 0 && !claimedHonorBonus && progress.pontosPatente > 0 && (
                 <button
-                  className="btn btn-secondary btn-full"
+                  className="btn btn-bonus btn-full"
                   onClick={async () => {
                     const ok = await onRewardedAd();
                     if (ok) {
@@ -560,14 +570,49 @@ export default function QuizScreen({
                       setClaimedHonorBonus(true);
                     }
                   }}
+                  style={{ justifyContent: 'space-between' }}
                 >
-                  <Sparkles size={15} /> Bônus de Honra (+25 pts)
+                  <span className="row-center" style={{ gap: 8 }}>
+                    <SparkleStarIcon size={17} />
+                    <span>
+                      Bônus de Honra <strong className="text-gold">(+25 pts)</strong>
+                    </span>
+                  </span>
+                  <span
+                    className="badge"
+                    style={{
+                      padding: '3px 9px',
+                      fontSize: '0.76em',
+                      background: 'rgba(56, 189, 248, 0.18)',
+                      borderColor: 'rgba(56, 189, 248, 0.45)',
+                      color: 'var(--cyan)',
+                    }}
+                  >
+                    <Film size={12} /> Vídeo
+                  </span>
                 </button>
               )}
 
-              <button className="btn btn-primary btn-cta-shimmer btn-full" onClick={handleNext}>
-                <CelebrationIcon size={21} />
+              <button
+                className="btn btn-victory btn-cta-shimmer btn-full"
+                onClick={handleNext}
+                style={{ justifyContent: 'space-between' }}
+              >
+                <CelebrationIcon size={25} />
                 <span className="display-serif">Próxima Fase</span>
+                <span
+                  style={{
+                    width: 28,
+                    height: 28,
+                    borderRadius: '50%',
+                    background: 'rgba(28, 17, 4, 0.14)',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
+                >
+                  <ArrowRight size={16} strokeWidth={2.6} />
+                </span>
               </button>
             </div>
           )}
