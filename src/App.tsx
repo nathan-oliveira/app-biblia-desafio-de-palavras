@@ -50,7 +50,7 @@ import {
   resetProgress,
   saveProgress,
 } from './utils/storage';
-import { getSystemLocale } from './i18n';
+import { getSystemLocale, t } from './i18n';
 
 type ActiveModal = 'map' | 'daily' | 'ranks' | 'achievements' | 'review' | 'settings' | null;
 
@@ -61,18 +61,36 @@ export default function App() {
   const [giftBusy, setGiftBusy] = useState(false);
   const [doubledAchIds, setDoubledAchIds] = useState<string[]>([]);
   const [tourStep, setTourStep] = useState(0);
+  const [isBooting, setIsBooting] = useState(true);
+  const [bootProgress, setBootProgress] = useState(0);
+
+  useEffect(() => {
+    let progressValue = 0;
+    const interval = window.setInterval(() => {
+      progressValue = Math.min(100, progressValue + 5);
+      setBootProgress(progressValue);
+      if (progressValue >= 100) {
+        window.clearInterval(interval);
+        window.setTimeout(() => setIsBooting(false), 180);
+      }
+    }, 45);
+
+    return () => window.clearInterval(interval);
+  }, []);
 
   useEffect(() => {
     void initAdMob();
   }, []);
 
   useEffect(() => {
-    if (inQuiz) {
+    if (isBooting) {
+      void hideMenuBanner();
+    } else if (inQuiz) {
       void hideMenuBanner();
     } else {
       void showMenuBanner();
     }
-  }, [inQuiz]);
+  }, [inQuiz, isBooting]);
 
   const commitProgress = (next: PlayerProgress) => {
     setProgress(next);
@@ -343,6 +361,72 @@ export default function App() {
 
   const themeClass = `theme-${progress.configuracoes.tema}`;
   const fontClass = `font-${progress.configuracoes.tamanhoFonte}`;
+
+  if (isBooting) {
+    return (
+      <div
+        className={`app-shell ${themeClass} ${fontClass}`}
+        style={{
+          width: '100%',
+          minHeight: '100dvh',
+          backgroundImage:
+            "linear-gradient(rgba(9, 11, 20, 0.08), rgba(9, 11, 20, 0.18)), url('./assets/banner-loading.jpeg')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          justifyContent: 'flex-end',
+          alignItems: 'center',
+          padding: '24px',
+        }}
+      >
+        <div
+          style={{
+            width: '100%',
+            maxWidth: 380,
+            background: 'rgba(9, 11, 20, 0.88)',
+            border: '2px solid rgba(245, 196, 81, 0.58)',
+            borderRadius: 18,
+            padding: '12px 16px',
+            boxShadow: '0 10px 28px rgba(0, 0, 0, 0.65)',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: 7,
+          }}
+        >
+          <div
+            style={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              fontSize: 14,
+              fontWeight: 900,
+              color: '#ffe08a',
+            }}
+          >
+            <span>{t(progress.configuracoes.idioma, 'common.loading')}</span>
+            <span>{bootProgress}%</span>
+          </div>
+          <div
+            style={{
+              width: '100%',
+              height: 11,
+              borderRadius: 999,
+              background: 'rgba(255, 255, 255, 0.16)',
+              overflow: 'hidden',
+            }}
+          >
+            <div
+              style={{
+                width: `${bootProgress}%`,
+                height: '100%',
+                borderRadius: 999,
+                background: 'linear-gradient(90deg, #e0a636, #ffe08a)',
+                transition: 'width 0.06s linear',
+              }}
+            />
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className={`app-shell ${themeClass} ${fontClass}`}>
