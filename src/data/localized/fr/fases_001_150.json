@@ -1,0 +1,2527 @@
+[
+  {
+    "id": 1,
+    "fase": 1,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle rivière Jésus a - t - il été baptisé par Jean - Baptiste?",
+    "alternativas": [
+      "Rivière du Nil",
+      "Rivière Jordanie",
+      "Rivière Tigre"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu 3:13",
+    "curiosidade": "Le Jourdain s'écoule dans la mer Morte et a été la scène de divers événements bibliques."
+  },
+  {
+    "id": 2,
+    "fase": 2,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Qui a construit l'arche pour survivre au déluge ?",
+    "alternativas": [
+      "Moïse",
+      "Abraham",
+      "Noé",
+      "Isaac"
+    ],
+    "correta": 2,
+    "referencia": "Genèse 6:14",
+    "curiosidade": "L'arche a été construite avec du bois de gofer et a pris des décennies pour se préparer."
+  },
+  {
+    "id": 3,
+    "fase": 3,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"Le Seigneur est mon, je ne veux pas.\"",
+    "alternativas": [
+      "bouclier",
+      "pasteur",
+      "roi",
+      "abri"
+    ],
+    "correta": 1,
+    "referencia": "Psaumes 23:1",
+    "curiosidade": "Le Psaume 23 a été écrit par David, qui connaissait de près la routine des brebis."
+  },
+  {
+    "id": 4,
+    "fase": 4,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel jeune berger a vaincu le géant Goliath avec une fronde et une pierre?",
+    "alternativas": [
+      "Salomon",
+      "David",
+      "Samuel",
+      "Jonates"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel 17:49",
+    "curiosidade": "David a choisi cinq pierres lisses dans le ruisseau, mais il n'en avait besoin qu'une."
+  },
+  {
+    "id": 5,
+    "fase": 5,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Quel prophète a fait sortir d'Égypte le peuple d'Israël?",
+    "alternativas": [
+      "Joshua",
+      "Moïse",
+      "Elias"
+    ],
+    "correta": 1,
+    "referencia": "Exode 12:31",
+    "curiosidade": "Moïse a conduit le peuple dans le désert pendant quarante ans."
+  },
+  {
+    "id": 6,
+    "fase": 6,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui dit: «Voici l'Agneau de Dieu, qui enlève le péché du monde!»",
+    "alternativas": [
+      "Pierre",
+      "Jean-Baptiste",
+      "André",
+      "Nicodème"
+    ],
+    "correta": 1,
+    "referencia": "Jean 1:29",
+    "curiosidade": "Jean le Baptiste pointait Jésus sur les rives du Jourdain."
+  },
+  {
+    "id": 7,
+    "fase": 7,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle ville Jésus est - il né?",
+    "alternativas": [
+      "Nazareth",
+      "Jérusalem",
+      "Bethléem",
+      "Capernaüm"
+    ],
+    "correta": 2,
+    "referencia": "Matthieu 2:1",
+    "curiosidade": "Bethléem est en Judée et était connue comme la ville de David."
+  },
+  {
+    "id": 8,
+    "fase": 8,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"Car Dieu a tant aimé le monde qu'il a donné son unique engendré.\"",
+    "alternativas": [
+      "Fils",
+      "Ange",
+      "Fonctionnaire",
+      "Prophète"
+    ],
+    "correta": 0,
+    "referencia": "Jean 3:16",
+    "curiosidade": "Jean 3:16 est l'un des versets les plus traduits et mémorisés au monde."
+  },
+  {
+    "id": 9,
+    "fase": 9,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Combien de disciples Jésus a - t - il choisis comme apôtres?",
+    "alternativas": [
+      "7",
+      "10",
+      "12"
+    ],
+    "correta": 2,
+    "referencia": "Matthieu 10:1",
+    "curiosidade": "Le numéro 12 symbolisait les douze tribus d'Israël."
+  },
+  {
+    "id": 10,
+    "fase": 10,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Qui a été jeté dans la tanière du lion en continuant à prier Dieu?",
+    "alternativas": [
+      "Daniel",
+      "Joseph",
+      "Ézéchiel",
+      "Jérémie"
+    ],
+    "correta": 0,
+    "referencia": "Daniel 6:16",
+    "curiosidade": "Daniel priait trois fois par jour avec les fenêtres ouvertes vers Jérusalem."
+  },
+  {
+    "id": 11,
+    "fase": 11,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Quel a été le premier miracle public de Jésus enregistré dans l'Évangile de Jean?",
+    "alternativas": [
+      "Multiplication du pain",
+      "Transformer l'eau en vin",
+      "Guérir un aveugle",
+      "Marcher sur l'eau"
+    ],
+    "correta": 1,
+    "referencia": "Jean 2:1-11",
+    "curiosidade": "Le miracle s'est produit lors d'une fête de mariage à Cana en Galilée."
+  },
+  {
+    "id": 12,
+    "fase": 12,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Quelle mer fut ouverte aux Israélites pour qu'ils passent les pieds secs?",
+    "alternativas": [
+      "Mer de Galilée",
+      "Mer Morte",
+      "Mer Rouge",
+      "Mer Méditerranée"
+    ],
+    "correta": 2,
+    "referencia": "Exode 14:21",
+    "curiosidade": "Dieu a utilisé un fort vent d'est toute la nuit pour ouvrir les eaux."
+  },
+  {
+    "id": 13,
+    "fase": 13,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"Je peux faire tout ce que je suis.\"",
+    "alternativas": [
+      "Éclairage",
+      "guide",
+      "renforce"
+    ],
+    "correta": 2,
+    "referencia": "Philippiens 4:13",
+    "curiosidade": "Paul a écrit cette phrase en prison, enseignant le contentement dans toute situation."
+  },
+  {
+    "id": 14,
+    "fase": 14,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel prophète a été englouti par un grand poisson après avoir fui le commandement de Dieu?",
+    "alternativas": [
+      "Jonas",
+      "Isaïe",
+      "Amos",
+      "Osée"
+    ],
+    "correta": 0,
+    "referencia": "Jonas 1:17",
+    "curiosidade": "Jonas resta dans le ventre du grand poisson pendant trois jours et trois nuits."
+  },
+  {
+    "id": 15,
+    "fase": 15,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a trahi Jésus pour trente pièces d'argent ?",
+    "alternativas": [
+      "Pierre",
+      "Thomas",
+      "Judas Iscariot",
+      "C'est moi."
+    ],
+    "correta": 2,
+    "referencia": "Matthieu 26:15",
+    "curiosidade": "Trente pièces d'argent étaient le prix d'un esclave à l'époque."
+  },
+  {
+    "id": 16,
+    "fase": 16,
+    "tipo": "quem_disse",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Me voici, envoie-moi!\" quand tu as entendu l'appel de Dieu?",
+    "alternativas": [
+      "Jérémie",
+      "Isaïe",
+      "Ézéchiel",
+      "Jonas"
+    ],
+    "correta": 1,
+    "referencia": "Ésaïe 6:8",
+    "curiosidade": "Isaïe avait cette vision en l'année de la mort du roi Ozias."
+  },
+  {
+    "id": 17,
+    "fase": 17,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Combien de jours et de nuits la création du monde décrite dans la Genèse a - t - elle duré avant le repos?",
+    "alternativas": [
+      "5 jours",
+      "6 jours",
+      "10 jours"
+    ],
+    "correta": 1,
+    "referencia": "Genèse 1:31",
+    "curiosidade": "Le septième jour, Dieu se reposa de toute l'œuvre qu'il avait accomplie."
+  },
+  {
+    "id": 18,
+    "fase": 18,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"Lamp à mes pieds est votre parole, et pour ma voie.\"",
+    "alternativas": [
+      "force",
+      "Paix",
+      "Lumière",
+      "joie"
+    ],
+    "correta": 2,
+    "referencia": "Psaumes 119:105",
+    "curiosidade": "Le Psaume 119 est le chapitre le plus long de la Bible, avec 176 versets."
+  },
+  {
+    "id": 19,
+    "fase": 19,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel roi est devenu célèbre pour avoir demandé à Dieu de la sagesse plutôt que des richesses?",
+    "alternativas": [
+      "Saul",
+      "David",
+      "Salomon",
+      "Ézéchias"
+    ],
+    "correta": 2,
+    "referencia": "1 Rois 3:9",
+    "curiosidade": "Salomon écrivit aussi une grande partie du livre des Proverbes."
+  },
+  {
+    "id": 20,
+    "fase": 20,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Qui a reçu les tablettes des Dix Commandements sur le mont Sinaï?",
+    "alternativas": [
+      "Aaron",
+      "Moïse",
+      "Joshua",
+      "Caleb"
+    ],
+    "correta": 1,
+    "referencia": "Exode 31:18",
+    "curiosidade": "Les tablettes de pierre ont été écrites par le doigt de Dieu."
+  },
+  {
+    "id": 21,
+    "fase": 21,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 1,
+    "pergunta": "Quel apôtre a nié Jésus trois fois avant que le coq ne croue?",
+    "alternativas": [
+      "- Oui.",
+      "Jacques",
+      "Pierre"
+    ],
+    "correta": 2,
+    "referencia": "Luc 22:61",
+    "curiosidade": "Après la résurrection, Jésus rétablit Pierre en lui demandant trois fois s'il l'aimait."
+  },
+  {
+    "id": 22,
+    "fase": 22,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Qui a été vendu par ses propres frères et est devenu gouverneur en Égypte?",
+    "alternativas": [
+      "Benjamin",
+      "Joseph",
+      "Rubème",
+      "Juda"
+    ],
+    "correta": 1,
+    "referencia": "Genèse 41:41",
+    "curiosidade": "Joseph interpréta les rêves de Pharaon pendant sept ans d'abondance et sept de famine."
+  },
+  {
+    "id": 23,
+    "fase": 23,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"Je suis le chemin, la vie et la vie.\"",
+    "alternativas": [
+      "espoir",
+      "Vérité",
+      "salut",
+      "Lumière"
+    ],
+    "correta": 1,
+    "referencia": "Jean 14:6",
+    "curiosidade": "Jésus a prononcé ces paroles au dernier souper pour consoler ses disciples."
+  },
+  {
+    "id": 24,
+    "fase": 24,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel juge d'Israël avait une force extraordinaire liée au vœu du nazirite et à ses cheveux?",
+    "alternativas": [
+      "Gédéon",
+      "Samson",
+      "Jephthé",
+      "Barak"
+    ],
+    "correta": 1,
+    "referencia": "Juges 16:17",
+    "curiosidade": "Le vœu nazirite interdit de couper les cheveux, de boire du vin ou de toucher des cadavres."
+  },
+  {
+    "id": 25,
+    "fase": 25,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 1,
+    "pergunta": "Sur quelle route Saül de Tarse a - t - il rencontré Jésus et a été temporairement aveuglé?",
+    "alternativas": [
+      "Route de Jéricho",
+      "Route de Damas",
+      "Route de Gaza"
+    ],
+    "correta": 1,
+    "referencia": "Actes 9:3-8",
+    "curiosidade": "Après cette rencontre, Saül devint l'apôtre Paul."
+  },
+  {
+    "id": 26,
+    "fase": 26,
+    "tipo": "quem_disse",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit : \"Moi et ma maison serviront le Seigneur\" ?",
+    "alternativas": [
+      "Moïse",
+      "Joshua",
+      "Caleb",
+      "Gédéon"
+    ],
+    "correta": 1,
+    "referencia": "Josué 24:15",
+    "curiosidade": "Josué déclara cela à Sichem dans son discours d'adieu à Israël."
+  },
+  {
+    "id": 27,
+    "fase": 27,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Quel ami de Jésus a été ressuscité après quatre jours dans le tombeau?",
+    "alternativas": [
+      "Jairo",
+      "Lazare",
+      "Bartimou",
+      "Zachée"
+    ],
+    "correta": 1,
+    "referencia": "Jean 11:43-44",
+    "curiosidade": "Lazare vivait à Béthanie avec ses sœurs Martha et Marie."
+  },
+  {
+    "id": 28,
+    "fase": 28,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"La crainte du Seigneur est le commencement de.\"",
+    "alternativas": [
+      "richesse",
+      "justice",
+      "sagesse",
+      "courage"
+    ],
+    "correta": 2,
+    "referencia": "Proverbes 9:10",
+    "curiosidade": "Dans la Bible, « peur » signifie une profonde révérence et un profond respect pour Dieu."
+  },
+  {
+    "id": 29,
+    "fase": 29,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui est monté dans un figuier pour voir Jésus passer?",
+    "alternativas": [
+      "Nicodème",
+      "Zachée",
+      "Barnabas"
+    ],
+    "correta": 1,
+    "referencia": "Luc 19:4",
+    "curiosidade": "Zachée était à la tête des collecteurs d'impôts de Jéricho."
+  },
+  {
+    "id": 30,
+    "fase": 30,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel prophète a défié les prophètes de Baal sur le mont Carmel?",
+    "alternativas": [
+      "Élisée",
+      "Elias",
+      "Isaïe",
+      "Micah"
+    ],
+    "correta": 1,
+    "referencia": "1 Rois 18:38",
+    "curiosidade": "Le feu est descendu du ciel et a consumé à l'eau qui entoure l'autel d'Élie."
+  },
+  {
+    "id": 31,
+    "fase": 31,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Qui a écrit la plupart des épîtres du Nouveau Testament?",
+    "alternativas": [
+      "Pierre",
+      "Paul",
+      "Jacques",
+      "- Oui."
+    ],
+    "correta": 1,
+    "referencia": "Romains 1:1",
+    "curiosidade": "Paul a écrit 13 lettres qui font partie du canon du Nouveau Testament."
+  },
+  {
+    "id": 32,
+    "fase": 32,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Sur quelle île l'apôtre Jean a - t - il été exilé quand il a reçu les visions de la Révélation?",
+    "alternativas": [
+      "Chypre",
+      "Crète",
+      "Patmos",
+      "Malte"
+    ],
+    "correta": 2,
+    "referencia": "Révélation 1:9",
+    "curiosidade": "Patmos est une petite île rocheuse de la mer Égée."
+  },
+  {
+    "id": 33,
+    "fase": 33,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"Le salaire du péché est la mort, mais le don gratuit de Dieu est éternel.",
+    "alternativas": [
+      "Paix",
+      "vie",
+      "joie"
+    ],
+    "correta": 1,
+    "referencia": "Romains 6:23",
+    "curiosidade": "La lettre aux Romains présente un résumé systématique de l'Évangile."
+  },
+  {
+    "id": 34,
+    "fase": 34,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "La femme Moabite dit à Naomi: Ton peuple sera mon peuple, et ton Dieu sera mon Dieu?",
+    "alternativas": [
+      "Esther",
+      "C'est moi.",
+      "Déborah",
+      "Ana"
+    ],
+    "correta": 1,
+    "referencia": "Ruth 1:16",
+    "curiosidade": "Ruth devint la grande - mère du roi David, intégrant la généalogie de Jésus."
+  },
+  {
+    "id": 35,
+    "fase": 35,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quelle reine a risqué sa propre vie pour sauver le peuple juif d'un décret en Perse ?",
+    "alternativas": [
+      "Vasti",
+      "Esther",
+      "Bath-Sheba",
+      "Jézabel"
+    ],
+    "correta": 1,
+    "referencia": "Esther 4:16",
+    "curiosidade": "Le livre d'Esther est célèbre pour ne pas mentionner explicitement le nom de Dieu, mais pour montrer sa providence."
+  },
+  {
+    "id": 36,
+    "fase": 36,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui dit à Jésus: Seigneur, à qui irons-nous? Avez-vous les paroles de la vie éternelle?\"",
+    "alternativas": [
+      "- Oui.",
+      "Pierre",
+      "Marta",
+      "Thomas"
+    ],
+    "correta": 1,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre répondit que lorsque de nombreux disciples avaient abandonné Jésus."
+  },
+  {
+    "id": 37,
+    "fase": 37,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Quel disciple douta de la résurrection de Jésus jusqu'à ce qu'il voie les marques des clous?",
+    "alternativas": [
+      "Philippe",
+      "Thomas",
+      "Matthieu"
+    ],
+    "correta": 1,
+    "referencia": "Jean 20:25",
+    "curiosidade": "Thomas était aussi appelé le Didyme, ce qui signifie jumeau."
+  },
+  {
+    "id": 38,
+    "fase": 38,
+    "tipo": "complete_versiculo",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"Mais ceux qui attendent dans le Seigneur renouvelleront leur.\"",
+    "alternativas": [
+      "promesses",
+      "forces",
+      "bénédictions",
+      "vêtements"
+    ],
+    "correta": 1,
+    "referencia": "Ésaïe 40:31",
+    "curiosidade": "Le verset compare ce renouvellement au vol vigoureux des aigles."
+  },
+  {
+    "id": 39,
+    "fase": 39,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 1,
+    "pergunta": "Qui fut le premier martyr chrétien lapidé après avoir prêché devant le Sanhédrin?",
+    "alternativas": [
+      "Stephen",
+      "Philippe",
+      "Jacques",
+      "Barnabas"
+    ],
+    "correta": 0,
+    "referencia": "Actes 7:59",
+    "curiosidade": "Alors qu'il était lapidé, Étienne pria que Dieu n'impute pas ce péché aux bourreaux."
+  },
+  {
+    "id": 40,
+    "fase": 40,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quelle nouvelle carte Le Testament est-il entièrement consacré à la demande de Paul pour l'esclave Onesime?",
+    "alternativas": [
+      "Tito",
+      "Nom du fichier",
+      "Judas",
+      "2 Timothée"
+    ],
+    "correta": 1,
+    "referencia": "Philémon 1:10",
+    "curiosidade": "Filemom est l'une des cartes les plus courtes du Nouveau Testament, avec seulement 25 versets."
+  },
+  {
+    "id": 41,
+    "fase": 41,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel prophète a reconstruit les murs de Jérusalem en seulement 52 jours?",
+    "alternativas": [
+      "Ezra",
+      "Néhémie",
+      "Zacharie"
+    ],
+    "correta": 1,
+    "referencia": "Néhémie 6:15",
+    "curiosidade": "Néhémie était le porteur de coupe du roi Artaxerxès avant de diriger la reconstruction."
+  },
+  {
+    "id": 42,
+    "fase": 42,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Quel âge avait Abraham à la naissance de son fils Isaac ?",
+    "alternativas": [
+      "75 ans",
+      "90 ans",
+      "100 ans",
+      "120 ans"
+    ],
+    "correta": 2,
+    "referencia": "Genèse 21:5",
+    "curiosidade": "Sarah avait 90 ans quand elle a donné naissance à Isaac, dont le nom signifie \"rires\"."
+  },
+  {
+    "id": 43,
+    "fase": 43,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"Cherchez d'abord celui de Dieu et de sa justice.\"",
+    "alternativas": [
+      "Amour",
+      "Royaume Uni",
+      "Pardon",
+      "esprit"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu 6:33",
+    "curiosidade": "Cet enseignement fait partie du Sermon sur la montagne."
+  },
+  {
+    "id": 44,
+    "fase": 44,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel roi de Juda avait ajouté 15 ans à sa vie après avoir prié Dieu en larmes?",
+    "alternativas": [
+      "Josias",
+      "Ézéchias",
+      "Uzias",
+      "Josaphat"
+    ],
+    "correta": 1,
+    "referencia": "2 Rois 20:5- 6",
+    "curiosidade": "Comme signe de guérison, l'ombre du cadran solaire recula de dix degrés."
+  },
+  {
+    "id": 45,
+    "fase": 45,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle ville les disciples de Jésus ont-ils été appelés « chrétiens » pour la première fois?",
+    "alternativas": [
+      "Jérusalem",
+      "Antioche",
+      "Corinthe"
+    ],
+    "correta": 1,
+    "referencia": "Actes 11:26",
+    "curiosidade": "Antioche de Syrie est devenu la principale base missionnaire de Paul et Barnabas."
+  },
+  {
+    "id": 46,
+    "fase": 46,
+    "tipo": "quem_disse",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Où les Dix Commandements sont - ils arrivés à Moïse?",
+    "alternativas": [
+      "Mont Carmel",
+      "Monte das Oliveiras",
+      "Mont Sinaï",
+      "Mont Nebo"
+    ],
+    "correta": 2,
+    "referencia": "Exode 19:20",
+    "curiosidade": "Le mont Sinaï est aussi appelé l'Horeb dans certains passages."
+  },
+  {
+    "id": 47,
+    "fase": 47,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel chapitre de la Bible est connu sous le nom de « Chapitre de l'Amour »?",
+    "alternativas": [
+      "Romains 8",
+      "1 Corinthiens 13",
+      "Hébreux 11",
+      "Psaumes 23"
+    ],
+    "correta": 1,
+    "referencia": "1 Corinthiens 13:1-13",
+    "curiosidade": "Paul conclut le chapitre disant que la foi, l'espérance et l'amour demeurent, et l'amour est le plus grand."
+  },
+  {
+    "id": 48,
+    "fase": 48,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"J'ai combattu le bon combat, fini la course, sauvé le .\"",
+    "alternativas": [
+      "espoir",
+      "droit",
+      "foi",
+      "Vérité"
+    ],
+    "correta": 2,
+    "referencia": "2 Timothée 4:7",
+    "curiosidade": "C'était l'une des dernières déclarations écrites par Paul avant son martyre."
+  },
+  {
+    "id": 49,
+    "fase": 49,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel chapitre des Hébreux est connu comme \"Galerie des héros de la foi\"?",
+    "alternativas": [
+      "Hébreux 1",
+      "Hébreux 4",
+      "Hébreux 11"
+    ],
+    "correta": 2,
+    "referencia": "Hébreux 11:1",
+    "curiosidade": "Le chapitre définit la foi comme la certitude de ce que nous attendons et la preuve des choses que nous ne voyons pas."
+  },
+  {
+    "id": 50,
+    "fase": 50,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Combien d'églises en Asie reçoivent des lettres directes dans les chapitres 2 et 3 de l'Apocalypse?",
+    "alternativas": [
+      "5",
+      "7",
+      "10",
+      "12"
+    ],
+    "correta": 1,
+    "referencia": "Révélation 1:11",
+    "curiosidade": "Les sept églises étaient Ephèse, Smyrne, Pergame, Thyatira, Sardes, Philadelphie et Laodicée."
+  },
+  {
+    "id": 51,
+    "fase": 51,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Josué?",
+    "alternativas": [
+      "Samuel et les prophètes",
+      "Joshua",
+      "Moïse",
+      "Samuel (tradition)"
+    ],
+    "correta": 1,
+    "referencia": "Josué 1:1",
+    "curiosidade": "Josué a 24 chapitres. Elle raconte la conquête et la division de la Terre promise."
+  },
+  {
+    "id": 52,
+    "fase": 52,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Juges?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Moïse",
+      "Joshua",
+      "Samuel et les prophètes"
+    ],
+    "correta": 0,
+    "referencia": "Juges 1:1",
+    "curiosidade": "Les juges ont 21 chapitres. Présente des dirigeants comme Deborah, Gideon et Samson."
+  },
+  {
+    "id": 53,
+    "fase": 53,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: \"Je lève les yeux vers les montagnes; d'où vais-je venir?",
+    "alternativas": [
+      "Aide",
+      "libération",
+      "repos"
+    ],
+    "correta": 0,
+    "referencia": "Psaumes 121:1",
+    "curiosidade": "Le Psaume 121 fait partie des chants de Rome chantés vers Jérusalem."
+  },
+  {
+    "id": 54,
+    "fase": 54,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de 1 Samuel?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Samuel et les prophètes",
+      "Moïse"
+    ],
+    "correta": 2,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel a 31 chapitres. Il rapporte la transition des juges à la monarchie avec Saül et David."
+  },
+  {
+    "id": 55,
+    "fase": 55,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de 2 Samuel?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Nathan et Gade",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel a 24 chapitres. Le règne de David sur tout Israël est raconté."
+  },
+  {
+    "id": 56,
+    "fase": 56,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Où Jésus a-t-il prié dans l'agonie la nuit où il a été arrêté ?",
+    "alternativas": [
+      "Monter Tabor",
+      "Jardin de Gethsémani",
+      "Réservoir Betesda",
+      "Salomon Portico"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu 26:36",
+    "curiosidade": "Gethsémani signifie \"presse d'huile d'olive\" et était au pied du mont des Oliviers."
+  },
+  {
+    "id": 57,
+    "fase": 57,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des deux Rois?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Jérémie (tradition)"
+    ],
+    "correta": 2,
+    "referencia": "2 Rois 1:1",
+    "curiosidade": "2 Rois a 25 chapitres. Il raconte les miracles d'Élisée et l'exil des royaumes."
+  },
+  {
+    "id": 58,
+    "fase": 58,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Compléter le verset: «Maintenant la foi est la certitude de ce que nous ne voyons pas et la preuve de ce que nous ne voyons pas.»",
+    "alternativas": [
+      "Nous croyons",
+      "Nous prions",
+      "Nous attendons",
+      "lire"
+    ],
+    "correta": 2,
+    "referencia": "Hébreux 11:1",
+    "curiosidade": "Cette définition ouvre la liste des exemples de foi de l'Ancien Testament."
+  },
+  {
+    "id": 59,
+    "fase": 59,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Néhémie?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Néhémie",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Néhémie 1:1",
+    "curiosidade": "Néhémie a 13 chapitres. Il décrit la reconstruction des murs de Jérusalem."
+  },
+  {
+    "id": 60,
+    "fase": 60,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre d'Esther?",
+    "alternativas": [
+      "Mardochée (tradition)",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Esther 1:1",
+    "curiosidade": "Esther a 10 chapitres. Narre la délivrance des Juifs en Perse."
+  },
+  {
+    "id": 61,
+    "fase": 61,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Job?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Inconnu"
+    ],
+    "correta": 2,
+    "referencia": "Emploi 1:1",
+    "curiosidade": "Job a 42 chapitres. Traiter avec persévérance face à la souffrance."
+  },
+  {
+    "id": 62,
+    "fase": 62,
+    "tipo": "quiz",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Psaumes?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "David et les autres psalmistes",
+      "Moïse"
+    ],
+    "correta": 2,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Les Psaumes ont 150 chapitres. C'est le plus grand livre de la Bible en nombre de chapitres."
+  },
+  {
+    "id": 63,
+    "fase": 63,
+    "tipo": "complete_versiculo",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Parce que je connais les plans que j'ai pour vous, pour vous faire. (Changement n°63)",
+    "alternativas": [
+      "Fuyez",
+      "prospérer",
+      "Oublie ça.",
+      "peur"
+    ],
+    "correta": 1,
+    "referencia": "Jérémie 29:11",
+    "curiosidade": "Verset enregistré dans Jérémie 29:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 64,
+    "fase": 64,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Ecclésiaste?",
+    "alternativas": [
+      "Salomon",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Ecclésiaste 1:1",
+    "curiosidade": "Ecclésiaste a 12 chapitre(s). Il réfléchit au sens de la vie sous le soleil."
+  },
+  {
+    "id": 65,
+    "fase": 65,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre d'Ésaïe?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Isaïe"
+    ],
+    "correta": 2,
+    "referencia": "Ésaïe 1:1",
+    "curiosidade": "Ésaïe a 66 chapitres. Il contient de nombreuses prophéties messianiques accomplies en Jésus."
+  },
+  {
+    "id": 66,
+    "fase": 66,
+    "tipo": "quem_disse",
+    "categoria": "Actes",
+    "dificuldade": 1,
+    "pergunta": "Où s'est produit l'effusion de l'Esprit Saint décrite dans Actes 2 ?",
+    "alternativas": [
+      "À Nazareth",
+      "À Jérusalem à la Pentecôte",
+      "En Césarée",
+      "À Damas"
+    ],
+    "correta": 1,
+    "referencia": "Actes 2:1-4",
+    "curiosidade": "Il y avait des Juifs de nombreuses nations rassemblées à Jérusalem pour la fête."
+  },
+  {
+    "id": 67,
+    "fase": 67,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Daniel?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Daniel",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel a 12 chapitres. Elle combine l'histoire à Babylone avec des visions prophétiques."
+  },
+  {
+    "id": 68,
+    "fase": 68,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Et me voilà avec vous tous, jusqu'à la fin des temps. (Modifier 68)",
+    "alternativas": [
+      "jours",
+      "mois",
+      "Samedis",
+      "années"
+    ],
+    "correta": 0,
+    "referencia": "Matthieu 28:20",
+    "curiosidade": "Verset enregistré dans Matthieu 28:20, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 69,
+    "fase": 69,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Malachie?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Malachie"
+    ],
+    "correta": 2,
+    "referencia": "Malachie 1:1",
+    "curiosidade": "Malachie a 4 chapitres. C'est le dernier livre de l'Ancien Testament."
+  },
+  {
+    "id": 70,
+    "fase": 70,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Matthieu?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Matthieu",
+      "Moïse"
+    ],
+    "correta": 2,
+    "referencia": "Matthieu 1:1",
+    "curiosidade": "Matthieu a 28 chapitres. Il présente Jésus comme le Roi promis et apporte le Sermon sur la montagne."
+  },
+  {
+    "id": 71,
+    "fase": 71,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Marc?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Marquer",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Marque 1:1",
+    "curiosidade": "Mark a 16 chapitres. C'est l'Evangile le plus court et le plus dynamique, mettant en évidence les actions de Jésus."
+  },
+  {
+    "id": 72,
+    "fase": 72,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Luc?",
+    "alternativas": [
+      "Lucas",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Luc 1:1",
+    "curiosidade": "Luc a 24 chapitres. Écrit par un médecin, il met en évidence la compassion de Jésus pour tous."
+  },
+  {
+    "id": 73,
+    "fase": 73,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Parce que nous vivons, pas par ce que nous voyons. (Modifier le numéro 73)",
+    "alternativas": [
+      "force",
+      "or",
+      "foi"
+    ],
+    "correta": 2,
+    "referencia": "2 Corinthiens 5:7",
+    "curiosidade": "Verset 2 Corinthiens 5:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 74,
+    "fase": 74,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Actes des Apôtres?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Lucas",
+      "Moïse"
+    ],
+    "correta": 2,
+    "referencia": "Actes des Apôtres 1:1",
+    "curiosidade": "Actes des Apôtres a 28 chapitre(s). Elle raconte la naissance de l'Église et les voyages missionnaires."
+  },
+  {
+    "id": 75,
+    "fase": 75,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Romains?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Paul",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Romains 1:1",
+    "curiosidade": "Les Romains ont 16 chapitres. Il explique profondément la justification par la foi."
+  },
+  {
+    "id": 76,
+    "fase": 76,
+    "tipo": "quem_disse",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Qui a demandé à Dieu : « Suis-je le gardien de mon frère ? »",
+    "alternativas": [
+      "Caïn",
+      "Esau",
+      "Lamech",
+      "Ismaël"
+    ],
+    "correta": 0,
+    "referencia": "Genèse 4:9",
+    "curiosidade": "Cain a répondu de cette façon peu de temps après avoir assassiné son frère Abel."
+  },
+  {
+    "id": 77,
+    "fase": 77,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de 2 Corinthiens?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul"
+    ],
+    "correta": 2,
+    "referencia": "2 Corinthiens 1:1",
+    "curiosidade": "2 Corinthiens a 13 chapitres. Il montre le cœur pastoral de Paul au milieu des tribulations."
+  },
+  {
+    "id": 78,
+    "fase": 78,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Jetez-lui tout votre corps, parce qu'il s'occupe de vous. (Changement n°78)",
+    "alternativas": [
+      "richesse",
+      "culpabilité",
+      "anxiété",
+      "vanité"
+    ],
+    "correta": 2,
+    "referencia": "1 Pierre 5:7",
+    "curiosidade": "Verset 1 Pierre 5:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 79,
+    "fase": 79,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Éphésiens?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Paul",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Éphésiens 1:1",
+    "curiosidade": "Les Éphésiens ont 6 chapitres. Il présente l'armure de Dieu et l'unité de l'Église."
+  },
+  {
+    "id": 80,
+    "fase": 80,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Philippiens?",
+    "alternativas": [
+      "Paul",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Philippiens 1:1",
+    "curiosidade": "Philippiens a 4 chapitres. C'est la lettre de joie."
+  },
+  {
+    "id": 81,
+    "fase": 81,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Colossiens?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul"
+    ],
+    "correta": 2,
+    "referencia": "Colossiens 1:1",
+    "curiosidade": "Les Colossiens ont 4 chapitres. Elle exalte la suprématie du Christ sur toute la création."
+  },
+  {
+    "id": 82,
+    "fase": 82,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est attribué comme l'auteur principal du livre de 1 Thessaloniciens?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul",
+      "Moïse"
+    ],
+    "correta": 2,
+    "referencia": "1 Thessaloniciens 1:1",
+    "curiosidade": "1 Thessaloniciens a 5 chapitres. Encouragez les chrétiens à revenir sur Jésus."
+  },
+  {
+    "id": 83,
+    "fase": 83,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Dieu est notre refuge et notre force, bien présent dans l'angoisse. (Modifier le numéro 83)",
+    "alternativas": [
+      "trésor",
+      "Aide",
+      "Juge",
+      "chemin"
+    ],
+    "correta": 1,
+    "referencia": "Psaumes 46:1",
+    "curiosidade": "Verset enregistré dans Psaumes 46:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 84,
+    "fase": 84,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Tite?",
+    "alternativas": [
+      "Paul",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Titre 1:1",
+    "curiosidade": "Titus a 3 chapitres. Guide les bonnes œuvres et l'organisation des églises en Crète."
+  },
+  {
+    "id": 85,
+    "fase": 85,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Philémon?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul"
+    ],
+    "correta": 2,
+    "referencia": "Philémon 1:1",
+    "curiosidade": "Philémon a 1 chapitre(s). Demandez pardon et bienvenue chrétienne pour Onesime."
+  },
+  {
+    "id": 86,
+    "fase": 86,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 86]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 87,
+    "fase": 87,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Jacques?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Jacques",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Jacques 1:1",
+    "curiosidade": "Jacques a 5 chapitres. Elle enseigne que la vraie foi se manifeste dans les œuvres."
+  },
+  {
+    "id": 88,
+    "fase": 88,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "La tour forte est le nom de l'Éternel; pour elle court le et est en sécurité. (Modifier le numéro 88)",
+    "alternativas": [
+      "équitable",
+      "riche",
+      "forte",
+      "roi"
+    ],
+    "correta": 0,
+    "referencia": "Proverbes 18:10",
+    "curiosidade": "Verset enregistré à Proverbes 18:10, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 89,
+    "fase": 89,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de I Jean?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "- Oui."
+    ],
+    "correta": 2,
+    "referencia": "1 Jean 1:1",
+    "curiosidade": "1 Jean a 5 chapitres. Il réaffirme que Dieu est amour et lumière."
+  },
+  {
+    "id": 90,
+    "fase": 90,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Judas?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Judas",
+      "Moïse"
+    ],
+    "correta": 2,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas a 1 chapitre(s). Il exhorte les fidèles à lutter pour la foi donnée aux saints."
+  },
+  {
+    "id": 91,
+    "fase": 91,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de l'Apocalypse?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "- Oui.",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Révélation 1:1",
+    "curiosidade": "La Révélation a 22 chapitres. C'est le livre prophétique qui ferme le Nouveau Testament."
+  },
+  {
+    "id": 92,
+    "fase": 92,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de la Genèse?",
+    "alternativas": [
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)",
+      "Samuel et les prophètes"
+    ],
+    "correta": 0,
+    "referencia": "Genèse 1:1",
+    "curiosidade": "Genèse a 50 chapitres. Narrate la création du monde, le déluge et les patriarches."
+  },
+  {
+    "id": 93,
+    "fase": 93,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Demandez, et il vous sera donné; cherchez, et . (Modifier 93)",
+    "alternativas": [
+      "Ils chanteront",
+      "Ils s'enfuiront.",
+      "Vous trouverez"
+    ],
+    "correta": 2,
+    "referencia": "Matthieu 7:7",
+    "curiosidade": "Verset enregistré à Matthieu 7:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 94,
+    "fase": 94,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre du Lévitique?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Samuel et les prophètes",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 2,
+    "referencia": "Lévitique 1:1",
+    "curiosidade": "Lévitique a 27 chapitres. Il apporte des conseils sur la sainteté, les offrandes et les fêtes sacrées."
+  },
+  {
+    "id": 95,
+    "fase": 95,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est désigné comme l'auteur principal du livre des Nombres?",
+    "alternativas": [
+      "Samuel et les prophètes",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 1,
+    "referencia": "Numéros 1:1",
+    "curiosidade": "Les chiffres comportent 36 chapitres. Il décrit les recensements et le pèlerinage dans le désert."
+  },
+  {
+    "id": 96,
+    "fase": 96,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 96]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 97,
+    "fase": 97,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique des juges a - t - il?",
+    "alternativas": [
+      "19 chapitres",
+      "26 chapitres",
+      "21 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "Juges (Ancien Testament)",
+    "curiosidade": "Les juges font partie de l'Ancien Testament. Présente des dirigeants comme Deborah, Gideon et Samson."
+  },
+  {
+    "id": 98,
+    "fase": 98,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Nous savons que Dieu agit en toutes choses pour ceux qui l'aiment. (Changement n° 98)",
+    "alternativas": [
+      "fatigue",
+      "silence",
+      "Très bien.",
+      "peur"
+    ],
+    "correta": 2,
+    "referencia": "Romains 8:28",
+    "curiosidade": "Verset enregistré en Romains 8:28, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 99,
+    "fase": 99,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Ruth?",
+    "alternativas": [
+      "Samuel et les prophètes",
+      "Samuel (tradition)",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Ruth 1:1",
+    "curiosidade": "Ruth a 4 chapitres. Elle montre la fidélité de Ruth et la rançon de Boaz."
+  },
+  {
+    "id": 100,
+    "fase": 100,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de 2 Samuel a - t - il?",
+    "alternativas": [
+      "24 chapitres",
+      "26 chapitres",
+      "22 chapitres",
+      "29 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "2 Samuel (Ancien Testament)",
+    "curiosidade": "2 Samuel fait partie de l'Ancien Testament. Le règne de David sur tout Israël est raconté."
+  },
+  {
+    "id": 101,
+    "fase": 101,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique des 1 Rois a - t - il?",
+    "alternativas": [
+      "24 chapitres",
+      "20 chapitres",
+      "27 chapitres",
+      "22 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "1 Rois (Ancien Testament)",
+    "curiosidade": "1 Les rois font partie de l'Ancien Testament. Elle rapporte la construction du Temple par Salomon et le ministère d'Élie."
+  },
+  {
+    "id": 102,
+    "fase": 102,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des 1 Rois?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Jérémie (tradition)",
+      "Moïse"
+    ],
+    "correta": 2,
+    "referencia": "1 Rois 1:1",
+    "curiosidade": "1 Rois a 22 chapitres. Elle rapporte la construction du Temple par Salomon et le ministère d'Élie."
+  },
+  {
+    "id": 103,
+    "fase": 103,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Mettez tout le Dieu, pour que vous puissiez vous tenir contre le piège du diable. (Modification 103)",
+    "alternativas": [
+      "couverture",
+      "armure",
+      "couronne",
+      "tunique"
+    ],
+    "correta": 1,
+    "referencia": "Éphésiens 6:11",
+    "curiosidade": "Verset enregistré en Éphésiens 6:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 104,
+    "fase": 104,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre d'Ezra?",
+    "alternativas": [
+      "Ezra",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra a 10 chapitres. Il rapporte le retour de l'exil et la reconstruction du Temple."
+  },
+  {
+    "id": 105,
+    "fase": 105,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique d'Esther a - t - il?",
+    "alternativas": [
+      "12 chapitres",
+      "8 chapitres",
+      "15 chapitres",
+      "10 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "Esther (Ancien Testament)",
+    "curiosidade": "Esther fait partie de l'Ancien Testament. Narre la délivrance des Juifs en Perse."
+  },
+  {
+    "id": 106,
+    "fase": 106,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 106]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 107,
+    "fase": 107,
+    "tipo": "quiz",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique des Psaumes contient - il?",
+    "alternativas": [
+      "155 chapitres",
+      "150 chapitres",
+      "152 chapitres",
+      "148 chapitres"
+    ],
+    "correta": 1,
+    "referencia": "Psaumes (Ancien Testament)",
+    "curiosidade": "Les Psaumes font partie de l'Ancien Testament. C'est le plus grand livre de la Bible en nombre de chapitres."
+  },
+  {
+    "id": 108,
+    "fase": 108,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Heureux l'homme qui ne marche pas selon le conseil du . (Changement 108)",
+    "alternativas": [
+      "Sans Dieu",
+      "Rois",
+      "sage",
+      "scribes"
+    ],
+    "correta": 0,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Verset enregistré en Psaume 1:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 109,
+    "fase": 109,
+    "tipo": "quiz",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Proverbes?",
+    "alternativas": [
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)",
+      "Salomon et les sages"
+    ],
+    "correta": 3,
+    "referencia": "Proverbes 1:1",
+    "curiosidade": "Proverbes a 31 chapitres. Il recueille des conseils pratiques de sagesse pour la vie quotidienne."
+  },
+  {
+    "id": 110,
+    "fase": 110,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique d'Ésaïe contient - il?",
+    "alternativas": [
+      "64 chapitres",
+      "71 chapitres",
+      "66 chapitres",
+      "68 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "Ésaïe (Ancien Testament)",
+    "curiosidade": "Isaïe fait partie de l'Ancien Testament. Il contient de nombreuses prophéties messianiques accomplies en Jésus."
+  },
+  {
+    "id": 111,
+    "fase": 111,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique de Jérémie contient - il?",
+    "alternativas": [
+      "57 chapitres",
+      "52 chapitres",
+      "54 chapitres",
+      "50 chapitres"
+    ],
+    "correta": 1,
+    "referencia": "Jérémie (Ancien Testament)",
+    "curiosidade": "Jérémie fait partie de l'Ancien Testament. Annonce de la nouvelle alliance et de l'exil à Babylone."
+  },
+  {
+    "id": 112,
+    "fase": 112,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Jérémie?",
+    "alternativas": [
+      "Jérémie",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Jérémie 1:1",
+    "curiosidade": "Jérémie a 52 chapitres. Annonce de la nouvelle alliance et de l'exil à Babylone."
+  },
+  {
+    "id": 113,
+    "fase": 113,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "Faites confiance au Seigneur de tous vos hommes, et ne vous fiez pas à votre intelligence. (Modification n°13)",
+    "alternativas": [
+      "bras",
+      "or",
+      "heure",
+      "coeur"
+    ],
+    "correta": 3,
+    "referencia": "Proverbes 3:5",
+    "curiosidade": "Verset enregistré en Proverbes 3:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 114,
+    "fase": 114,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Jonas?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Jonas",
+      "Moïse"
+    ],
+    "correta": 2,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas a 4 chapitres. Il montre que la miséricorde de Dieu atteint la ville de Ninive."
+  },
+  {
+    "id": 115,
+    "fase": 115,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de Matthieu contient - il?",
+    "alternativas": [
+      "33 chapitres",
+      "28 chapitres",
+      "30 chapitres",
+      "26 chapitres"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu (Nouveau Testament)",
+    "curiosidade": "Matthieu fait partie du Nouveau Testament. Il présente Jésus comme le Roi promis et apporte le Sermon sur la montagne."
+  },
+  {
+    "id": 116,
+    "fase": 116,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 116]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 117,
+    "fase": 117,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre de Luc a - t - il?",
+    "alternativas": [
+      "26 chapitres",
+      "22 chapitres",
+      "29 chapitres",
+      "24 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "Luc (Nouveau Testament)",
+    "curiosidade": "Luc fait partie du Nouveau Testament. Écrit par un médecin, il met en évidence la compassion de Jésus pour tous."
+  },
+  {
+    "id": 118,
+    "fase": 118,
+    "tipo": "complete_versiculo",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Sois fort et ! Ne paniquez pas ou ne vous découragez pas. (Modification n°118)",
+    "alternativas": [
+      "rapide",
+      "riche",
+      "Brave.",
+      "silencieux"
+    ],
+    "correta": 2,
+    "referencia": "Josué 1:9",
+    "curiosidade": "Verset enregistré en Josué 1:9, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 119,
+    "fase": 119,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Jean?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "- Oui.",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Jean 1:1",
+    "curiosidade": "Jean a 21 chapitres. Il souligne la divinité de Jésus et ses sept signes."
+  },
+  {
+    "id": 120,
+    "fase": 120,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique des Romains contient - il?",
+    "alternativas": [
+      "16 chapitres",
+      "18 chapitres",
+      "14 chapitres",
+      "21 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Romains (Nouveau Testament)",
+    "curiosidade": "Les Romains font partie du Nouveau Testament. Il explique profondément la justification par la foi."
+  },
+  {
+    "id": 121,
+    "fase": 121,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de 1 Corinthiens contient - il?",
+    "alternativas": [
+      "18 chapitres",
+      "14 chapitres",
+      "21 chapitres",
+      "16 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "1 Corinthiens (Nouveau Testament)",
+    "curiosidade": "1 Corinthiens fait partie du Nouveau Testament. Il dirige l'église corinthienne sur l'unité, les dons et l'amour."
+  },
+  {
+    "id": 122,
+    "fase": 122,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de 1 Corinthiens?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul",
+      "Moïse"
+    ],
+    "correta": 2,
+    "referencia": "1 Corinthiens 1:1",
+    "curiosidade": "1 Corinthiens a 16 chapitres. Il dirige l'église corinthienne sur l'unité, les dons et l'amour."
+  },
+  {
+    "id": 123,
+    "fase": 123,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Et ils connaîtront la vérité, et la vérité la.",
+    "alternativas": [
+      "Ils vont la fermer.",
+      "Vous relâcherez",
+      "Vous jugerez",
+      "Tu vas te cacher."
+    ],
+    "correta": 1,
+    "referencia": "Jean 8:32",
+    "curiosidade": "Verset enregistré dans Jean 8:32, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 124,
+    "fase": 124,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Galates?",
+    "alternativas": [
+      "Paul",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Galates 1:1",
+    "curiosidade": "Galates a 6 chapitres. Il met en lumière la liberté chrétienne et le fruit de l'Esprit."
+  },
+  {
+    "id": 125,
+    "fase": 125,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique des Philippiens a - t - il?",
+    "alternativas": [
+      "6 chapitres",
+      "2 chapitres",
+      "9 chapitres",
+      "4 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "Philippiens (Nouveau Testament)",
+    "curiosidade": "Philippiens fait partie du Nouveau Testament. C'est la lettre de joie."
+  },
+  {
+    "id": 126,
+    "fase": 126,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 126]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 127,
+    "fase": 127,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de 1 Thessaloniciens a - t - il?",
+    "alternativas": [
+      "10 chapitres",
+      "5 chapitres",
+      "7 chapitres",
+      "3 chapitres"
+    ],
+    "correta": 1,
+    "referencia": "1 Thessaloniciens (Nouveau Testament)",
+    "curiosidade": "1 Thessaloniciens fait partie du Nouveau Testament. Encouragez les chrétiens à revenir sur Jésus."
+  },
+  {
+    "id": 128,
+    "fase": 128,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Mais le fruit de l'Esprit est l'amour, la joie, la paix, la patience, la bonté, la bonté et . (Changer #128).",
+    "alternativas": [
+      "Fidélité",
+      "fierté",
+      "Vite !",
+      "richesse"
+    ],
+    "correta": 0,
+    "referencia": "Galates 5:22",
+    "curiosidade": "Verset enregistré en Galates 5:22, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 129,
+    "fase": 129,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de 1 Timothée?",
+    "alternativas": [
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul"
+    ],
+    "correta": 3,
+    "referencia": "1 Timothée 1:1",
+    "curiosidade": "1 Timothée a 6 chapitres. Il apporte des conseils pratiques pour la direction de l'église."
+  },
+  {
+    "id": 130,
+    "fase": 130,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de Philémon a - t - il?",
+    "alternativas": [
+      "1 chapitre",
+      "6 chapitres",
+      "1 chapitre",
+      "3 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Philémon (Nouveau Testament)",
+    "curiosidade": "Philémon fait partie du Nouveau Testament. Demandez pardon et bienvenue chrétienne pour Onesime."
+  },
+  {
+    "id": 131,
+    "fase": 131,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique des Hébreux contient - il?",
+    "alternativas": [
+      "18 chapitres",
+      "13 chapitres",
+      "15 chapitres",
+      "11 chapitres"
+    ],
+    "correta": 1,
+    "referencia": "Hébreux (Nouveau Testament)",
+    "curiosidade": "Les Hébreux font partie du Nouveau Testament. Il montre la supériorité du Christ sur l'ancienne alliance."
+  },
+  {
+    "id": 132,
+    "fase": 132,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre des Hébreux?",
+    "alternativas": [
+      "Inconnu",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Hébreux 1:1",
+    "curiosidade": "Les Hébreux ont 13 chapitres. Il montre la supériorité du Christ sur l'ancienne alliance."
+  },
+  {
+    "id": 133,
+    "fase": 133,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Ceux qui n'aiment pas ne connaissent pas Dieu, parce que Dieu est . (Changement n°133)",
+    "alternativas": [
+      "rigueur",
+      "peur",
+      "silence",
+      "Amour"
+    ],
+    "correta": 3,
+    "referencia": "1 Jean 4:8",
+    "curiosidade": "Verset 1 Jean 4:8, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 134,
+    "fase": 134,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de 1 Pierre?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Pierre",
+      "Moïse"
+    ],
+    "correta": 2,
+    "referencia": "1 Pierre 1:1",
+    "curiosidade": "1 Pierre a 5 chapitres. Elle renforce les chrétiens confrontés à la persécution."
+  },
+  {
+    "id": 135,
+    "fase": 135,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre de Jude contient - il?",
+    "alternativas": [
+      "6 chapitres",
+      "1 chapitre",
+      "3 chapitres",
+      "1 chapitre"
+    ],
+    "correta": 1,
+    "referencia": "Jude (Nouveau Testament)",
+    "curiosidade": "Judas fait partie du Nouveau Testament. Il exhorte les fidèles à lutter pour la foi donnée aux saints."
+  },
+  {
+    "id": 136,
+    "fase": 136,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 136]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 137,
+    "fase": 137,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de la Genèse contient - il?",
+    "alternativas": [
+      "52 chapitres",
+      "48 chapitres",
+      "55 chapitres",
+      "50 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "Genèse (Ancien Testament)",
+    "curiosidade": "La Genèse fait partie de l'Ancien Testament. Narrate la création du monde, le déluge et les patriarches."
+  },
+  {
+    "id": 138,
+    "fase": 138,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Celui qui habite dans la cachette du Très-Haut, au Tout-Puissant, se reposera. (Modification no 138)",
+    "alternativas": [
+      "Tableau",
+      "devant",
+      "ombre",
+      "port"
+    ],
+    "correta": 2,
+    "referencia": "Psaumes 91:1",
+    "curiosidade": "Verset consigné dans les Psaumes 91:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 139,
+    "fase": 139,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre d'Exode?",
+    "alternativas": [
+      "Samuel et les prophètes",
+      "Moïse",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 1,
+    "referencia": "Exode 1:1",
+    "curiosidade": "Exode a 40 chapitres. Il rapporte la délivrance d'Israël de l'Egypte et la reddition de la Loi."
+  },
+  {
+    "id": 140,
+    "fase": 140,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique des Nombres contient - il?",
+    "alternativas": [
+      "36 chapitres",
+      "38 chapitres",
+      "34 chapitres",
+      "41 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Nombres (Ancien Testament)",
+    "curiosidade": "Les nombres font partie de l'Ancien Testament. Il décrit les recensements et le pèlerinage dans le désert."
+  },
+  {
+    "id": 141,
+    "fase": 141,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre de Deutéronome contient - il?",
+    "alternativas": [
+      "36 chapitres",
+      "32 chapitres",
+      "39 chapitres",
+      "34 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "Deutéronome (Ancien Testament)",
+    "curiosidade": "Deutéronome fait partie de l'Ancien Testament. Il contient les derniers discours de Moïse avant son entrée en Canaan."
+  },
+  {
+    "id": 142,
+    "fase": 142,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Selon la tradition biblique, qui est considéré comme l'auteur principal du livre de Deutéronome?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Samuel et les prophètes",
+      "Moïse",
+      "Joshua"
+    ],
+    "correta": 2,
+    "referencia": "Deutéronome 1:1",
+    "curiosidade": "Deutéronome a 34 chapitres. Il contient les derniers discours de Moïse avant son entrée en Canaan."
+  },
+  {
+    "id": 143,
+    "fase": 143,
+    "tipo": "complete_versiculo",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Ne craignez pas, car je suis avec vous; ne soyez pas étonnés, car je suis votre . (Changer 143)",
+    "alternativas": [
+      "prophète",
+      "Mon Dieu.",
+      "frère",
+      "serviteur"
+    ],
+    "correta": 1,
+    "referencia": "Ésaïe 41:10",
+    "curiosidade": "Verset enregistré à Ésaïe 41:10, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 144,
+    "fase": 144,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique de Ruth a - t - il?",
+    "alternativas": [
+      "4 chapitres",
+      "6 chapitres",
+      "2 chapitres",
+      "9 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Ruth (Ancien Testament)",
+    "curiosidade": "Ruth fait partie de l'Ancien Testament. Elle montre la fidélité de Ruth et la rançon de Boaz."
+  },
+  {
+    "id": 145,
+    "fase": 145,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de 1 Samuel a - t - il?",
+    "alternativas": [
+      "33 chapitres",
+      "29 chapitres",
+      "36 chapitres",
+      "31 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "1 Samuel (Ancien Testament)",
+    "curiosidade": "1 Samuel fait partie de l'Ancien Testament. Il rapporte la transition des juges à la monarchie avec Saül et David."
+  },
+  {
+    "id": 146,
+    "fase": 146,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 146]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 147,
+    "fase": 147,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Narra les miracles d'Élisée et l'exil des royaumes.\"",
+    "alternativas": [
+      "Matthieu",
+      "2 Rois",
+      "Néhémie",
+      "Ecclésiaste"
+    ],
+    "correta": 1,
+    "referencia": "2 Rois 1",
+    "curiosidade": "Le Livre de 2 Rois a 25 chapitres et appartient à la section Rois et prophètes."
+  },
+  {
+    "id": 148,
+    "fase": 148,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Venez à moi, tous ceux qui sont fatigués et accablés, et je vous donnerai.",
+    "alternativas": [
+      "repos",
+      "or",
+      "célébrité",
+      "Puissance"
+    ],
+    "correta": 0,
+    "referencia": "Matthieu 11:28",
+    "curiosidade": "Verset enregistré dans Matthieu 11:28, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 149,
+    "fase": 149,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique d'Ezra a - t - il?",
+    "alternativas": [
+      "12 chapitres",
+      "8 chapitres",
+      "15 chapitres",
+      "10 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "Ezra (Ancien Testament)",
+    "curiosidade": "Ezra fait partie de l'Ancien Testament. Il rapporte le retour de l'exil et la reconstruction du Temple."
+  },
+  {
+    "id": 150,
+    "fase": 150,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique de Néhémie contient - il?",
+    "alternativas": [
+      "11 chapitres",
+      "18 chapitres",
+      "13 chapitres",
+      "15 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "Néhémie (Ancien Testament)",
+    "curiosidade": "Néhémie fait partie de l'Ancien Testament. Il décrit la reconstruction des murs de Jérusalem."
+  }
+]

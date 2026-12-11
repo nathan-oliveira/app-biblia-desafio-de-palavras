@@ -1,0 +1,2527 @@
+[
+  {
+    "id": 1,
+    "fase": 1,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "In which river was Jesus baptized by John the Baptist?",
+    "alternativas": [
+      "Nile River",
+      "Jordan River",
+      "Tiger River"
+    ],
+    "correta": 1,
+    "referencia": "Matthew 3:13",
+    "curiosidade": "The Jordan River flows into the Dead Sea and has been the scene of various Bible events."
+  },
+  {
+    "id": 2,
+    "fase": 2,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "Who built the ark to survive the flood?",
+    "alternativas": [
+      "Moses",
+      "Abraham",
+      "Noah",
+      "Isaac"
+    ],
+    "correta": 2,
+    "referencia": "Genesis 6:14",
+    "curiosidade": "The ark was built with gofer wood and took decades to get ready."
+  },
+  {
+    "id": 3,
+    "fase": 3,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"The Lord is my       , I shall not want.\"",
+    "alternativas": [
+      "shield",
+      "pastor",
+      "king",
+      "shelter"
+    ],
+    "correta": 1,
+    "referencia": "Psalms 23:1",
+    "curiosidade": "Psalm 23 was written by David, who knew the sheep - care routine closely."
+  },
+  {
+    "id": 4,
+    "fase": 4,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "What young shepherd defeated the giant Goliath with a sling and a stone?",
+    "alternativas": [
+      "Solomon",
+      "David",
+      "Samuel",
+      "Jonatas"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel 17:49",
+    "curiosidade": "David chose five smooth stones in the brook, but he needed only one."
+  },
+  {
+    "id": 5,
+    "fase": 5,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "What prophet led the people of Israel out of Egypt?",
+    "alternativas": [
+      "Joshua",
+      "Moses",
+      "Elias"
+    ],
+    "correta": 1,
+    "referencia": "Exodus 12:31",
+    "curiosidade": "Moses led the people through the wilderness for forty years."
+  },
+  {
+    "id": 6,
+    "fase": 6,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Behold the Lamb of God, who takes away the sin of the world!\"",
+    "alternativas": [
+      "Peter",
+      "John the Baptist",
+      "André",
+      "Nicodemus"
+    ],
+    "correta": 1,
+    "referencia": "John 1:29",
+    "curiosidade": "John the Baptist pointed Jesus on the banks of the Jordan River."
+  },
+  {
+    "id": 7,
+    "fase": 7,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "What city was Jesus born in?",
+    "alternativas": [
+      "Nazareth",
+      "Jerusalem",
+      "Bethlehem",
+      "Capernaum"
+    ],
+    "correta": 2,
+    "referencia": "Matthew 2:1",
+    "curiosidade": "Bethlehem is in Judea and was known as the city of David."
+  },
+  {
+    "id": 8,
+    "fase": 8,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"For God so loved the world that he gave his only begotten.\"",
+    "alternativas": [
+      "Son",
+      "Angel",
+      "Servant",
+      "Prophet"
+    ],
+    "correta": 0,
+    "referencia": "John 3:16",
+    "curiosidade": "John 3:16 is one of the most translated and memorized verses in the world."
+  },
+  {
+    "id": 9,
+    "fase": 9,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "How many disciples Did Jesus choose as apostles?",
+    "alternativas": [
+      "7",
+      "10",
+      "12"
+    ],
+    "correta": 2,
+    "referencia": "Matthew 10:1",
+    "curiosidade": "Number 12 symbolized the twelve tribes of Israel."
+  },
+  {
+    "id": 10,
+    "fase": 10,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "Who was cast into the lion's den by continuing to pray to God?",
+    "alternativas": [
+      "Daniel",
+      "Joseph",
+      "Ezekiel",
+      "Jeremiah"
+    ],
+    "correta": 0,
+    "referencia": "Daniel 6:16",
+    "curiosidade": "Daniel prayed three times a day with the windows open toward Jerusalem."
+  },
+  {
+    "id": 11,
+    "fase": 11,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "What was Jesus ’ first public miracle recorded in the Gospel of John?",
+    "alternativas": [
+      "Multiplication of bread",
+      "Turn water into wine",
+      "Healing a Blind One",
+      "Walking on the water"
+    ],
+    "correta": 1,
+    "referencia": "John 2:1-11",
+    "curiosidade": "The miracle happened during a wedding party in Cana of Galilee."
+  },
+  {
+    "id": 12,
+    "fase": 12,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "What sea was opened for the Israelites to pass on dry feet?",
+    "alternativas": [
+      "Sea of Galilee",
+      "Dead Sea",
+      "Red Sea",
+      "Mediterranean Sea"
+    ],
+    "correta": 2,
+    "referencia": "Exodus 14:21",
+    "curiosidade": "God used a strong east wind all night to open the waters."
+  },
+  {
+    "id": 13,
+    "fase": 13,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"I can do all in that which I am      .\"",
+    "alternativas": [
+      "lights up",
+      "guide",
+      "strengthens"
+    ],
+    "correta": 2,
+    "referencia": "Philippians 4:13",
+    "curiosidade": "Paul wrote that phrase while in prison, teaching about contentment in any situation."
+  },
+  {
+    "id": 14,
+    "fase": 14,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "What prophet was swallowed up by a great fish after fleeing God’s command?",
+    "alternativas": [
+      "Jonas",
+      "Isaiah",
+      "Amos",
+      "Hosea"
+    ],
+    "correta": 0,
+    "referencia": "Jonah 1:17",
+    "curiosidade": "Jonah remained in the belly of the great fish for three days and three nights."
+  },
+  {
+    "id": 15,
+    "fase": 15,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who betrayed Jesus for thirty pieces of silver?",
+    "alternativas": [
+      "Peter",
+      "Thomas",
+      "Judas Iscariot",
+      "Simon"
+    ],
+    "correta": 2,
+    "referencia": "Matthew 26:15",
+    "curiosidade": "Thirty pieces of silver was the price of a slave at the time."
+  },
+  {
+    "id": 16,
+    "fase": 16,
+    "tipo": "quem_disse",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Here I am, send me!\" when you heard the call of God?",
+    "alternativas": [
+      "Jeremiah",
+      "Isaiah",
+      "Ezekiel",
+      "Jonas"
+    ],
+    "correta": 1,
+    "referencia": "Isaiah 6:8",
+    "curiosidade": "Isaiah had this vision in the year of King Uzziah’s death."
+  },
+  {
+    "id": 17,
+    "fase": 17,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "How many days and nights did the creation of the world described in Genesis last before rest?",
+    "alternativas": [
+      "5 days",
+      "6 days",
+      "10 days"
+    ],
+    "correta": 1,
+    "referencia": "Genesis 1:31",
+    "curiosidade": "On the seventh day God rested from all the work he had done."
+  },
+  {
+    "id": 18,
+    "fase": 18,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"Lamp to my feet is your word, and        for my way.\"",
+    "alternativas": [
+      "force",
+      "Peace",
+      "light",
+      "joy"
+    ],
+    "correta": 2,
+    "referencia": "Psalms 119:105",
+    "curiosidade": "Psalm 119 is the longest chapter in the Bible, with 176 verses."
+  },
+  {
+    "id": 19,
+    "fase": 19,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "What king became famous for asking God for wisdom instead of riches?",
+    "alternativas": [
+      "Saul",
+      "David",
+      "Solomon",
+      "Hezekiah"
+    ],
+    "correta": 2,
+    "referencia": "1 Kings 3:9",
+    "curiosidade": "Solomon also wrote much of the book of Proverbs."
+  },
+  {
+    "id": 20,
+    "fase": 20,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "Who received the tablets of the Ten Commandments on Mount Sinai?",
+    "alternativas": [
+      "Aaron",
+      "Moses",
+      "Joshua",
+      "Caleb"
+    ],
+    "correta": 1,
+    "referencia": "Exodus 31:18",
+    "curiosidade": "The stone tablets were written by God's own finger."
+  },
+  {
+    "id": 21,
+    "fase": 21,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 1,
+    "pergunta": "What apostle denied Jesus three times before the rooster crowed?",
+    "alternativas": [
+      "John",
+      "James",
+      "Peter"
+    ],
+    "correta": 2,
+    "referencia": "Luke 22:61",
+    "curiosidade": "After the resurrection, Jesus restored Peter by asking three times whether he loved him."
+  },
+  {
+    "id": 22,
+    "fase": 22,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "Who was sold by their own brothers and became governor in Egypt?",
+    "alternativas": [
+      "Benjamin",
+      "Joseph",
+      "Rubem",
+      "Judah"
+    ],
+    "correta": 1,
+    "referencia": "Genesis 41:41",
+    "curiosidade": "Joseph interpreted Pharaoh's dreams over seven years of plenty and seven of famine."
+  },
+  {
+    "id": 23,
+    "fase": 23,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"I am the way, the        and the life.\"",
+    "alternativas": [
+      "hope",
+      "Truth",
+      "salvation",
+      "light"
+    ],
+    "correta": 1,
+    "referencia": "John 14:6",
+    "curiosidade": "Jesus spoke these words at the last supper to comfort his disciples."
+  },
+  {
+    "id": 24,
+    "fase": 24,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "What judge of Israel had an extraordinary force linked to the vow of Nazirite and his hair?",
+    "alternativas": [
+      "Gideon",
+      "Samson",
+      "Jephthah",
+      "Barak"
+    ],
+    "correta": 1,
+    "referencia": "Judges 16:17",
+    "curiosidade": "The Nazirite vow prohibited cutting hair, drinking wine or touching corpses."
+  },
+  {
+    "id": 25,
+    "fase": 25,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 1,
+    "pergunta": "On what road did Saul of Tarsus have a meeting with Jesus and was temporarily blinded?",
+    "alternativas": [
+      "Jericho Road",
+      "Damascus Road",
+      "Gaza Road"
+    ],
+    "correta": 1,
+    "referencia": "Acts 9:3-8",
+    "curiosidade": "After this meeting, Saul became known as the apostle Paul."
+  },
+  {
+    "id": 26,
+    "fase": 26,
+    "tipo": "quem_disse",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Me and my house will serve the Lord\"?",
+    "alternativas": [
+      "Moses",
+      "Joshua",
+      "Caleb",
+      "Gideon"
+    ],
+    "correta": 1,
+    "referencia": "Joshua 24:15",
+    "curiosidade": "Joshua declared this in Shechem in his farewell speech to Israel."
+  },
+  {
+    "id": 27,
+    "fase": 27,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "What friend of Jesus was resurrected after four days in the tomb?",
+    "alternativas": [
+      "Jairo",
+      "Lazarus",
+      "Bartimeu",
+      "Zacchaeus"
+    ],
+    "correta": 1,
+    "referencia": "John 11:43-44",
+    "curiosidade": "Lazarus lived in Bethany with his sisters Martha and Mary."
+  },
+  {
+    "id": 28,
+    "fase": 28,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"The fear of the Lord is the beginning of      .\"",
+    "alternativas": [
+      "wealth",
+      "justice",
+      "wisdom",
+      "courage"
+    ],
+    "correta": 2,
+    "referencia": "Proverbs 9:10",
+    "curiosidade": "In the Bible, \"fear\" means deep reverence and respect for God."
+  },
+  {
+    "id": 29,
+    "fase": 29,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who went up in a fig tree to see Jesus pass by?",
+    "alternativas": [
+      "Nicodemus",
+      "Zacchaeus",
+      "Barnabas"
+    ],
+    "correta": 1,
+    "referencia": "Luke 19:4",
+    "curiosidade": "Zacchaeus was head of the tax collectors in Jericho."
+  },
+  {
+    "id": 30,
+    "fase": 30,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "What prophet challenged Baal’s prophets on Mount Carmel?",
+    "alternativas": [
+      "Elisha",
+      "Elias",
+      "Isaiah",
+      "Micah"
+    ],
+    "correta": 1,
+    "referencia": "1 Kings 18:38",
+    "curiosidade": "Fire came down from heaven and consumed to the water surrounding the altar of Elijah."
+  },
+  {
+    "id": 31,
+    "fase": 31,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Who wrote most of the New Testament epistles?",
+    "alternativas": [
+      "Peter",
+      "Paul",
+      "James",
+      "John"
+    ],
+    "correta": 1,
+    "referencia": "Romans 1:1",
+    "curiosidade": "Paul wrote 13 letters that are part of the New Testament canon."
+  },
+  {
+    "id": 32,
+    "fase": 32,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "On what island was the apostle John exiled when he received the visions of Revelation?",
+    "alternativas": [
+      "Cyprus",
+      "Crete",
+      "Patmos",
+      "Malta"
+    ],
+    "correta": 2,
+    "referencia": "Revelation 1:9",
+    "curiosidade": "Patmos is a small rocky island on the Aegean Sea."
+  },
+  {
+    "id": 33,
+    "fase": 33,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"The wages of sin is death, but God's free gift is eternal.",
+    "alternativas": [
+      "Peace",
+      "life",
+      "joy"
+    ],
+    "correta": 1,
+    "referencia": "Romans 6:23",
+    "curiosidade": "The letter to the Romans presents a systematic summary of the Gospel."
+  },
+  {
+    "id": 34,
+    "fase": 34,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Which Moabite woman said to Naomi, \"Your people will be my people, and your God will be my God\"?",
+    "alternativas": [
+      "Esther",
+      "Ruth",
+      "Deborah",
+      "Ana"
+    ],
+    "correta": 1,
+    "referencia": "Ruth 1:16",
+    "curiosidade": "Ruth became the great - grandmother of King David, integrating Jesus ’ genealogy."
+  },
+  {
+    "id": 35,
+    "fase": 35,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "What queen risked her own life to save the Jewish people from a decree in Persia?",
+    "alternativas": [
+      "Vasti",
+      "Esther",
+      "Bathsheba",
+      "Jezebel"
+    ],
+    "correta": 1,
+    "referencia": "Esther 4:16",
+    "curiosidade": "The book of Esther is famous for not mentioning God's name explicitly, but showing His providence."
+  },
+  {
+    "id": 36,
+    "fase": 36,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said to Jesus, \"Lord, to whom shall we go? Do you have the words of eternal life?\"",
+    "alternativas": [
+      "John",
+      "Peter",
+      "Marta",
+      "Thomas"
+    ],
+    "correta": 1,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter answered that when many disciples had given up following Jesus."
+  },
+  {
+    "id": 37,
+    "fase": 37,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Which disciple doubted Jesus ’ resurrection until he saw the marks of the nails?",
+    "alternativas": [
+      "Philip",
+      "Thomas",
+      "Matthew"
+    ],
+    "correta": 1,
+    "referencia": "John 20:25",
+    "curiosidade": "Thomas was also called the Didymus, which means twin."
+  },
+  {
+    "id": 38,
+    "fase": 38,
+    "tipo": "complete_versiculo",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"But those who wait in the Lord will renew their      .\"",
+    "alternativas": [
+      "promises",
+      "forces",
+      "blessings",
+      "garments"
+    ],
+    "correta": 1,
+    "referencia": "Isaiah 40:31",
+    "curiosidade": "The verse compares this renewal to the vigorous flight of eagles."
+  },
+  {
+    "id": 39,
+    "fase": 39,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 1,
+    "pergunta": "Who was the first Christian martyr stoned after preaching before the Sanhedrin?",
+    "alternativas": [
+      "Stephen",
+      "Philip",
+      "James",
+      "Barnabas"
+    ],
+    "correta": 0,
+    "referencia": "Acts 7:59",
+    "curiosidade": "While he was stoned, Stephen prayed that God would not impute that sin to the executioners."
+  },
+  {
+    "id": 40,
+    "fase": 40,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Which New Card Is the Testament entirely dedicated to Paul's request for the slave Onesimus?",
+    "alternativas": [
+      "Tito",
+      "Filemom",
+      "Judas",
+      "2 Timothy"
+    ],
+    "correta": 1,
+    "referencia": "Philemon 1:10",
+    "curiosidade": "Filemom is one of the shortest cards in the New Testament, with only 25 verses."
+  },
+  {
+    "id": 41,
+    "fase": 41,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "What prophet rebuilt the walls of Jerusalem in just 52 days?",
+    "alternativas": [
+      "Ezra",
+      "Nehemiasis",
+      "Zechariah"
+    ],
+    "correta": 1,
+    "referencia": "Nehemiah 6:15",
+    "curiosidade": "Nehemiah was King Artaxerxes' cupbearer before leading the reconstruction."
+  },
+  {
+    "id": 42,
+    "fase": 42,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "How old was Abraham when his son Was Isaac born?",
+    "alternativas": [
+      "75 years",
+      "90 years",
+      "100 years",
+      "120 years"
+    ],
+    "correta": 2,
+    "referencia": "Genesis 21:5",
+    "curiosidade": "Sarah was 90 years old when she gave birth to Isaac, whose name means \"laughs\"."
+  },
+  {
+    "id": 43,
+    "fase": 43,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"Seek then first of all God's         and his righteousness.\"",
+    "alternativas": [
+      "Love",
+      "Kingdom",
+      "Forgiveness",
+      "spirit"
+    ],
+    "correta": 1,
+    "referencia": "Matthew 6:33",
+    "curiosidade": "This teaching is part of the Sermon on the Mount."
+  },
+  {
+    "id": 44,
+    "fase": 44,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "What king of Judah had 15 years added to his life after praying tears to God?",
+    "alternativas": [
+      "Josiah",
+      "Hezekiah",
+      "Uzias",
+      "Jehoshaphat"
+    ],
+    "correta": 1,
+    "referencia": "2 Kings 20:5-6",
+    "curiosidade": "As a sign of healing, the shadow of the sundial retreated ten degrees."
+  },
+  {
+    "id": 45,
+    "fase": 45,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 1,
+    "pergunta": "In which city were Jesus' followers called \"Christians\" for the first time?",
+    "alternativas": [
+      "Jerusalem",
+      "Antioch",
+      "Corinth"
+    ],
+    "correta": 1,
+    "referencia": "Acts 11:26",
+    "curiosidade": "Antioch of Syria became the main missionary base of Paul and Barnabas."
+  },
+  {
+    "id": 46,
+    "fase": 46,
+    "tipo": "quem_disse",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Where did the Ten Commandments happen to Moses?",
+    "alternativas": [
+      "Mount Carmel",
+      "Monte das Oliveiras",
+      "Mount Sinai",
+      "Mount Nebo"
+    ],
+    "correta": 2,
+    "referencia": "Exodus 19:20",
+    "curiosidade": "Mount Sinai is also called the Horeb in some passages."
+  },
+  {
+    "id": 47,
+    "fase": 47,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "What chapter of the Bible is known as the \"Chapter of Love\"?",
+    "alternativas": [
+      "Romans 8",
+      "1 Corinthians 13",
+      "Hebrews 11",
+      "Psalms 23"
+    ],
+    "correta": 1,
+    "referencia": "1 Corinthians 13:1-13",
+    "curiosidade": "Paul concludes the chapter stating that faith, hope and love remain, and love is the greatest."
+  },
+  {
+    "id": 48,
+    "fase": 48,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"I fought the good fight, finished the race, saved the      .\"",
+    "alternativas": [
+      "hope",
+      "law",
+      "faith",
+      "Truth"
+    ],
+    "correta": 2,
+    "referencia": "2 Timothy 4:7",
+    "curiosidade": "This was one of the last statements written by Paul before his martyrdom."
+  },
+  {
+    "id": 49,
+    "fase": 49,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "What chapter of Hebrews is known as the \"Gallery of Heroes of Faith\"?",
+    "alternativas": [
+      "Hebrews 1",
+      "Hebrews 4",
+      "Hebrews 11"
+    ],
+    "correta": 2,
+    "referencia": "Hebrews 11:1",
+    "curiosidade": "The chapter defines faith as the certainty of what we expect and the proof of things we do not see."
+  },
+  {
+    "id": 50,
+    "fase": 50,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "How many churches in Asia receive direct letters in Revelation chapters 2 and 3?",
+    "alternativas": [
+      "5",
+      "7",
+      "10",
+      "12"
+    ],
+    "correta": 1,
+    "referencia": "Revelation 1:11",
+    "curiosidade": "The seven churches were Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea."
+  },
+  {
+    "id": 51,
+    "fase": 51,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Joshua?",
+    "alternativas": [
+      "Samuel and prophets",
+      "Joshua",
+      "Moses",
+      "Samuel (tradition)"
+    ],
+    "correta": 1,
+    "referencia": "Joshua 1:1",
+    "curiosidade": "Joshua has 24 chapter(s). It narrates the conquest and division of the Promised Land."
+  },
+  {
+    "id": 52,
+    "fase": 52,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Judges?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Moses",
+      "Joshua",
+      "Samuel and prophets"
+    ],
+    "correta": 0,
+    "referencia": "Judges 1:1",
+    "curiosidade": "Judges have 21 chapter(s). Presents leaders like Deborah, Gideon and Samson."
+  },
+  {
+    "id": 53,
+    "fase": 53,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"I lift up my eyes to the mountains; where shall I come from?",
+    "alternativas": [
+      "help",
+      "release",
+      "rest"
+    ],
+    "correta": 0,
+    "referencia": "Psalms 121:1",
+    "curiosidade": "Psalm 121 is part of the Songs of Rome sung toward Jerusalem."
+  },
+  {
+    "id": 54,
+    "fase": 54,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of 1 Samuel?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Samuel and prophets",
+      "Moses"
+    ],
+    "correta": 2,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel has 31 chapter(s). He reports the transition of the judges to the monarchy with Saul and David."
+  },
+  {
+    "id": 55,
+    "fase": 55,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of 2 Samuel?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Nathan and Gade",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel has 24 chapter(s). David's reign over all Israel is told."
+  },
+  {
+    "id": 56,
+    "fase": 56,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Where did Jesus pray in agony the night he was arrested?",
+    "alternativas": [
+      "Mount Tabor",
+      "Garden of Gethsemane",
+      "Betesda Tank",
+      "Solomon’s Portico"
+    ],
+    "correta": 1,
+    "referencia": "Matthew 26:36",
+    "curiosidade": "Gethsemane means \"press of olive oil\" and was at the foot of the Mount of Olives."
+  },
+  {
+    "id": 57,
+    "fase": 57,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of 2 Kings?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Jeremiah (tradition)"
+    ],
+    "correta": 2,
+    "referencia": "2 Kings 1:1",
+    "curiosidade": "2 Kings has 25 chapter(s). He narrates the miracles of Elisha and the exile of the kingdoms."
+  },
+  {
+    "id": 58,
+    "fase": 58,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Complete the verse: \"Now faith is the certainty of what        and the proof of things we do not see.\"",
+    "alternativas": [
+      "We believe",
+      "We pray",
+      "We wait",
+      "read"
+    ],
+    "correta": 2,
+    "referencia": "Hebrews 11:1",
+    "curiosidade": "This definition opens the list of examples of Old Testament faith."
+  },
+  {
+    "id": 59,
+    "fase": 59,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Nehemiah?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Nehemiasis",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Nehemiah 1:1",
+    "curiosidade": "Nehemiah has 13 chapter(s). It describes the reconstruction of the walls of Jerusalem."
+  },
+  {
+    "id": 60,
+    "fase": 60,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Esther?",
+    "alternativas": [
+      "Mordecai (tradition)",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Esther 1:1",
+    "curiosidade": "Esther has 10 chapter(s). Narrates the deliverance of the Jews in Persia."
+  },
+  {
+    "id": 61,
+    "fase": 61,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Job?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Unknown"
+    ],
+    "correta": 2,
+    "referencia": "Job 1:1",
+    "curiosidade": "Job has 42 chapter(s). Deal with perseverance in the face of suffering."
+  },
+  {
+    "id": 62,
+    "fase": 62,
+    "tipo": "quiz",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Psalms?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "David and other psalmists",
+      "Moses"
+    ],
+    "correta": 2,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Psalms have 150 chapter(s). It is the largest book in the Bible in number of chapters."
+  },
+  {
+    "id": 63,
+    "fase": 63,
+    "tipo": "complete_versiculo",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Because I know the plans I have for you, plans to make you      . (Change #63)",
+    "alternativas": [
+      "run away",
+      "prosper",
+      "Forget it",
+      "fear"
+    ],
+    "correta": 1,
+    "referencia": "Jeremiah 29:11",
+    "curiosidade": "Verse recorded in Jeremiah 29:11, much used for edification and memorization."
+  },
+  {
+    "id": 64,
+    "fase": 64,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Ecclesiastes?",
+    "alternativas": [
+      "Solomon",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Ecclesiastes 1:1",
+    "curiosidade": "Ecclesiastes has 12 chapter(s). It reflects on the meaning of life under the sun."
+  },
+  {
+    "id": 65,
+    "fase": 65,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Isaiah?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Isaiah"
+    ],
+    "correta": 2,
+    "referencia": "Isaiah 1:1",
+    "curiosidade": "Isaiah has 66 chapter(s). It contains many fulfilled Messianic prophecies in Jesus."
+  },
+  {
+    "id": 66,
+    "fase": 66,
+    "tipo": "quem_disse",
+    "categoria": "Acts",
+    "dificuldade": 1,
+    "pergunta": "Where did the outpouring of the Holy Spirit occur described in Acts 2?",
+    "alternativas": [
+      "In Nazareth",
+      "In Jerusalem at Pentecost",
+      "In Caesarea",
+      "In Damascus"
+    ],
+    "correta": 1,
+    "referencia": "Acts 2:1-4",
+    "curiosidade": "There were Jews from many nations gathered in Jerusalem for the feast."
+  },
+  {
+    "id": 67,
+    "fase": 67,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of Daniel’s book?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Daniel",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel has 12 chapter(s). It combines history in Babylon with prophetic visions."
+  },
+  {
+    "id": 68,
+    "fase": 68,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "And here I am with you all       , until the end of time. (Change #68)",
+    "alternativas": [
+      "days",
+      "months",
+      "Saturdays",
+      "years"
+    ],
+    "correta": 0,
+    "referencia": "Matthew 28:20",
+    "curiosidade": "Verse recorded in Matthew 28:20, much used for edification and memorization."
+  },
+  {
+    "id": 69,
+    "fase": 69,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Malachi?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Malachi"
+    ],
+    "correta": 2,
+    "referencia": "Malachi 1:1",
+    "curiosidade": "Malachi has 4 chapter(s). It's the last book of the Old Testament."
+  },
+  {
+    "id": 70,
+    "fase": 70,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Matthew?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Matthew",
+      "Moses"
+    ],
+    "correta": 2,
+    "referencia": "Matthew 1:1",
+    "curiosidade": "Matthew has 28 chapter(s). He presents Jesus as the promised King and brings the Sermon on the Mount."
+  },
+  {
+    "id": 71,
+    "fase": 71,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Mark?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Mark",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Mark 1:1",
+    "curiosidade": "Mark has 16 chapter(s). It is the shortest and most dynamic Gospel, highlighting the actions of Jesus."
+  },
+  {
+    "id": 72,
+    "fase": 72,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of Luke’s book?",
+    "alternativas": [
+      "Lucas",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Luke 1:1",
+    "curiosidade": "Luke has 24 chapter(s). Written by a doctor, it highlights Jesus ’ compassion for all."
+  },
+  {
+    "id": 73,
+    "fase": 73,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Because we live by      , not by what we see. (Change #73)",
+    "alternativas": [
+      "force",
+      "gold",
+      "faith"
+    ],
+    "correta": 2,
+    "referencia": "2 Corinthians 5:7",
+    "curiosidade": "Verse 2 Corinthians 5:7, much used for edification and memorization."
+  },
+  {
+    "id": 74,
+    "fase": 74,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Acts of the Apostles?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Lucas",
+      "Moses"
+    ],
+    "correta": 2,
+    "referencia": "Acts of the Apostles 1:1",
+    "curiosidade": "Acts of the Apostles has 28 chapter(s). It narrates the birth of the Church and missionary journeys."
+  },
+  {
+    "id": 75,
+    "fase": 75,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Romans?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Paul",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Romans 1:1",
+    "curiosidade": "Romans has 16 chapter(s). It deeply explains justification by faith."
+  },
+  {
+    "id": 76,
+    "fase": 76,
+    "tipo": "quem_disse",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "Who asked God: \"Am I my brother's keeper?\"",
+    "alternativas": [
+      "Cain",
+      "Esau",
+      "Lamech",
+      "Ismael"
+    ],
+    "correta": 0,
+    "referencia": "Genesis 4:9",
+    "curiosidade": "Cain responded that way shortly after he murdered his brother Abel."
+  },
+  {
+    "id": 77,
+    "fase": 77,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of 2 Corinthians?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul"
+    ],
+    "correta": 2,
+    "referencia": "2 Corinthians 1:1",
+    "curiosidade": "2 Corinthians has 13 chapter(s). It shows Paul’s pastoral heart amid tribulations."
+  },
+  {
+    "id": 78,
+    "fase": 78,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Throw all your        on him, because he's been taking care of you. (Change #78)",
+    "alternativas": [
+      "wealth",
+      "guilt",
+      "anxiety",
+      "vanity"
+    ],
+    "correta": 2,
+    "referencia": "1 Peter 5:7",
+    "curiosidade": "Verse 1 Peter 5:7, much used for edification and memorization."
+  },
+  {
+    "id": 79,
+    "fase": 79,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Ephesians?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Paul",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Ephesians 1:1",
+    "curiosidade": "Ephesians has 6 chapter(s). It presents the armor of God and the unity of the Church."
+  },
+  {
+    "id": 80,
+    "fase": 80,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Philippians?",
+    "alternativas": [
+      "Paul",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Philippians 1:1",
+    "curiosidade": "Philippians has 4 chapter(s). It's known as the letter of joy."
+  },
+  {
+    "id": 81,
+    "fase": 81,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Colossians?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul"
+    ],
+    "correta": 2,
+    "referencia": "Colossians 1:1",
+    "curiosidade": "Colossians have 4 chapter(s). It exalts Christ's supremacy over all creation."
+  },
+  {
+    "id": 82,
+    "fase": 82,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to biblical tradition, who is attributed as the principal author of the book of 1 Thessalonians?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul",
+      "Moses"
+    ],
+    "correta": 2,
+    "referencia": "1 Thessalonians 1:1",
+    "curiosidade": "1 Thessalonians has 5 chapter(s). Encourage Christians about Jesus ’ return."
+  },
+  {
+    "id": 83,
+    "fase": 83,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "God is our refuge and strength, well present in anguish. (Change #83)",
+    "alternativas": [
+      "treasure",
+      "help",
+      "Judge",
+      "path"
+    ],
+    "correta": 1,
+    "referencia": "Psalms 46:1",
+    "curiosidade": "Verse recorded in Psalms 46:1, much used for edification and memorization."
+  },
+  {
+    "id": 84,
+    "fase": 84,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as chief author of the book of Titus?",
+    "alternativas": [
+      "Paul",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Titus 1:1",
+    "curiosidade": "Titus has 3 chapter(s). Guides good works and organization of churches in Crete."
+  },
+  {
+    "id": 85,
+    "fase": 85,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Philemon?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul"
+    ],
+    "correta": 2,
+    "referencia": "Philemon 1:1",
+    "curiosidade": "Philemon has 1 chapter(s). Ask forgiveness and Christian welcome for Onesimus."
+  },
+  {
+    "id": 86,
+    "fase": 86,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 86]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 87,
+    "fase": 87,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of James?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "James",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "James 1:1",
+    "curiosidade": "James has 5 chapter(s). It teaches that true faith is manifested in works."
+  },
+  {
+    "id": 88,
+    "fase": 88,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "Strong tower is the name of the Lord; to it runs the        and is safe. (Change #88)",
+    "alternativas": [
+      "fair",
+      "rich",
+      "strong",
+      "king"
+    ],
+    "correta": 0,
+    "referencia": "Proverbs 18:10",
+    "curiosidade": "Verse recorded at Proverbs 18:10, much used for edification and memorization."
+  },
+  {
+    "id": 89,
+    "fase": 89,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of 1 John?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "John"
+    ],
+    "correta": 2,
+    "referencia": "1 John 1:1",
+    "curiosidade": "1 John has 5 chapter(s). It reaffirms that God is love and light."
+  },
+  {
+    "id": 90,
+    "fase": 90,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Judas?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Judas",
+      "Moses"
+    ],
+    "correta": 2,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas has 1 chapter(s). He exhorts the faithful to battle for faith given to the saints."
+  },
+  {
+    "id": 91,
+    "fase": 91,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Revelation?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "John",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Revelation 1:1",
+    "curiosidade": "Revelation has 22 chapter(s). It is the prophetic book that closes the New Testament."
+  },
+  {
+    "id": 92,
+    "fase": 92,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Genesis?",
+    "alternativas": [
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)",
+      "Samuel and prophets"
+    ],
+    "correta": 0,
+    "referencia": "Genesis 1:1",
+    "curiosidade": "Genesis has 50 chapter(s). Narrates the creation of the world, the flood and the patriarchs."
+  },
+  {
+    "id": 93,
+    "fase": 93,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Ask, and it will be given to you; seek, and       . (Change #93)",
+    "alternativas": [
+      "They'll sing",
+      "They'll run away",
+      "You'll find"
+    ],
+    "correta": 2,
+    "referencia": "Matthew 7:7",
+    "curiosidade": "Verse recorded at Matthew 7:7, much used for edification and memorization."
+  },
+  {
+    "id": 94,
+    "fase": 94,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Leviticus?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Samuel and prophets",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 2,
+    "referencia": "Leviticus 1:1",
+    "curiosidade": "Leviticus has 27 chapter(s). It brings guidance on holiness, offerings and sacred feasts."
+  },
+  {
+    "id": 95,
+    "fase": 95,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is assigned as the principal author of the book of Numbers?",
+    "alternativas": [
+      "Samuel and prophets",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 1,
+    "referencia": "Numbers 1:1",
+    "curiosidade": "Numbers have 36 chapter(s). It describes the censuses and the pilgrimage through the desert."
+  },
+  {
+    "id": 96,
+    "fase": 96,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 96]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 97,
+    "fase": 97,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Judges have?",
+    "alternativas": [
+      "19 chapters",
+      "26 chapters",
+      "21 chapters"
+    ],
+    "correta": 2,
+    "referencia": "Judges (Old Testament)",
+    "curiosidade": "Judges are part of the Old Testament. Presents leaders like Deborah, Gideon and Samson."
+  },
+  {
+    "id": 98,
+    "fase": 98,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "We know that God acts in all things for the         of those who love him. (Change #98)",
+    "alternativas": [
+      "tiredness",
+      "silence",
+      "Fine.",
+      "fear"
+    ],
+    "correta": 2,
+    "referencia": "Romans 8:28",
+    "curiosidade": "Verse recorded in Romans 8:28, much used for edification and memorization."
+  },
+  {
+    "id": 99,
+    "fase": 99,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Ruth?",
+    "alternativas": [
+      "Samuel and prophets",
+      "Samuel (tradition)",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "Ruth 1:1",
+    "curiosidade": "Ruth has 4 chapter(s). It shows Ruth's faithfulness and Boaz's ransom."
+  },
+  {
+    "id": 100,
+    "fase": 100,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of 2 Samuel have?",
+    "alternativas": [
+      "24 chapters",
+      "26 chapters",
+      "22 chapters",
+      "29 chapters"
+    ],
+    "correta": 0,
+    "referencia": "2 Samuel (Old Testament)",
+    "curiosidade": "2 Samuel is part of the Old Testament. David's reign over all Israel is told."
+  },
+  {
+    "id": 101,
+    "fase": 101,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of 1 Kings have?",
+    "alternativas": [
+      "24 chapters",
+      "20 chapters",
+      "27 chapters",
+      "22 chapters"
+    ],
+    "correta": 3,
+    "referencia": "1 Kings (Old Testament)",
+    "curiosidade": "1 Kings are part of the Old Testament. It records the construction of the Temple by Solomon and the ministry of Elijah."
+  },
+  {
+    "id": 102,
+    "fase": 102,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of 1 Kings?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Jeremiah (tradition)",
+      "Moses"
+    ],
+    "correta": 2,
+    "referencia": "1 Kings 1:1",
+    "curiosidade": "1 Kings has 22 chapter(s). It records the construction of the Temple by Solomon and the ministry of Elijah."
+  },
+  {
+    "id": 103,
+    "fase": 103,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Put on the whole        of God, so you can stand against the devil's trap. (Change #103)",
+    "alternativas": [
+      "cover",
+      "armor",
+      "crown",
+      "tunic"
+    ],
+    "correta": 1,
+    "referencia": "Ephesians 6:11",
+    "curiosidade": "Verse recorded in Ephesians 6:11, much used for edification and memorization."
+  },
+  {
+    "id": 104,
+    "fase": 104,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Ezra?",
+    "alternativas": [
+      "Ezra",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra has 10 chapter(s). It reports the return of exile and the reconstruction of the Temple."
+  },
+  {
+    "id": 105,
+    "fase": 105,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Esther have?",
+    "alternativas": [
+      "12 chapters",
+      "8 chapters",
+      "15 chapters",
+      "10 chapters"
+    ],
+    "correta": 3,
+    "referencia": "Esther (Old Testament)",
+    "curiosidade": "Esther is part of the Old Testament. Narrates the deliverance of the Jews in Persia."
+  },
+  {
+    "id": 106,
+    "fase": 106,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 106]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 107,
+    "fase": 107,
+    "tipo": "quiz",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Psalms have?",
+    "alternativas": [
+      "155 chapters",
+      "150 chapters",
+      "152 chapters",
+      "148 chapters"
+    ],
+    "correta": 1,
+    "referencia": "Psalms (Old Testament)",
+    "curiosidade": "Psalms are part of the Old Testament. It is the largest book in the Bible in number of chapters."
+  },
+  {
+    "id": 108,
+    "fase": 108,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "Blessed is the man who does not walk according to the counsel of the      . (Change #108)",
+    "alternativas": [
+      "Godless",
+      "kings",
+      "wise",
+      "scribes"
+    ],
+    "correta": 0,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Verse recorded at Psalm 1:1, much used for edification and memorization."
+  },
+  {
+    "id": 109,
+    "fase": 109,
+    "tipo": "quiz",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Proverbs?",
+    "alternativas": [
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)",
+      "Solomon and wise men"
+    ],
+    "correta": 3,
+    "referencia": "Proverbs 1:1",
+    "curiosidade": "Proverbs has 31 chapter(s). It gathers practical wisdom advice for daily life."
+  },
+  {
+    "id": 110,
+    "fase": 110,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Isaiah have?",
+    "alternativas": [
+      "64 chapters",
+      "71 chapters",
+      "66 chapters",
+      "68 chapters"
+    ],
+    "correta": 2,
+    "referencia": "Isaiah (Old Testament)",
+    "curiosidade": "Isaiah is part of the Old Testament. It contains many fulfilled Messianic prophecies in Jesus."
+  },
+  {
+    "id": 111,
+    "fase": 111,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Jeremiah have?",
+    "alternativas": [
+      "57 chapters",
+      "52 chapters",
+      "54 chapters",
+      "50 chapters"
+    ],
+    "correta": 1,
+    "referencia": "Jeremiah (Old Testament)",
+    "curiosidade": "Jeremiah is part of the Old Testament. Announced the New Covenant and exile in Babylon."
+  },
+  {
+    "id": 112,
+    "fase": 112,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Jeremiah?",
+    "alternativas": [
+      "Jeremiah",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Jeremiah 1:1",
+    "curiosidade": "Jeremiah has 52 chapter(s). Announced the New Covenant and exile in Babylon."
+  },
+  {
+    "id": 113,
+    "fase": 113,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "Trust in the Lord of all your       , and do not lean on your own understanding. (Change #113)",
+    "alternativas": [
+      "arm",
+      "gold",
+      "time",
+      "heart"
+    ],
+    "correta": 3,
+    "referencia": "Proverbs 3:5",
+    "curiosidade": "Verse recorded at Proverbs 3:5, much used for edification and memorization."
+  },
+  {
+    "id": 114,
+    "fase": 114,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Jonah?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Jonas",
+      "Moses"
+    ],
+    "correta": 2,
+    "referencia": "Jonah 1:1",
+    "curiosidade": "Jonah has 4 chapter(s). It shows the mercy of God reaching the city of Nineveh."
+  },
+  {
+    "id": 115,
+    "fase": 115,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Matthew have?",
+    "alternativas": [
+      "33 chapters",
+      "28 chapters",
+      "30 chapters",
+      "26 chapters"
+    ],
+    "correta": 1,
+    "referencia": "Matthew (New Testament)",
+    "curiosidade": "Matthew is part of the New Testament. He presents Jesus as the promised King and brings the Sermon on the Mount."
+  },
+  {
+    "id": 116,
+    "fase": 116,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 116]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 117,
+    "fase": 117,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does Luke’s Bible book have?",
+    "alternativas": [
+      "26 chapters",
+      "22 chapters",
+      "29 chapters",
+      "24 chapters"
+    ],
+    "correta": 3,
+    "referencia": "Luke (New Testament)",
+    "curiosidade": "Luke is part of the New Testament. Written by a doctor, it highlights Jesus ’ compassion for all."
+  },
+  {
+    "id": 118,
+    "fase": 118,
+    "tipo": "complete_versiculo",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "Be strong and       ! Don't panic or be discouraged. (Change #118)",
+    "alternativas": [
+      "fast",
+      "rich",
+      "Brave.",
+      "silent"
+    ],
+    "correta": 2,
+    "referencia": "Joshua 1:9",
+    "curiosidade": "Verse recorded at Joshua 1:9, much used for edification and memorization."
+  },
+  {
+    "id": 119,
+    "fase": 119,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of John?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "John",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 1,
+    "referencia": "John 1:1",
+    "curiosidade": "John has 21 chapter(s). He emphasizes the divinity of Jesus and his seven signs."
+  },
+  {
+    "id": 120,
+    "fase": 120,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Romans have?",
+    "alternativas": [
+      "16 chapters",
+      "18 chapters",
+      "14 chapters",
+      "21 chapters"
+    ],
+    "correta": 0,
+    "referencia": "Romans (New Testament)",
+    "curiosidade": "Romans is part of the New Testament. It deeply explains justification by faith."
+  },
+  {
+    "id": 121,
+    "fase": 121,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of 1 Corinthians have?",
+    "alternativas": [
+      "18 chapters",
+      "14 chapters",
+      "21 chapters",
+      "16 chapters"
+    ],
+    "correta": 3,
+    "referencia": "1 Corinthians (New Testament)",
+    "curiosidade": "1 Corinthians is part of the New Testament. He directs the Corinthian church on unity, gifts and love."
+  },
+  {
+    "id": 122,
+    "fase": 122,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of 1 Corinthians?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul",
+      "Moses"
+    ],
+    "correta": 2,
+    "referencia": "1 Corinthians 1:1",
+    "curiosidade": "1 Corinthians has 16 chapter(s). He directs the Corinthian church on unity, gifts and love."
+  },
+  {
+    "id": 123,
+    "fase": 123,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "And they will know the truth, and the truth the      . (Change #123)",
+    "alternativas": [
+      "They'll shut up.",
+      "You'll release",
+      "You'll judge",
+      "You'll hide"
+    ],
+    "correta": 1,
+    "referencia": "John 8:32",
+    "curiosidade": "Verse recorded in John 8:32, much used for edification and memorization."
+  },
+  {
+    "id": 124,
+    "fase": 124,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Galatians?",
+    "alternativas": [
+      "Paul",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Galatians 1:1",
+    "curiosidade": "Galatians has 6 chapter(s). It highlights Christian freedom and the fruit of the Spirit."
+  },
+  {
+    "id": 125,
+    "fase": 125,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Philippians have?",
+    "alternativas": [
+      "6 chapters",
+      "2 chapters",
+      "9 chapters",
+      "4 chapters"
+    ],
+    "correta": 3,
+    "referencia": "Philippians (New Testament)",
+    "curiosidade": "Philippians is part of the New Testament. It's known as the letter of joy."
+  },
+  {
+    "id": 126,
+    "fase": 126,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 126]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 127,
+    "fase": 127,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of 1 Thessalonians have?",
+    "alternativas": [
+      "10 chapters",
+      "5 chapters",
+      "7 chapters",
+      "3 chapters"
+    ],
+    "correta": 1,
+    "referencia": "1 Thessalonians (New Testament)",
+    "curiosidade": "1 Thessalonians is part of the New Testament. Encourage Christians about Jesus ’ return."
+  },
+  {
+    "id": 128,
+    "fase": 128,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness and       . (Change #128)",
+    "alternativas": [
+      "fidelity",
+      "pride",
+      "Hurry",
+      "wealth"
+    ],
+    "correta": 0,
+    "referencia": "Galatians 5:22",
+    "curiosidade": "Verse recorded in Galatians 5:22, much used for edification and memorization."
+  },
+  {
+    "id": 129,
+    "fase": 129,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of 1 Timothy?",
+    "alternativas": [
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)",
+      "Paul"
+    ],
+    "correta": 3,
+    "referencia": "1 Timothy 1:1",
+    "curiosidade": "1 Timothy has 6 chapter(s). It brings practical advice for church leadership."
+  },
+  {
+    "id": 130,
+    "fase": 130,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Philemon have?",
+    "alternativas": [
+      "1 chapter",
+      "6 chapters",
+      "1 chapter",
+      "3 chapters"
+    ],
+    "correta": 0,
+    "referencia": "Philemon (New Testament)",
+    "curiosidade": "Philemon is part of the New Testament. Ask forgiveness and Christian welcome for Onesimus."
+  },
+  {
+    "id": 131,
+    "fase": 131,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Hebrews have?",
+    "alternativas": [
+      "18 chapters",
+      "13 chapters",
+      "15 chapters",
+      "11 chapters"
+    ],
+    "correta": 1,
+    "referencia": "Hebrews (New Testament)",
+    "curiosidade": "Hebrews is part of the New Testament. It shows Christ's superiority over the old covenant."
+  },
+  {
+    "id": 132,
+    "fase": 132,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Hebrews?",
+    "alternativas": [
+      "Unknown",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 0,
+    "referencia": "Hebrews 1:1",
+    "curiosidade": "Hebrews has 13 chapter(s). It shows Christ's superiority over the old covenant."
+  },
+  {
+    "id": 133,
+    "fase": 133,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Those who do not love do not know God, because God is      . (Change #133)",
+    "alternativas": [
+      "rigor",
+      "fear",
+      "silence",
+      "Love"
+    ],
+    "correta": 3,
+    "referencia": "1 John 4:8",
+    "curiosidade": "Verse 1 John 4:8, much used for edification and memorization."
+  },
+  {
+    "id": 134,
+    "fase": 134,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of 1 Peter?",
+    "alternativas": [
+      "Joshua",
+      "Samuel (tradition)",
+      "Peter",
+      "Moses"
+    ],
+    "correta": 2,
+    "referencia": "1 Peter 1:1",
+    "curiosidade": "1 Peter has 5 chapter(s). It strengthens Christians facing persecution."
+  },
+  {
+    "id": 135,
+    "fase": 135,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Jude have?",
+    "alternativas": [
+      "6 chapters",
+      "1 chapter",
+      "3 chapters",
+      "1 chapter"
+    ],
+    "correta": 1,
+    "referencia": "Jude (New Testament)",
+    "curiosidade": "Judas is part of the New Testament. He exhorts the faithful to battle for faith given to the saints."
+  },
+  {
+    "id": 136,
+    "fase": 136,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 136]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 137,
+    "fase": 137,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Genesis have?",
+    "alternativas": [
+      "52 chapters",
+      "48 chapters",
+      "55 chapters",
+      "50 chapters"
+    ],
+    "correta": 3,
+    "referencia": "Genesis (Old Testament)",
+    "curiosidade": "Genesis is part of the Old Testament. Narrates the creation of the world, the flood and the patriarchs."
+  },
+  {
+    "id": 138,
+    "fase": 138,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "He who dwells in the hiding place of the Most High, to the Almighty shall rest. (Change #138)",
+    "alternativas": [
+      "table",
+      "front",
+      "shadow",
+      "port"
+    ],
+    "correta": 2,
+    "referencia": "Psalms 91:1",
+    "curiosidade": "Verse recorded in Psalms 91:1, much used for edification and memorization."
+  },
+  {
+    "id": 139,
+    "fase": 139,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Exodus?",
+    "alternativas": [
+      "Samuel and prophets",
+      "Moses",
+      "Joshua",
+      "Samuel (tradition)"
+    ],
+    "correta": 1,
+    "referencia": "Exodus 1:1",
+    "curiosidade": "Exodus has 40 chapter(s). It reports Israel’s deliverance from Egypt and the surrender of the Law."
+  },
+  {
+    "id": 140,
+    "fase": 140,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Numbers have?",
+    "alternativas": [
+      "36 chapters",
+      "38 chapters",
+      "34 chapters",
+      "41 chapters"
+    ],
+    "correta": 0,
+    "referencia": "Numbers (Old Testament)",
+    "curiosidade": "Numbers are part of the Old Testament. It describes the censuses and the pilgrimage through the desert."
+  },
+  {
+    "id": 141,
+    "fase": 141,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Deuteronomy have?",
+    "alternativas": [
+      "36 chapters",
+      "32 chapters",
+      "39 chapters",
+      "34 chapters"
+    ],
+    "correta": 3,
+    "referencia": "Deuteronomy (Old Testament)",
+    "curiosidade": "Deuteronomy is part of the Old Testament. It contains Moses' final speeches before his entry into Canaan."
+  },
+  {
+    "id": 142,
+    "fase": 142,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "According to Bible tradition, who is attributed as the principal author of the book of Deuteronomy?",
+    "alternativas": [
+      "Samuel (tradition)",
+      "Samuel and prophets",
+      "Moses",
+      "Joshua"
+    ],
+    "correta": 2,
+    "referencia": "Deuteronomy 1:1",
+    "curiosidade": "Deuteronomy has 34 chapter(s). It contains Moses' final speeches before his entry into Canaan."
+  },
+  {
+    "id": 143,
+    "fase": 143,
+    "tipo": "complete_versiculo",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Fear not, for I am with you; be not astonished, for I am your       . (Change #143)",
+    "alternativas": [
+      "prophet",
+      "God.",
+      "brother",
+      "servant"
+    ],
+    "correta": 1,
+    "referencia": "Isaiah 41:10",
+    "curiosidade": "Verse recorded at Isaiah 41:10, much used for edification and memorization."
+  },
+  {
+    "id": 144,
+    "fase": 144,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Ruth have?",
+    "alternativas": [
+      "4 chapters",
+      "6 chapters",
+      "2 chapters",
+      "9 chapters"
+    ],
+    "correta": 0,
+    "referencia": "Ruth (Old Testament)",
+    "curiosidade": "Ruth is part of the Old Testament. It shows Ruth's faithfulness and Boaz's ransom."
+  },
+  {
+    "id": 145,
+    "fase": 145,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of 1 Samuel have?",
+    "alternativas": [
+      "33 chapters",
+      "29 chapters",
+      "36 chapters",
+      "31 chapters"
+    ],
+    "correta": 3,
+    "referencia": "1 Samuel (Old Testament)",
+    "curiosidade": "1 Samuel is part of the Old Testament. He reports the transition of the judges to the monarchy with Saul and David."
+  },
+  {
+    "id": 146,
+    "fase": 146,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 146]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 147,
+    "fase": 147,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Narra the miracles of Elisha and the exile of the kingdoms.\"",
+    "alternativas": [
+      "Matthew",
+      "2 Kings",
+      "Nehemiasis",
+      "Ecclesiastes"
+    ],
+    "correta": 1,
+    "referencia": "2 Kings 1",
+    "curiosidade": "The Book of 2 Kings has 25 chapter(s) and belongs to the Kings and Prophets section."
+  },
+  {
+    "id": 148,
+    "fase": 148,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Come to me, all who are tired and burdened, and I will give you      . (Change #148)",
+    "alternativas": [
+      "rest",
+      "gold",
+      "fame",
+      "power"
+    ],
+    "correta": 0,
+    "referencia": "Matthew 11:28",
+    "curiosidade": "Verse recorded in Matthew 11:28, much used for edification and memorization."
+  },
+  {
+    "id": 149,
+    "fase": 149,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Ezra have?",
+    "alternativas": [
+      "12 chapters",
+      "8 chapters",
+      "15 chapters",
+      "10 chapters"
+    ],
+    "correta": 3,
+    "referencia": "Ezra (Old Testament)",
+    "curiosidade": "Ezra is part of the Old Testament. It reports the return of exile and the reconstruction of the Temple."
+  },
+  {
+    "id": 150,
+    "fase": 150,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Nehemiah have?",
+    "alternativas": [
+      "11 chapters",
+      "18 chapters",
+      "13 chapters",
+      "15 chapters"
+    ],
+    "correta": 2,
+    "referencia": "Nehemiah (Old Testament)",
+    "curiosidade": "Nehemiah is part of the Old Testament. It describes the reconstruction of the walls of Jerusalem."
+  }
+]

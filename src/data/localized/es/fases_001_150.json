@@ -1,0 +1,2527 @@
+[
+  {
+    "id": 1,
+    "fase": 1,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "¿En qué río Jesús fue bautizado por Juan Bautista?",
+    "alternativas": [
+      "Rio Nilo",
+      "Río Jordán",
+      "Río Tigre"
+    ],
+    "correta": 1,
+    "referencia": "Mateo 3:13",
+    "curiosidade": "El río Jordán desagua en el Mar Muerto y fue escenario de varios eventos bíblicos."
+  },
+  {
+    "id": 2,
+    "fase": 2,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "¿Quién construyó el arca para sobrevivir al diluvio?",
+    "alternativas": [
+      "Moisés",
+      "Abraham",
+      "Noé",
+      "Isaac"
+    ],
+    "correta": 2,
+    "referencia": "Génesis 6:14",
+    "curiosidade": "El arca fue construido con madera de gofer y llevó décadas para estar lista."
+  },
+  {
+    "id": 3,
+    "fase": 3,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"El Señor es mi        , nada me faltará.\"",
+    "alternativas": [
+      "escudo",
+      "pastor",
+      "rey",
+      "abrigo"
+    ],
+    "correta": 1,
+    "referencia": "Salmos 23:1",
+    "curiosidade": "El Salmo 23 fue escrito por David, que conocía de cerca la rutina de cuidar de ovejas."
+  },
+  {
+    "id": 4,
+    "fase": 4,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál joven pastor derrotó al gigante Golias con una funda y una piedra?",
+    "alternativas": [
+      "Salomón",
+      "David",
+      "Samuel",
+      "Jonatas"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel 17:49",
+    "curiosidade": "David eligió cinco piedras lisas en el arroyo, pero necesitó solo una."
+  },
+  {
+    "id": 5,
+    "fase": 5,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál profeta lideró al pueblo de Israel en la salida de Egipto?",
+    "alternativas": [
+      "Josué",
+      "Moisés",
+      "Elías"
+    ],
+    "correta": 1,
+    "referencia": "Éxodo 12:31",
+    "curiosidade": "Moisés condujo al pueblo por el desierto durante cuarenta años."
+  },
+  {
+    "id": 6,
+    "fase": 6,
+    "tipo": "quem_disse",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Quien dijo: ¿Y el Cordero de Dios, que saca el pecado del mundo?",
+    "alternativas": [
+      "Pedro",
+      "Juan Bautista",
+      "André",
+      "Nicodemos"
+    ],
+    "correta": 1,
+    "referencia": "Juan 1:29",
+    "curiosidade": "Juan Bautista apuntó a Jesús a las orillas del río Jordán."
+  },
+  {
+    "id": 7,
+    "fase": 7,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "¿En qué ciudad nació Jesús?",
+    "alternativas": [
+      "Nazaret",
+      "Jerusalén",
+      "Belém",
+      "Cafarnaum"
+    ],
+    "correta": 2,
+    "referencia": "Mateo 2:1",
+    "curiosidade": "Belén se encuentra en Judea y era conocida como la ciudad de David."
+  },
+  {
+    "id": 8,
+    "fase": 8,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"Porque Dios tanto amó el mundo que dio su        Unigênito\".",
+    "alternativas": [
+      "Hijo",
+      "Ángel",
+      "Servo",
+      "Profeta"
+    ],
+    "correta": 0,
+    "referencia": "Juan 3:16",
+    "curiosidade": "Juan 3:16 es uno de los versículos más traducidos y memorizados en todo el mundo."
+  },
+  {
+    "id": 9,
+    "fase": 9,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Cuántos discípulos ¿Jesús eligió como apóstoles?",
+    "alternativas": [
+      "7",
+      "10",
+      "12"
+    ],
+    "correta": 2,
+    "referencia": "Mateo 10:1",
+    "curiosidade": "El número 12 simbolizaba las doce tribus de Israel."
+  },
+  {
+    "id": 10,
+    "fase": 10,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "¿Quién fue lanzado en la cova de los leones por continuar orando a Dios?",
+    "alternativas": [
+      "Daniel",
+      "José",
+      "Ezequiel",
+      "Jeremías"
+    ],
+    "correta": 0,
+    "referencia": "Daniel 6:16",
+    "curiosidade": "Daniel orava tres veces al día con las ventanas abiertas en la dirección de Jerusalén."
+  },
+  {
+    "id": 11,
+    "fase": 11,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál fue el primer milagro público de Jesús registrado en el Evangelio de Juan?",
+    "alternativas": [
+      "Multiplicación de panes",
+      "Transformar agua en vino",
+      "Cura de un ciego",
+      "Andar sobre las aguas"
+    ],
+    "correta": 1,
+    "referencia": "Juan 2:1-11",
+    "curiosidade": "El milagro sucedió durante una fiesta de boda en Caná de Galilea."
+  },
+  {
+    "id": 12,
+    "fase": 12,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "¿Qué mar se abrió para que los israelíes pasaran a pie enxuto?",
+    "alternativas": [
+      "Mar de Galilea",
+      "Mar Muerto",
+      "Mar Rojo",
+      "Mar Mediterráneo"
+    ],
+    "correta": 2,
+    "referencia": "Éxodo 14:21",
+    "curiosidade": "Dios usó un fuerte viento este durante toda la noche para abrir las aguas."
+  },
+  {
+    "id": 13,
+    "fase": 13,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"Todo puedo en aquel que me       \".",
+    "alternativas": [
+      "ilumina",
+      "guía",
+      "fortalece"
+    ],
+    "correta": 2,
+    "referencia": "Filipenses 4:13",
+    "curiosidade": "Paulo escribió esa frase estando preso, enseñando sobre contentamiento en cualquier situación."
+  },
+  {
+    "id": 14,
+    "fase": 14,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál profeta fue tragado por un gran pez después de huir del orden de Dios?",
+    "alternativas": [
+      "Jonas",
+      "Isaías",
+      "Amós",
+      "Oseas"
+    ],
+    "correta": 0,
+    "referencia": "Jonas 1:17",
+    "curiosidade": "Jonas permaneció en el vientre del gran pescado por tres días y tres noches."
+  },
+  {
+    "id": 15,
+    "fase": 15,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "¿Quién traicionó a Jesús por treinta monedas de plata?",
+    "alternativas": [
+      "Pedro",
+      "Santo Tomé",
+      "Judas Iscariote",
+      "Simón"
+    ],
+    "correta": 2,
+    "referencia": "Mateo 26:15",
+    "curiosidade": "Treinta monedas de plata era el precio de un esclavo en la época."
+  },
+  {
+    "id": 16,
+    "fase": 16,
+    "tipo": "quem_disse",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Quien dijo: \"Y aquí, ¿me envías a mí!\" al oír el llamado de Dios?",
+    "alternativas": [
+      "Jeremías",
+      "Isaías",
+      "Ezequiel",
+      "Jonas"
+    ],
+    "correta": 1,
+    "referencia": "Isaías 6:8",
+    "curiosidade": "Isaías tuvo esa visión en el año de la muerte del rey Uzias."
+  },
+  {
+    "id": 17,
+    "fase": 17,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos días y noches duró la creación del mundo descrita en Génesis, antes del descanso?",
+    "alternativas": [
+      "5 días",
+      "6 días",
+      "10 días"
+    ],
+    "correta": 1,
+    "referencia": "Génesis 1:31",
+    "curiosidade": "En el séptimo día, Dios juró de toda la obra que había hecho."
+  },
+  {
+    "id": 18,
+    "fase": 18,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"Lámpada para mis pies es tu palabra, y        para mi camino.\"",
+    "alternativas": [
+      "fuerza",
+      "paz",
+      "luz",
+      "alegría"
+    ],
+    "correta": 2,
+    "referencia": "Salmos 119:105",
+    "curiosidade": "El Salmo 119 es el capítulo más largo de la Biblia, con 176 versículos."
+  },
+  {
+    "id": 19,
+    "fase": 19,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Qué rey se hizo famoso por pedir sabiduría a Dios en vez de riquezas?",
+    "alternativas": [
+      "Saul",
+      "David",
+      "Salomón",
+      "Ezequias"
+    ],
+    "correta": 2,
+    "referencia": "1 Reyes 3:9",
+    "curiosidade": "Salomón también escribió gran parte del libro de Proverbios."
+  },
+  {
+    "id": 20,
+    "fase": 20,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "¿Quién recibió las tablas de los Diez Mandamientos en el Monte Sinaí?",
+    "alternativas": [
+      "Arán",
+      "Moisés",
+      "Josué",
+      "Calebe"
+    ],
+    "correta": 1,
+    "referencia": "Éxodo 31:18",
+    "curiosidade": "Las tablas de piedra fueron escritas por el propio dedo de Dios."
+  },
+  {
+    "id": 21,
+    "fase": 21,
+    "tipo": "quiz",
+    "categoria": "Hechos",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál apóstol negó a Jesús tres veces antes del gallo cantar?",
+    "alternativas": [
+      "Juan",
+      "Santiago",
+      "Pedro"
+    ],
+    "correta": 2,
+    "referencia": "Lucas 22:61",
+    "curiosidade": "Después de la resurrección, Jesús restauró Pedro preguntando tres veces si lo amaba."
+  },
+  {
+    "id": 22,
+    "fase": 22,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "¿Quién fue vendido por los propios hermanos y se convirtió en gobernador en Egipto?",
+    "alternativas": [
+      "Benjamin",
+      "José",
+      "Rubem",
+      "Judá"
+    ],
+    "correta": 1,
+    "referencia": "Génesis 41:41",
+    "curiosidade": "José interpretó los sueños del Faraón sobre siete años de fartura y siete de hambre."
+  },
+  {
+    "id": 23,
+    "fase": 23,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"Soy el camino,        y la vida.\"",
+    "alternativas": [
+      "esperanza",
+      "verdad",
+      "salvación",
+      "luz"
+    ],
+    "correta": 1,
+    "referencia": "Juan 14:6",
+    "curiosidade": "Jesús pronunció esas palabras en la última cena para consolar a los discípulos."
+  },
+  {
+    "id": 24,
+    "fase": 24,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál juez de Israel tenía una fuerza extraordinaria ligada al voto de nazireu y sus cabellos?",
+    "alternativas": [
+      "Gideão",
+      "Sansión",
+      "Jefté",
+      "Baraque"
+    ],
+    "correta": 1,
+    "referencia": "Jueces 16:17",
+    "curiosidade": "El voto de nazi ha prohibido cortar el pelo, beber vino o tocar cadáveres."
+  },
+  {
+    "id": 25,
+    "fase": 25,
+    "tipo": "quiz",
+    "categoria": "Hechos",
+    "dificuldade": 1,
+    "pergunta": "¿En qué carretera Saulo de Tarso tuvo un encuentro con Jesús y quedó ciego temporalmente?",
+    "alternativas": [
+      "Carretera de Jericó",
+      "Carretera de Damasco",
+      "Ruta de Gaza"
+    ],
+    "correta": 1,
+    "referencia": "Hechos 9:3-8",
+    "curiosidade": "Después de ese encuentro, Saulo pasó a ser conocido como el apóstol Pablo."
+  },
+  {
+    "id": 26,
+    "fase": 26,
+    "tipo": "quem_disse",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Quien dijo: \"Yo y mi casa serviremos al Señor\"?",
+    "alternativas": [
+      "Moisés",
+      "Josué",
+      "Calebe",
+      "Gideão"
+    ],
+    "correta": 1,
+    "referencia": "Josué 24:15",
+    "curiosidade": "Josué lo declaró en Siquém, en su discurso de despedida a Israel."
+  },
+  {
+    "id": 27,
+    "fase": 27,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "¿Qué amigo de Jesús fue resucitado después de cuatro días en el sepulcro?",
+    "alternativas": [
+      "Jairo",
+      "Lázaro",
+      "Bartimeu",
+      "Zaqueu"
+    ],
+    "correta": 1,
+    "referencia": "Juan 11:43-44",
+    "curiosidade": "Lázaro vivía en Betânia con sus hermanas Marta y María."
+  },
+  {
+    "id": 28,
+    "fase": 28,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbios",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"El temor del Señor es el principio de       \".",
+    "alternativas": [
+      "riqueza",
+      "justicia",
+      "sabiduría",
+      "coraje"
+    ],
+    "correta": 2,
+    "referencia": "Proverbios 9:10",
+    "curiosidade": "En la Biblia, \"temor\" significa reverencia profunda y respeto a Dios."
+  },
+  {
+    "id": 29,
+    "fase": 29,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "¿Quién subió en una figueira-brava (sicónmoro) para poder ver a Jesús pasar?",
+    "alternativas": [
+      "Nicodemos",
+      "Zaqueu",
+      "Barnabé"
+    ],
+    "correta": 1,
+    "referencia": "Lucas 19:4",
+    "curiosidade": "Zaqueu era jefe de los cobradores de impuestos en Jericó."
+  },
+  {
+    "id": 30,
+    "fase": 30,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál profeta desafió a los profetas de Baal en el Monte Carmelo?",
+    "alternativas": [
+      "El",
+      "Elías",
+      "Isaías",
+      "Miqueias"
+    ],
+    "correta": 1,
+    "referencia": "1 Reyes 18:38",
+    "curiosidade": "Fuego bajó del cielo y consumió hasta el agua que rodeaba el altar de Elías."
+  },
+  {
+    "id": 31,
+    "fase": 31,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "¿Quién escribió la mayoría de las epístolas (cartas) del Nuevo Testamento?",
+    "alternativas": [
+      "Pedro",
+      "Pablo",
+      "Santiago",
+      "Juan"
+    ],
+    "correta": 1,
+    "referencia": "Romanos 1:1",
+    "curiosidade": "Pablo escribió 13 cartas que forman parte del canon del Nuevo Testamento."
+  },
+  {
+    "id": 32,
+    "fase": 32,
+    "tipo": "quiz",
+    "categoria": "Apocalipsis",
+    "dificuldade": 1,
+    "pergunta": "¿En qué isla el apóstol Juan estaba exiliado cuando recibió las visiones del Apocalipsis?",
+    "alternativas": [
+      "Chipre",
+      "Creta",
+      "Patmos",
+      "Malta"
+    ],
+    "correta": 2,
+    "referencia": "Apocalipsis 1:9",
+    "curiosidade": "Patmos es una pequeña isla rocosa en el Mar Egeo."
+  },
+  {
+    "id": 33,
+    "fase": 33,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"El salario del pecado es la muerte, pero el don gratuito de Dios es la         eterna\".",
+    "alternativas": [
+      "paz",
+      "vida",
+      "alegría"
+    ],
+    "correta": 1,
+    "referencia": "Romanos 6:23",
+    "curiosidade": "La carta a los romanos presenta un resumen sistemático del Evangelio."
+  },
+  {
+    "id": 34,
+    "fase": 34,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Qué mujer moabita dijo Noemi: \"¿Tu pueblo será mi pueblo, y tu Dios será mi Dios?\"",
+    "alternativas": [
+      "Ester",
+      "Rute",
+      "Débora",
+      "Ana"
+    ],
+    "correta": 1,
+    "referencia": "Rute 1:16",
+    "curiosidade": "Rute se convirtió en bisabuela del rey David, integrando la genealogía de Jesús."
+  },
+  {
+    "id": 35,
+    "fase": 35,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál reina arriesgó la propia vida para salvar al pueblo judío de un decreto en Persia?",
+    "alternativas": [
+      "Vasti",
+      "Ester",
+      "Bate Seba",
+      "Jezabel"
+    ],
+    "correta": 1,
+    "referencia": "Ester 4:16",
+    "curiosidade": "El libro de Ester es famoso por no mencionar el nombre de Dios explícitamente, pero mostrar su providencia."
+  },
+  {
+    "id": 36,
+    "fase": 36,
+    "tipo": "quem_disse",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "¿Quién dijo a Jesús: \"Señor, para quien iremos? ¿Tienes las palabras de vida eterna?",
+    "alternativas": [
+      "Juan",
+      "Pedro",
+      "Marta",
+      "Santo Tomé"
+    ],
+    "correta": 1,
+    "referencia": "Juan 6:68",
+    "curiosidade": "Pedro respondió eso cuando muchos discípulos habían desistido de seguir a Jesús."
+  },
+  {
+    "id": 37,
+    "fase": 37,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál discípulo dudo de la resurrección de Jesús hasta ver las marcas de los clavos?",
+    "alternativas": [
+      "Felipe",
+      "Santo Tomé",
+      "Mateo"
+    ],
+    "correta": 1,
+    "referencia": "Juan 20:25",
+    "curiosidade": "Tomé también era llamado Dídimo, que significa gemelos."
+  },
+  {
+    "id": 38,
+    "fase": 38,
+    "tipo": "complete_versiculo",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"Pero los que esperan en el Señor renovarán sus       \".",
+    "alternativas": [
+      "promesas",
+      "fuerzas",
+      "bendiciones",
+      "ropa"
+    ],
+    "correta": 1,
+    "referencia": "Isaías 40:31",
+    "curiosidade": "El versículo compara esta renovación al vuelo vigoroso de las águilas."
+  },
+  {
+    "id": 39,
+    "fase": 39,
+    "tipo": "quiz",
+    "categoria": "Hechos",
+    "dificuldade": 1,
+    "pergunta": "¿Quién fue el primer mártir cristiano apedreado después de predicar ante el Sinédrio?",
+    "alternativas": [
+      "Esteban",
+      "Felipe",
+      "Santiago",
+      "Barnabé"
+    ],
+    "correta": 0,
+    "referencia": "Actos 7:59",
+    "curiosidade": "Mientras era apedreado, Esteban oró pidiendo que Dios no imputase aquel pecado a los algoces."
+  },
+  {
+    "id": 40,
+    "fase": 40,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Qué carta de Nuevo ¿El Testamento está totalmente dedicado a la petición de Paulo en favor del esclavo Onésimo?",
+    "alternativas": [
+      "Tito",
+      "Filemom",
+      "Judas",
+      "2 Timoteo"
+    ],
+    "correta": 1,
+    "referencia": "Filemom 1:10",
+    "curiosidade": "Filemom es una de las cartas más cortas del Nuevo Testamento, con solo 25 versículos."
+  },
+  {
+    "id": 41,
+    "fase": 41,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál profeta reconstruyó los muros de Jerusalén en solo 52 días?",
+    "alternativas": [
+      "Esdras",
+      "Neemias",
+      "Zacarías"
+    ],
+    "correta": 1,
+    "referencia": "Neemias 6:15",
+    "curiosidade": "Neemias era copeiro del rey Artaxerxes antes de liderar la reconstrucción."
+  },
+  {
+    "id": 42,
+    "fase": 42,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Cuantos años tenía Abraham cuando su hijo ¿Ha nacido Isaac?",
+    "alternativas": [
+      "75 años",
+      "90 años",
+      "100 años",
+      "120 años"
+    ],
+    "correta": 2,
+    "referencia": "Génesis 21:5",
+    "curiosidade": "Sara tenía 90 años cuando dio a luz Isaac, cuyo nombre significa \"riso\"."
+  },
+  {
+    "id": 43,
+    "fase": 43,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"Busquem, pues, en primer lugar el        de Dios y su justicia.\"",
+    "alternativas": [
+      "amor",
+      "Reino Unido",
+      "perdón",
+      "espíritu"
+    ],
+    "correta": 1,
+    "referencia": "Mateo 6:33",
+    "curiosidade": "Esta enseñanza forma parte del Sermón del Monte."
+  },
+  {
+    "id": 44,
+    "fase": 44,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuál rey de Judá tuvo 15 años añadidos a su vida después de orar con lágrimas a Dios?",
+    "alternativas": [
+      "Josias",
+      "Ezequias",
+      "Uzias",
+      "Jeosafá"
+    ],
+    "correta": 1,
+    "referencia": "2 Reyes 20:5-6",
+    "curiosidade": "Como señal de la cura, la sombra del reloj de sol se retiró diez grados."
+  },
+  {
+    "id": 45,
+    "fase": 45,
+    "tipo": "quiz",
+    "categoria": "Hechos",
+    "dificuldade": 1,
+    "pergunta": "¿En qué ciudad los seguidores de Jesús fueron llamados \"cristianos\" por primera vez?",
+    "alternativas": [
+      "Jerusalén",
+      "Antioquía",
+      "Corinto"
+    ],
+    "correta": 1,
+    "referencia": "Hechos 11:26",
+    "curiosidade": "Antioquía de Siria se convirtió en la principal base misionera de Paulo y Barnabé."
+  },
+  {
+    "id": 46,
+    "fase": 46,
+    "tipo": "quem_disse",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Dónde pasó la entrega de los Diez Mandamientos a Moisés?",
+    "alternativas": [
+      "Monte Carmelo",
+      "Monte das Oliveiras",
+      "Monte Sinaí",
+      "Monte Nebo"
+    ],
+    "correta": 2,
+    "referencia": "Éxodo 19:20",
+    "curiosidade": "El Monte Sinaí también se llama Horebe en algunos pasajes."
+  },
+  {
+    "id": 47,
+    "fase": 47,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "¿Qué capítulo de la Biblia se conoce como el \"capítulo del Amor\"?",
+    "alternativas": [
+      "Romanos 8",
+      "1 Corintios 13",
+      "Hebreos 11",
+      "Salmos 23"
+    ],
+    "correta": 1,
+    "referencia": "1 Corintios 13:1-13",
+    "curiosidade": "Pablo termina el capítulo afirmando que permanecen la fe, la esperanza y el amor, siendo el mayor el amor."
+  },
+  {
+    "id": 48,
+    "fase": 48,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"Combatí el buen combate, terminé la carrera, conté a       \".",
+    "alternativas": [
+      "esperanza",
+      "ley",
+      "fe",
+      "verdad"
+    ],
+    "correta": 2,
+    "referencia": "2 Timoteo 4:7",
+    "curiosidade": "Esta fue una de las últimas declaraciones escritas por Pablo antes de su martirio."
+  },
+  {
+    "id": 49,
+    "fase": 49,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "¿Qué capítulo de Hebreos es conocido como la \"Galería de los Heróis de la Fe\"?",
+    "alternativas": [
+      "Hebreos 1",
+      "Hebreos 4",
+      "Hebreos 11"
+    ],
+    "correta": 2,
+    "referencia": "Hebreos 11:1",
+    "curiosidade": "El capítulo define la fe como la certeza de lo que esperamos y la prueba de las cosas que no vemos."
+  },
+  {
+    "id": 50,
+    "fase": 50,
+    "tipo": "quiz",
+    "categoria": "Apocalipsis",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántas iglesias de Asia reciben cartas directas en los capítulos 2 y 3 de Apocalipsis?",
+    "alternativas": [
+      "5",
+      "7",
+      "10",
+      "12"
+    ],
+    "correta": 1,
+    "referencia": "Apocalipsis 1:11",
+    "curiosidade": "Las siete iglesias eran Éfeso, Esmirna, Pérgamo, Tiatira, Sardes, Filadelfia y Laodiceia."
+  },
+  {
+    "id": 51,
+    "fase": 51,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Josué?",
+    "alternativas": [
+      "Samuel y profetas",
+      "Josué",
+      "Moisés",
+      "Samuel (tradición)"
+    ],
+    "correta": 1,
+    "referencia": "Josué 1:1",
+    "curiosidade": "Josué posee 24 capítulo(s). Narra la conquista y la división de la Tierra Prometida."
+  },
+  {
+    "id": 52,
+    "fase": 52,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Jueces?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Moisés",
+      "Josué",
+      "Samuel y profetas"
+    ],
+    "correta": 0,
+    "referencia": "Jueces 1:1",
+    "curiosidade": "Jueces posee 21 capítulo(s). Presenta líderes como Débora, Gideão y Sansão."
+  },
+  {
+    "id": 53,
+    "fase": 53,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Complete el versículo: \"¿Me llevo mis ojos a los montes; de donde me vendrá el       ?\"",
+    "alternativas": [
+      "socorro",
+      "liberación",
+      "descanso"
+    ],
+    "correta": 0,
+    "referencia": "Salmos 121:1",
+    "curiosidade": "El Salmo 121 forma parte de los Cantars de Romagem entoados rumbo a Jerusalén."
+  },
+  {
+    "id": 54,
+    "fase": 54,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de 1 Samuel?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Samuel y profetas",
+      "Moisés"
+    ],
+    "correta": 2,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel tiene 31 capítulo(s). Relata la transición de los jueces a la monarquía con Saul y David."
+  },
+  {
+    "id": 55,
+    "fase": 55,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de 2 Samuel?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Natán y Gade",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 1,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel tiene 24 capítulo(s). Narra el reinado de David sobre todo Israel."
+  },
+  {
+    "id": 56,
+    "fase": 56,
+    "tipo": "quem_disse",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "¿Dónde Jesús oró en agonía en la noche en que fue arrestado?",
+    "alternativas": [
+      "Monte Tabor",
+      "Jardín de Getsêmani",
+      "Tanque de Betesda",
+      "Pórtico de Salomón"
+    ],
+    "correta": 1,
+    "referencia": "Mateo 26:36",
+    "curiosidade": "Getsêmani significa \"prensa de aceite\" y quedaba en el sopé del Monte de las Oliveiras."
+  },
+  {
+    "id": 57,
+    "fase": 57,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de 2 Reyes?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Jeremías (tradición)"
+    ],
+    "correta": 2,
+    "referencia": "2 Reyes 1:1",
+    "curiosidade": "2 Reyes posee 25 capítulo(s). Narra los milagros de Eliseo y el exilio de los reinos."
+  },
+  {
+    "id": 58,
+    "fase": 58,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Completa el versículo: \"Ora, la fe es la certeza de lo que        y la prueba de las cosas que no vemos\".",
+    "alternativas": [
+      "Creemos",
+      "oramos",
+      "Esperamos",
+      "Lemos"
+    ],
+    "correta": 2,
+    "referencia": "Hebreos 11:1",
+    "curiosidade": "Esta definición abre la lista de ejemplos de fe del Antiguo Testamento."
+  },
+  {
+    "id": 59,
+    "fase": 59,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Neemias?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Neemias",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 1,
+    "referencia": "Neemias 1:1",
+    "curiosidade": "Neemias tiene 13 capítulos(s). Describe la reconstrucción de los muros de Jerusalén."
+  },
+  {
+    "id": 60,
+    "fase": 60,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Ester?",
+    "alternativas": [
+      "Mardoqueu (tradición)",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 0,
+    "referencia": "Ester 1:1",
+    "curiosidade": "Ester tiene 10 capítulos(s). Narra la liberación de los judíos en Persia."
+  },
+  {
+    "id": 61,
+    "fase": 61,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Jó?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Desconocido"
+    ],
+    "correta": 2,
+    "referencia": "Joy 1:1",
+    "curiosidade": "Jó posee 42 capítulo(s). Aborda la perseverancia ante el sufrimiento."
+  },
+  {
+    "id": 62,
+    "fase": 62,
+    "tipo": "quiz",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Salmos?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "David y otros espacios",
+      "Moisés"
+    ],
+    "correta": 2,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Salmos posee 150 capítulo(s). Es el mayor libro de la Biblia en número de capítulos."
+  },
+  {
+    "id": 63,
+    "fase": 63,
+    "tipo": "complete_versiculo",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Porque soy yo que conozco los planes que tengo para ustedes, planes de hacerlos        . (Desafio #63)",
+    "alternativas": [
+      "huir",
+      "prosperar",
+      "olvidar",
+      "temeroso"
+    ],
+    "correta": 1,
+    "referencia": "Jeremías 29:11",
+    "curiosidade": "Versículo registrado en Jeremías 29:11, muy usado para edificación y memorización."
+  },
+  {
+    "id": 64,
+    "fase": 64,
+    "tipo": "quiz",
+    "categoria": "Poéticos",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Eclesiastes?",
+    "alternativas": [
+      "Salomón",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 0,
+    "referencia": "Eclesiastes 1:1",
+    "curiosidade": "Eclesiastes posee 12 capítulo(s). Refleja sobre el sentido de la vida bajo el sol."
+  },
+  {
+    "id": 65,
+    "fase": 65,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Isaías?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Isaías"
+    ],
+    "correta": 2,
+    "referencia": "Isaías 1:1",
+    "curiosidade": "Isaías posee 66 capítulo(s). Contiene muchas profecías mesiánicas cumplidas en Jesús."
+  },
+  {
+    "id": 66,
+    "fase": 66,
+    "tipo": "quem_disse",
+    "categoria": "Hechos",
+    "dificuldade": 1,
+    "pergunta": "¿Dónde ocurrió el derramamiento del Espíritu Santo descrito en Hechos 2?",
+    "alternativas": [
+      "En Nazaret",
+      "En Jerusalén, en Pentecostés",
+      "En Cesarea",
+      "En Damasco"
+    ],
+    "correta": 1,
+    "referencia": "Hechos 2:1-4",
+    "curiosidade": "Había judíos de muchas naciones reunidos en Jerusalén para la fiesta."
+  },
+  {
+    "id": 67,
+    "fase": 67,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Daniel?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Daniel",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 1,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel tiene 12 capítulos(s). Combina historia en Babilonia con visiones proféticas."
+  },
+  {
+    "id": 68,
+    "fase": 68,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Y he aquí que estoy con ustedes todos los       , hasta el fin de los tiempos. (Desafio #68)",
+    "alternativas": [
+      "días",
+      "meses",
+      "sábados",
+      "años"
+    ],
+    "correta": 0,
+    "referencia": "Mateo 28:20",
+    "curiosidade": "Versículo registrado en Mateo 28:20, muy usado para edificación y memorización."
+  },
+  {
+    "id": 69,
+    "fase": 69,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Malaquias?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Malaquias"
+    ],
+    "correta": 2,
+    "referencia": "Malaquias 1:1",
+    "curiosidade": "Malaquias tiene 4 capítulo(s). Es el último libro del Antiguo Testamento."
+  },
+  {
+    "id": 70,
+    "fase": 70,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Mateo?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Mateo",
+      "Moisés"
+    ],
+    "correta": 2,
+    "referencia": "Mateo 1:1",
+    "curiosidade": "Mateo posee 28 capítulo(s). Presenta a Jesús como el rey prometido y trae el Sermón del Monte."
+  },
+  {
+    "id": 71,
+    "fase": 71,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Marcos?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Marcos",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 1,
+    "referencia": "Marcos 1:1",
+    "curiosidade": "Marcos posee 16 capítulo(s). Es el Evangelio más corto y dinámico, destacando las acciones de Jesús."
+  },
+  {
+    "id": 72,
+    "fase": 72,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Lucas?",
+    "alternativas": [
+      "Lucas",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 0,
+    "referencia": "Lucas 1:1",
+    "curiosidade": "Lucas posee 24 capítulo(s). Escrito por un médico, destaca la compasión de Jesús por todos."
+  },
+  {
+    "id": 73,
+    "fase": 73,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Porque vivimos por       , y no por lo que vemos. (Desafio #73)",
+    "alternativas": [
+      "fuerza",
+      "oro",
+      "fe"
+    ],
+    "correta": 2,
+    "referencia": "2 Corintios 5:7",
+    "curiosidade": "Versículo registrado en 2 Corintios 5:7, muy usado para edificación y memorización."
+  },
+  {
+    "id": 74,
+    "fase": 74,
+    "tipo": "quiz",
+    "categoria": "Hechos",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Hechos de los Apóstoles?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Lucas",
+      "Moisés"
+    ],
+    "correta": 2,
+    "referencia": "Hechos de los Apóstoles 1:1",
+    "curiosidade": "Hechos de los Apóstoles posee 28 capítulo(s). Narra el nacimiento de la Iglesia y los viajes misioneras."
+  },
+  {
+    "id": 75,
+    "fase": 75,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Romanos?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Pablo",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 1,
+    "referencia": "Romanos 1:1",
+    "curiosidade": "Romanos posee 16 capítulo(s). Explica profundamente la justificación de la fe."
+  },
+  {
+    "id": 76,
+    "fase": 76,
+    "tipo": "quem_disse",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Quien preguntó a Dios: ¿Soy yo el guardador de mi hermano?",
+    "alternativas": [
+      "Caín",
+      "Esaú",
+      "Lameque",
+      "Ismael"
+    ],
+    "correta": 0,
+    "referencia": "Génesis 4:9",
+    "curiosidade": "Caín respondió de esa forma poco después de asesinar a su hermano Abel."
+  },
+  {
+    "id": 77,
+    "fase": 77,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de 2 Corintios?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Pablo"
+    ],
+    "correta": 2,
+    "referencia": "2 Corintios 1:1",
+    "curiosidade": "2 Corintios posee 13 capítulo(s). Muestra el corazón pastoral de Pablo en medio de las tribulaciones."
+  },
+  {
+    "id": 78,
+    "fase": 78,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Lancen sobre él toda su        , porque tiene cuidado de ustedes. (Desafio #78)",
+    "alternativas": [
+      "riqueza",
+      "culpa",
+      "ansiedad",
+      "vanidad"
+    ],
+    "correta": 2,
+    "referencia": "1 Pedro 5:7",
+    "curiosidade": "Versículo registrado en 1 Pedro 5:7, muy usado para edificación y memorización."
+  },
+  {
+    "id": 79,
+    "fase": 79,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Efesios?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Pablo",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 1,
+    "referencia": "Efesios 1:1",
+    "curiosidade": "Efesios posee 6 capítulo(s). Presenta la armadura de Dios y la unidad de la Iglesia."
+  },
+  {
+    "id": 80,
+    "fase": 80,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Filipenses?",
+    "alternativas": [
+      "Pablo",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 0,
+    "referencia": "Filipenses 1:1",
+    "curiosidade": "Filipenses posee 4 capítulo(s). Es conocida como la carta de la alegría."
+  },
+  {
+    "id": 81,
+    "fase": 81,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Colossenses?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Pablo"
+    ],
+    "correta": 2,
+    "referencia": "Colossenses 1:1",
+    "curiosidade": "Colossenses tiene 4 capítulo(s). Exalta la supremacía de Cristo sobre toda la creación."
+  },
+  {
+    "id": 82,
+    "fase": 82,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, quien es atribuido como autor principal del libro de 1 ¿Tesalonicenses?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Pablo",
+      "Moisés"
+    ],
+    "correta": 2,
+    "referencia": "1 Tessalonicenses 1:1",
+    "curiosidade": "1 Tessalonicenses posee 5 capítulo(s). Encoraja a los cristianos sobre la vuelta de Jesús."
+  },
+  {
+    "id": 83,
+    "fase": 83,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "Dios es nuestro refugio y fortaleza,        bien presente en la angustia. (Desafio #83)",
+    "alternativas": [
+      "tesoro",
+      "socorro",
+      "juez",
+      "camino"
+    ],
+    "correta": 1,
+    "referencia": "Salmos 46:1",
+    "curiosidade": "Versículo registrado en Salmos 46:1, muy usado para edificación y memorización."
+  },
+  {
+    "id": 84,
+    "fase": 84,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Tito?",
+    "alternativas": [
+      "Pablo",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 0,
+    "referencia": "Tito 1:1",
+    "curiosidade": "Tito tiene 3 capítulo(s). Orienta sobre buenas obras y organización de las iglesias en Creta."
+  },
+  {
+    "id": 85,
+    "fase": 85,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Filemom?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Pablo"
+    ],
+    "correta": 2,
+    "referencia": "Filemom 1:1",
+    "curiosidade": "Filemom tiene 1 capítulo(s). Pede perdón y acogimiento cristiano para Onésimo."
+  },
+  {
+    "id": 86,
+    "fase": 86,
+    "tipo": "quem_disse",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Quien dijo: ¿Adónde vamos? ¿Tienes las palabras de vida eterna? [Fase 86]",
+    "alternativas": [
+      "André",
+      "Mateo",
+      "Simón Pedro",
+      "Santiago"
+    ],
+    "correta": 2,
+    "referencia": "Juan 6:68",
+    "curiosidade": "Pedro reconoció en Jesús el Santo de Dios."
+  },
+  {
+    "id": 87,
+    "fase": 87,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Tiago?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Santiago",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 1,
+    "referencia": "Tiago 1:1",
+    "curiosidade": "Tiago posee 5 capítulo(s). Enseña que la fe verdadera se manifiesta en obras."
+  },
+  {
+    "id": 88,
+    "fase": 88,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbios",
+    "dificuldade": 1,
+    "pergunta": "La torre fuerte es el nombre del Señor; para ella corre el        y está seguro. (Desafio #88)",
+    "alternativas": [
+      "justo",
+      "rico",
+      "fuerte",
+      "rey"
+    ],
+    "correta": 0,
+    "referencia": "Proverbios 18:10",
+    "curiosidade": "Versículo registrado en Proverbios 18:10, muy usado para edificación y memorización."
+  },
+  {
+    "id": 89,
+    "fase": 89,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de 1 Juan?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Juan"
+    ],
+    "correta": 2,
+    "referencia": "1 Juan 1:1",
+    "curiosidade": "1 Juan posee 5 capítulo(s). Reafirma que Dios es amor y luz."
+  },
+  {
+    "id": 90,
+    "fase": 90,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Judas?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Judas",
+      "Moisés"
+    ],
+    "correta": 2,
+    "referencia": "Judas 1:1",
+    "curiosidade": "Judas posee 1 capítulo(s). Exorta a los fieles la batallar por la fe entregado a los santos."
+  },
+  {
+    "id": 91,
+    "fase": 91,
+    "tipo": "quiz",
+    "categoria": "Apocalipsis",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Apocalipsis?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Juan",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 1,
+    "referencia": "Apocalipsis 1:1",
+    "curiosidade": "Apocalipsis posee 22 capítulo(s). Es el libro profético que cierra el Nuevo Testamento."
+  },
+  {
+    "id": 92,
+    "fase": 92,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Génesis?",
+    "alternativas": [
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)",
+      "Samuel y profetas"
+    ],
+    "correta": 0,
+    "referencia": "Génesis 1:1",
+    "curiosidade": "Génesis posee 50 capítulo(s). Narra la creación del mundo, el diluvio y los patriarcas."
+  },
+  {
+    "id": 93,
+    "fase": 93,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Pidan, y les será dado; busquen, y        . (Desafio #93)",
+    "alternativas": [
+      "cantarán",
+      "huirán",
+      "Verán"
+    ],
+    "correta": 2,
+    "referencia": "Mateo 7:7",
+    "curiosidade": "Versículo registrado en Mateo 7:7, muy usado para edificación y memorización."
+  },
+  {
+    "id": 94,
+    "fase": 94,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Levítico?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Samuel y profetas",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 2,
+    "referencia": "Levítico 1:1",
+    "curiosidade": "Levítico posee 27 capítulo(s). Trae orientaciones sobre santidad, ofertas y fiestas sagradas."
+  },
+  {
+    "id": 95,
+    "fase": 95,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Números?",
+    "alternativas": [
+      "Samuel y profetas",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 1,
+    "referencia": "Números 1:1",
+    "curiosidade": "Números posee 36 capítulo(s). Describe los censos y la peregrinación por el desierto."
+  },
+  {
+    "id": 96,
+    "fase": 96,
+    "tipo": "quem_disse",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Quien dijo: ¿Adónde vamos? ¿Tienes las palabras de vida eterna? [Fase 96]",
+    "alternativas": [
+      "Simón Pedro",
+      "Santiago",
+      "André",
+      "Mateo"
+    ],
+    "correta": 0,
+    "referencia": "Juan 6:68",
+    "curiosidade": "Pedro reconoció en Jesús el Santo de Dios."
+  },
+  {
+    "id": 97,
+    "fase": 97,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos posee el libro bíblico de Jueces?",
+    "alternativas": [
+      "19 capítulos",
+      "26 capítulos",
+      "21 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "Jueces (Antigo Testamento)",
+    "curiosidade": "Los jueces forman parte del Antiguo Testamento. Presenta líderes como Débora, Gideão y Sansão."
+  },
+  {
+    "id": 98,
+    "fase": 98,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Sabemos que Dios actúa en todas las cosas para el       de aquellos que lo aman. (Desafio #98)",
+    "alternativas": [
+      "cansancio",
+      "silencio",
+      "bien",
+      "miedo"
+    ],
+    "correta": 2,
+    "referencia": "Romanos 8:28",
+    "curiosidade": "Versículo registrado en Romanos 8:28, muy usado para edificación y memorización."
+  },
+  {
+    "id": 99,
+    "fase": 99,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Rute?",
+    "alternativas": [
+      "Samuel y profetas",
+      "Samuel (tradición)",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 1,
+    "referencia": "Rute 1:1",
+    "curiosidade": "Rute tiene 4 capítulo(s). Muestra la fidelidad de Rute y el rescate por Boaz."
+  },
+  {
+    "id": 100,
+    "fase": 100,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos posee el libro bíblico de 2 Samuel?",
+    "alternativas": [
+      "24 capítulos",
+      "26 capítulos",
+      "22 capítulos",
+      "29 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "2 Samuel (Antigo Testamento)",
+    "curiosidade": "2 Samuel es parte del Antiguo Testamento. Narra el reinado de David sobre todo Israel."
+  },
+  {
+    "id": 101,
+    "fase": 101,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos posee el libro bíblico de 1 Reyes?",
+    "alternativas": [
+      "24 capítulos",
+      "20 capítulos",
+      "27 capítulos",
+      "22 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "1 Reyes (Antigo Testamento)",
+    "curiosidade": "1 Reyes forma parte del Antiguo Testamento. Registra la construcción del Templo por Salomón y el ministerio de Elías."
+  },
+  {
+    "id": 102,
+    "fase": 102,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 2,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de 1 Reyes?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Jeremías (tradición)",
+      "Moisés"
+    ],
+    "correta": 2,
+    "referencia": "1 Reyes 1:1",
+    "curiosidade": "1 Reyes posee 22 capítulo(s). Registra la construcción del Templo por Salomón y el ministerio de Elías."
+  },
+  {
+    "id": 103,
+    "fase": 103,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Vistan toda la       de Dios, para poder quedar firmes contra las ciladas del diablo. (Desafio #103)",
+    "alternativas": [
+      "cubierta",
+      "armadura",
+      "corona",
+      "túnica"
+    ],
+    "correta": 1,
+    "referencia": "Efesios 6:11",
+    "curiosidade": "Versículo registrado en Efesios 6:11, muy usado para edificación y memorización."
+  },
+  {
+    "id": 104,
+    "fase": 104,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Esdras?",
+    "alternativas": [
+      "Esdras",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 0,
+    "referencia": "Esdras 1:1",
+    "curiosidade": "Esdras tiene 10 capítulo(s). Relata el retorno del exilio y la reconstrucción del Templo."
+  },
+  {
+    "id": 105,
+    "fase": 105,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 2,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Ester?",
+    "alternativas": [
+      "12 capítulos",
+      "8 capítulos",
+      "15 capítulos",
+      "10 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "Ester (Antigo Testamento)",
+    "curiosidade": "Ester es parte del Antiguo Testamento. Narra la liberación de los judíos en Persia."
+  },
+  {
+    "id": 106,
+    "fase": 106,
+    "tipo": "quem_disse",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Quien dijo: ¿Adónde vamos? ¿Tienes las palabras de vida eterna? [Fase 106]",
+    "alternativas": [
+      "André",
+      "Mateo",
+      "Simón Pedro",
+      "Santiago"
+    ],
+    "correta": 2,
+    "referencia": "Juan 6:68",
+    "curiosidade": "Pedro reconoció en Jesús el Santo de Dios."
+  },
+  {
+    "id": 107,
+    "fase": 107,
+    "tipo": "quiz",
+    "categoria": "Salmos",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos posee el libro bíblico de Salmos?",
+    "alternativas": [
+      "155 capítulos",
+      "150 capítulos",
+      "152 capítulos",
+      "148 capítulos"
+    ],
+    "correta": 1,
+    "referencia": "Salmos (Antigo Testamento)",
+    "curiosidade": "Salmos forma parte del Antiguo Testamento. Es el mayor libro de la Biblia en número de capítulos."
+  },
+  {
+    "id": 108,
+    "fase": 108,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Bienaventurado el hombre que no anda según el consejo de los       . (Desafio #108)",
+    "alternativas": [
+      "impíos",
+      "reyes",
+      "sabios",
+      "escribas"
+    ],
+    "correta": 0,
+    "referencia": "Salmos 1:1",
+    "curiosidade": "Versículo registrado en Salmos 1:1, muy usado para edificación y memorización."
+  },
+  {
+    "id": 109,
+    "fase": 109,
+    "tipo": "quiz",
+    "categoria": "Proverbios",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Proverbios?",
+    "alternativas": [
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)",
+      "Salomón y sabios"
+    ],
+    "correta": 3,
+    "referencia": "Proverbios 1:1",
+    "curiosidade": "Proverbios posee 31 capítulo(s). Reúne consejos prácticos de sabiduría para la vida diaria."
+  },
+  {
+    "id": 110,
+    "fase": 110,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos posee el libro bíblico de Isaías?",
+    "alternativas": [
+      "64 capítulos",
+      "71 capítulos",
+      "66 capítulos",
+      "68 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "Isaías (Antigo Testamento)",
+    "curiosidade": "Isaías es parte del Antiguo Testamento. Contiene muchas profecías mesiánicas cumplidas en Jesús."
+  },
+  {
+    "id": 111,
+    "fase": 111,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 2,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Jeremías?",
+    "alternativas": [
+      "57 capítulos",
+      "52 capítulos",
+      "54 capítulos",
+      "50 capítulos"
+    ],
+    "correta": 1,
+    "referencia": "Jeremías (Antigo Testamento)",
+    "curiosidade": "Jeremías es parte del Antiguo Testamento. Anuncio la Nueva Alianza y el exilio en Babilonia."
+  },
+  {
+    "id": 112,
+    "fase": 112,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Jeremías?",
+    "alternativas": [
+      "Jeremías",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 0,
+    "referencia": "Jeremías 1:1",
+    "curiosidade": "Jeremías tiene 52 capítulo(s). Anuncio la Nueva Alianza y el exilio en Babilonia."
+  },
+  {
+    "id": 113,
+    "fase": 113,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbios",
+    "dificuldade": 1,
+    "pergunta": "Confía en el Señor de todo tu        , y no te estribes en tu propio entendimiento. (Desafio #113)",
+    "alternativas": [
+      "brazo",
+      "oro",
+      "tiempo",
+      "corazón"
+    ],
+    "correta": 3,
+    "referencia": "Proverbios 3:5",
+    "curiosidade": "Versículo registrado en Proverbios 3:5, muy usado para edificación y memorización."
+  },
+  {
+    "id": 114,
+    "fase": 114,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 2,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Jonas?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Jonas",
+      "Moisés"
+    ],
+    "correta": 2,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas tiene 4 capítulo(s). Muestra la misericordia de Dios alcanzando la ciudad de Nínive."
+  },
+  {
+    "id": 115,
+    "fase": 115,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Mateo?",
+    "alternativas": [
+      "33 capítulos",
+      "28 capítulos",
+      "30 capítulos",
+      "26 capítulos"
+    ],
+    "correta": 1,
+    "referencia": "Mateo (Nuevo Testamento)",
+    "curiosidade": "Mateo forma parte del Nuevo Testamento. Presenta a Jesús como el rey prometido y trae el Sermón del Monte."
+  },
+  {
+    "id": 116,
+    "fase": 116,
+    "tipo": "quem_disse",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Quien dijo: ¿Adónde vamos? ¿Tienes las palabras de vida eterna? [Fase 116]",
+    "alternativas": [
+      "Simón Pedro",
+      "Santiago",
+      "André",
+      "Mateo"
+    ],
+    "correta": 0,
+    "referencia": "Juan 6:68",
+    "curiosidade": "Pedro reconoció en Jesús el Santo de Dios."
+  },
+  {
+    "id": 117,
+    "fase": 117,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 2,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Lucas?",
+    "alternativas": [
+      "26 capítulos",
+      "22 capítulos",
+      "29 capítulos",
+      "24 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "Lucas (Nuevo Testamento)",
+    "curiosidade": "Lucas es parte del Nuevo Testamento. Escrito por un médico, destaca la compasión de Jesús por todos."
+  },
+  {
+    "id": 118,
+    "fase": 118,
+    "tipo": "complete_versiculo",
+    "categoria": "Historial",
+    "dificuldade": 1,
+    "pergunta": "¡Sé fuerte y       ! No se apavore ni desanime. (Desafio #118)",
+    "alternativas": [
+      "rápido",
+      "rico",
+      "valiente",
+      "silencioso"
+    ],
+    "correta": 2,
+    "referencia": "Josué 1:9",
+    "curiosidade": "Versículo registrado en Josué 1:9, muy usado para edificación y memorización."
+  },
+  {
+    "id": 119,
+    "fase": 119,
+    "tipo": "quiz",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Juan?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Juan",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 1,
+    "referencia": "Juan 1:1",
+    "curiosidade": "Juan tiene 21 capítulos(s). Enfatiza la divinidad de Jesús y sus siete señales."
+  },
+  {
+    "id": 120,
+    "fase": 120,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "¿Cuántos capítulos posee el libro bíblico de Romanos?",
+    "alternativas": [
+      "16 capítulos",
+      "18 capítulos",
+      "14 capítulos",
+      "21 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "Romanos (Nuevo Testamento)",
+    "curiosidade": "Romanos forma parte del Nuevo Testamento. Explica profundamente la justificación de la fe."
+  },
+  {
+    "id": 121,
+    "fase": 121,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos posee el libro bíblico de 1 Corintios?",
+    "alternativas": [
+      "18 capítulos",
+      "14 capítulos",
+      "21 capítulos",
+      "16 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "1 Corintios (Nuevo Testamento)",
+    "curiosidade": "1 Corintios forma parte del Nuevo Testamento. Orienta la iglesia de Corinto sobre unidad, dones y amor."
+  },
+  {
+    "id": 122,
+    "fase": 122,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de 1 Corintios?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Pablo",
+      "Moisés"
+    ],
+    "correta": 2,
+    "referencia": "1 Corintios 1:1",
+    "curiosidade": "1 Corintios posee 16 capítulo(s). Orienta la iglesia de Corinto sobre unidad, dones y amor."
+  },
+  {
+    "id": 123,
+    "fase": 123,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelios",
+    "dificuldade": 2,
+    "pergunta": "Y conocerán la verdad, y la verdad los       . (Desafio #123)",
+    "alternativas": [
+      "silencio",
+      "liberará",
+      "juzgará",
+      "ocultará"
+    ],
+    "correta": 1,
+    "referencia": "Juan 8:32",
+    "curiosidade": "Versículo registrado en Juan 8:32, muy usado para edificación y memorización."
+  },
+  {
+    "id": 124,
+    "fase": 124,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Gálatas?",
+    "alternativas": [
+      "Pablo",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 0,
+    "referencia": "Gálatas 1:1",
+    "curiosidade": "Gálatas posee 6 capítulo(s). Destaca la libertad cristiana y el fruto del Espíritu."
+  },
+  {
+    "id": 125,
+    "fase": 125,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Filipenses?",
+    "alternativas": [
+      "6 capítulos",
+      "2 capítulos",
+      "9 capítulos",
+      "4 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "Filipenses (Nuevo Testamento)",
+    "curiosidade": "Filipenses es parte del Nuevo Testamento. Es conocida como la carta de la alegría."
+  },
+  {
+    "id": 126,
+    "fase": 126,
+    "tipo": "quem_disse",
+    "categoria": "Evangelios",
+    "dificuldade": 2,
+    "pergunta": "Quien dijo: ¿Adónde vamos? ¿Tienes las palabras de vida eterna? [Fase 126]",
+    "alternativas": [
+      "André",
+      "Mateo",
+      "Simón Pedro",
+      "Santiago"
+    ],
+    "correta": 2,
+    "referencia": "Juan 6:68",
+    "curiosidade": "Pedro reconoció en Jesús el Santo de Dios."
+  },
+  {
+    "id": 127,
+    "fase": 127,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos posee el libro bíblico de 1 Tessalonicenses?",
+    "alternativas": [
+      "10 capítulos",
+      "5 capítulos",
+      "7 capítulos",
+      "3 capítulos"
+    ],
+    "correta": 1,
+    "referencia": "1 Tessalonicenses (Nuevo Testamento)",
+    "curiosidade": "1 Tessalonicenses es parte del Nuevo Testamento. Encoraja a los cristianos sobre la vuelta de Jesús."
+  },
+  {
+    "id": 128,
+    "fase": 128,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Pero el fruto del Espíritu es amor, alegría, paz, paciencia, amabilidad, bondad y       . (Desafio #128)",
+    "alternativas": [
+      "fidelidad",
+      "orgullo",
+      "prisa",
+      "riqueza"
+    ],
+    "correta": 0,
+    "referencia": "Gálatas 5:22",
+    "curiosidade": "Versículo registrado en Gálatas 5:22, muy usado para edificación y memorización."
+  },
+  {
+    "id": 129,
+    "fase": 129,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de 1 Timoteo?",
+    "alternativas": [
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)",
+      "Pablo"
+    ],
+    "correta": 3,
+    "referencia": "1 Timoteo 1:1",
+    "curiosidade": "1 Timoteo posee 6 capítulo(s). Trae consejos prácticos para liderazgo en la iglesia."
+  },
+  {
+    "id": 130,
+    "fase": 130,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Filemom?",
+    "alternativas": [
+      "1 capítulo",
+      "6 capítulos",
+      "1 capítulo",
+      "3 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "Filemom (Nuevo Testamento)",
+    "curiosidade": "Filemom es parte del Nuevo Testamento. Pede perdón y acogimiento cristiano para Onésimo."
+  },
+  {
+    "id": 131,
+    "fase": 131,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Hebreos?",
+    "alternativas": [
+      "18 capítulos",
+      "13 capítulos",
+      "15 capítulos",
+      "11 capítulos"
+    ],
+    "correta": 1,
+    "referencia": "Hebreos (Nuevo Testamento)",
+    "curiosidade": "Hebreos es parte del Nuevo Testamento. Muestra la superioridad de Cristo sobre la antigua alianza."
+  },
+  {
+    "id": 132,
+    "fase": 132,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Hebreos?",
+    "alternativas": [
+      "Desconocido",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 0,
+    "referencia": "Hebreos 1:1",
+    "curiosidade": "Hebreos posee 13 capítulo(s). Muestra la superioridad de Cristo sobre la antigua alianza."
+  },
+  {
+    "id": 133,
+    "fase": 133,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Quien no ama no conoce a Dios, porque Dios es        . (Desafio #133)",
+    "alternativas": [
+      "rigor",
+      "miedo",
+      "silencio",
+      "amor"
+    ],
+    "correta": 3,
+    "referencia": "1 Juan 4:8",
+    "curiosidade": "Versículo registrado en 1 Juan 4:8, muy usado para edificación y memorización."
+  },
+  {
+    "id": 134,
+    "fase": 134,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de 1 Pedro?",
+    "alternativas": [
+      "Josué",
+      "Samuel (tradición)",
+      "Pedro",
+      "Moisés"
+    ],
+    "correta": 2,
+    "referencia": "1 Pedro 1:1",
+    "curiosidade": "1 Pedro posee 5 capítulo(s). Fortalecimiento cristianos que enfrentaban persecución."
+  },
+  {
+    "id": 135,
+    "fase": 135,
+    "tipo": "quiz",
+    "categoria": "Cartas",
+    "dificuldade": 2,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Judas?",
+    "alternativas": [
+      "6 capítulos",
+      "1 capítulo",
+      "3 capítulos",
+      "1 capítulo"
+    ],
+    "correta": 1,
+    "referencia": "Judas (Nuevo Testamento)",
+    "curiosidade": "Judas es parte del Nuevo Testamento. Exorta a los fieles la batallar por la fe entregado a los santos."
+  },
+  {
+    "id": 136,
+    "fase": 136,
+    "tipo": "quem_disse",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Quien dijo: ¿Adónde vamos? ¿Tienes las palabras de vida eterna? [Fase 136]",
+    "alternativas": [
+      "Simón Pedro",
+      "Santiago",
+      "André",
+      "Mateo"
+    ],
+    "correta": 0,
+    "referencia": "Juan 6:68",
+    "curiosidade": "Pedro reconoció en Jesús el Santo de Dios."
+  },
+  {
+    "id": 137,
+    "fase": 137,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Génesis?",
+    "alternativas": [
+      "52 capítulos",
+      "48 capítulos",
+      "55 capítulos",
+      "50 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "Génesis (Antigo Testamento)",
+    "curiosidade": "Génesis forma parte del Antiguo Testamento. Narra la creación del mundo, el diluvio y los patriarcas."
+  },
+  {
+    "id": 138,
+    "fase": 138,
+    "tipo": "complete_versiculo",
+    "categoria": "Salmos",
+    "dificuldade": 2,
+    "pergunta": "Aquel que habita en el escondite del Altísimo, a        del Onipotente descansará. (Desafio #138)",
+    "alternativas": [
+      "mesa",
+      "frente",
+      "sombra",
+      "puerta"
+    ],
+    "correta": 2,
+    "referencia": "Salmos 91:1",
+    "curiosidade": "Versículo registrado en Salmos 91:1, muy usado para edificación y memorización."
+  },
+  {
+    "id": 139,
+    "fase": 139,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Éxodo?",
+    "alternativas": [
+      "Samuel y profetas",
+      "Moisés",
+      "Josué",
+      "Samuel (tradición)"
+    ],
+    "correta": 1,
+    "referencia": "Éxodo 1:1",
+    "curiosidade": "Éxodo posee 40 capítulo(s). Relata la liberación de Israel de Egipto y la entrega de la Ley."
+  },
+  {
+    "id": 140,
+    "fase": 140,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Números?",
+    "alternativas": [
+      "36 capítulos",
+      "38 capítulos",
+      "34 capítulos",
+      "41 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "Números (Antigo Testamento)",
+    "curiosidade": "Números forma parte del Antiguo Testamento. Describe los censos y la peregrinación por el desierto."
+  },
+  {
+    "id": 141,
+    "fase": 141,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 2,
+    "pergunta": "¿Cuántos capítulos posee el libro bíblico de Deuteronomio?",
+    "alternativas": [
+      "36 capítulos",
+      "32 capítulos",
+      "39 capítulos",
+      "34 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "Deuteronomio (Antigo Testamento)",
+    "curiosidade": "Deuteronomio es parte del Antiguo Testamento. Contiene los discursos finales de Moisés antes de la entrada en Canaán."
+  },
+  {
+    "id": 142,
+    "fase": 142,
+    "tipo": "quiz",
+    "categoria": "Pentateuco",
+    "dificuldade": 1,
+    "pergunta": "Según la tradición bíblica, ¿quién es atribuido como autor principal del libro de Deuteronomio?",
+    "alternativas": [
+      "Samuel (tradición)",
+      "Samuel y profetas",
+      "Moisés",
+      "Josué"
+    ],
+    "correta": 2,
+    "referencia": "Deuteronomio 1:1",
+    "curiosidade": "Deuteronomio posee 34 capítulo(s). Contiene los discursos finales de Moisés antes de la entrada en Canaán."
+  },
+  {
+    "id": 143,
+    "fase": 143,
+    "tipo": "complete_versiculo",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "No temas, porque soy contigo; no te asomas, porque soy tu        . (Desafio #143)",
+    "alternativas": [
+      "profeta",
+      "Dios",
+      "hermano",
+      "servo"
+    ],
+    "correta": 1,
+    "referencia": "Isaías 41:10",
+    "curiosidade": "Versículo registrado en Isaías 41:10, muy usado para edificación y memorización."
+  },
+  {
+    "id": 144,
+    "fase": 144,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 2,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Rute?",
+    "alternativas": [
+      "4 capítulos",
+      "6 capítulos",
+      "2 capítulos",
+      "9 capítulos"
+    ],
+    "correta": 0,
+    "referencia": "Rute (Antigo Testamento)",
+    "curiosidade": "Rute es parte del Antiguo Testamento. Muestra la fidelidad de Rute y el rescate por Boaz."
+  },
+  {
+    "id": 145,
+    "fase": 145,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de 1 Samuel?",
+    "alternativas": [
+      "33 capítulos",
+      "29 capítulos",
+      "36 capítulos",
+      "31 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "1 Samuel (Antigo Testamento)",
+    "curiosidade": "1 Samuel es parte del Antiguo Testamento. Relata la transición de los jueces a la monarquía con Saul y David."
+  },
+  {
+    "id": 146,
+    "fase": 146,
+    "tipo": "quem_disse",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Quien dijo: ¿Adónde vamos? ¿Tienes las palabras de vida eterna? [Fase 146]",
+    "alternativas": [
+      "André",
+      "Mateo",
+      "Simón Pedro",
+      "Santiago"
+    ],
+    "correta": 2,
+    "referencia": "Juan 6:68",
+    "curiosidade": "Pedro reconoció en Jesús el Santo de Dios."
+  },
+  {
+    "id": 147,
+    "fase": 147,
+    "tipo": "quiz",
+    "categoria": "Reyes y Profetas",
+    "dificuldade": 2,
+    "pergunta": "Qué libro del Antiguo El Testamento corresponde a la descripción: ¿Narra los milagros de Elíseo y el exilio de los reinos?",
+    "alternativas": [
+      "Mateo",
+      "2 Reyes",
+      "Neemias",
+      "Eclesiastes"
+    ],
+    "correta": 1,
+    "referencia": "2 Reyes 1",
+    "curiosidade": "El libro de 2 Reyes tiene 25 capítulo(s) y pertenece a la sección Reyes y Profetas."
+  },
+  {
+    "id": 148,
+    "fase": 148,
+    "tipo": "complete_versiculo",
+    "categoria": "Evangelios",
+    "dificuldade": 1,
+    "pergunta": "Ven a mí, todos los que están cansados y sobrecargados, y les daré       . (Desafio #148)",
+    "alternativas": [
+      "descanso",
+      "oro",
+      "fama",
+      "poder"
+    ],
+    "correta": 0,
+    "referencia": "Mateo 11:28",
+    "curiosidade": "Versículo registrado en Mateo 11:28, muy usado para edificación y memorización."
+  },
+  {
+    "id": 149,
+    "fase": 149,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 1,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Esdras?",
+    "alternativas": [
+      "12 capítulos",
+      "8 capítulos",
+      "15 capítulos",
+      "10 capítulos"
+    ],
+    "correta": 3,
+    "referencia": "Esdras (Antigo Testamento)",
+    "curiosidade": "Esdras es parte del Antiguo Testamento. Relata el retorno del exilio y la reconstrucción del Templo."
+  },
+  {
+    "id": 150,
+    "fase": 150,
+    "tipo": "quiz",
+    "categoria": "Historial",
+    "dificuldade": 2,
+    "pergunta": "¿Cuántos capítulos tiene el libro bíblico de Neemias?",
+    "alternativas": [
+      "11 capítulos",
+      "18 capítulos",
+      "13 capítulos",
+      "15 capítulos"
+    ],
+    "correta": 2,
+    "referencia": "Neemias (Antigo Testamento)",
+    "curiosidade": "Neemias forma parte del Antiguo Testamento. Describe la reconstrucción de los muros de Jerusalén."
+  }
+]

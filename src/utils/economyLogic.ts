@@ -24,12 +24,31 @@ export function isNovoTestamentoCategory(categoria: string): boolean {
   const norm = categoria.toLowerCase();
   return (
     norm.includes('evangelho') ||
+    norm.includes('gospel') ||
+    norm.includes('evangelio') ||
+    norm.includes('évangile') ||
+    norm.includes('evangile') ||
     norm.includes('atos') ||
+    norm.includes('acts') ||
+    norm.includes('hechos') ||
+    norm.includes('actes') ||
     norm.includes('carta') ||
+    norm.includes('letter') ||
     norm.includes('epístola') ||
     norm.includes('epistola') ||
+    norm.includes('epistle') ||
+    norm.includes('epístoles') ||
+    norm.includes('epistolas') ||
+    norm.includes('épitre') ||
+    norm.includes('epitre') ||
     norm.includes('apocalipse') ||
-    norm.includes('novo testamento')
+    norm.includes('revelation') ||
+    norm.includes('apocalipsis') ||
+    norm.includes('apocalypse') ||
+    norm.includes('novo testamento') ||
+    norm.includes('new testament') ||
+    norm.includes('nuevo testamento') ||
+    norm.includes('nouveau testament')
   );
 }
 

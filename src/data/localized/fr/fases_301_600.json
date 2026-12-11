@@ -1,0 +1,5102 @@
+[
+  {
+    "id": 301,
+    "fase": 301,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Romains?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Romains 1:1",
+    "curiosidade": "Les Romains ont 16 chapitres. Il explique profondément la justification par la foi."
+  },
+  {
+    "id": 302,
+    "fase": 302,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Romains?",
+    "alternativas": [
+      "Évangiles",
+      "Rois et prophètes",
+      "Cartes",
+      "Pentateuque"
+    ],
+    "correta": 2,
+    "referencia": "Romains (Nouveau Testament)",
+    "curiosidade": "Il explique profondément la justification par la foi."
+  },
+  {
+    "id": 303,
+    "fase": 303,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 2,
+    "pergunta": "Consacrez tout ce que vous faites au Seigneur et à votre (changement 303)",
+    "alternativas": [
+      "biens",
+      "plan",
+      "ennemis",
+      "rêves"
+    ],
+    "correta": 1,
+    "referencia": "Proverbes 16:3",
+    "curiosidade": "Verset rapporté en Proverbes 16:3, beaucoup utilisé pour construire et mémoriser."
+  },
+  {
+    "id": 304,
+    "fase": 304,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre de 2 Corinthiens est - il classé?",
+    "alternativas": [
+      "Cartes",
+      "Pentateuque",
+      "Évangiles",
+      "Rois et prophètes"
+    ],
+    "correta": 0,
+    "referencia": "2 Corinthiens (Nouveau Testament)",
+    "curiosidade": "Il montre le cœur pastoral de Paul au milieu des tribulations."
+  },
+  {
+    "id": 305,
+    "fase": 305,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Éphésiens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Éphésiens 1:1",
+    "curiosidade": "Les Éphésiens ont 6 chapitres. Il présente l'armure de Dieu et l'unité de l'Église."
+  },
+  {
+    "id": 306,
+    "fase": 306,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 306]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 307,
+    "fase": 307,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Colossiens?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Colossiens 1:1",
+    "curiosidade": "Les Colossiens ont 4 chapitres. Elle exalte la suprématie du Christ sur toute la création."
+  },
+  {
+    "id": 308,
+    "fase": 308,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Heureux les artisans de paix, car ils seront appelés Dieu.",
+    "alternativas": [
+      "Enfants",
+      "Juges",
+      "anges",
+      "Maîtres"
+    ],
+    "correta": 0,
+    "referencia": "Matthieu 5:9",
+    "curiosidade": "Verset enregistré dans Matthieu 5:9, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 309,
+    "fase": 309,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Timothée?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Timothée 1:1",
+    "curiosidade": "1 Timothée a 6 chapitres. Il apporte des conseils pratiques pour la direction de l'église."
+  },
+  {
+    "id": 310,
+    "fase": 310,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre de 1 est - il classé?",
+    "alternativas": [
+      "Évangiles",
+      "Rois et prophètes",
+      "Cartes",
+      "Pentateuque"
+    ],
+    "correta": 2,
+    "referencia": "1 Timothée (Nouveau Testament)",
+    "curiosidade": "Il apporte des conseils pratiques pour la direction de l'église."
+  },
+  {
+    "id": 311,
+    "fase": 311,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Philémon?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Philémon 1:1",
+    "curiosidade": "Philémon a 1 chapitre(s). Demandez pardon et bienvenue chrétienne pour Onesime."
+  },
+  {
+    "id": 312,
+    "fase": 312,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Philémon?",
+    "alternativas": [
+      "Cartes",
+      "Pentateuque",
+      "Évangiles",
+      "Rois et prophètes"
+    ],
+    "correta": 0,
+    "referencia": "Philémon (Nouveau Testament)",
+    "curiosidade": "Demandez pardon et bienvenue chrétienne pour Onesime."
+  },
+  {
+    "id": 313,
+    "fase": 313,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Je suis le bon berger. Le bon berger donne sa vie pour . (Changer #313)",
+    "alternativas": [
+      "villes",
+      "arbres",
+      "lois",
+      "ovins"
+    ],
+    "correta": 3,
+    "referencia": "Jean 10:11",
+    "curiosidade": "Verset enregistré dans Jean 10:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 314,
+    "fase": 314,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre de Jacques est - il classé?",
+    "alternativas": [
+      "Évangiles",
+      "Rois et prophètes",
+      "Cartes",
+      "Pentateuque"
+    ],
+    "correta": 2,
+    "referencia": "Jacques (Nouveau Testament)",
+    "curiosidade": "Elle enseigne que la vraie foi se manifeste dans les œuvres."
+  },
+  {
+    "id": 315,
+    "fase": 315,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Jean?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "1 Jean 1:1",
+    "curiosidade": "1 Jean a 5 chapitres. Il réaffirme que Dieu est amour et lumière."
+  },
+  {
+    "id": 316,
+    "fase": 316,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 316]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 317,
+    "fase": 317,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de l'Apocalypse?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Révélation 1:1",
+    "curiosidade": "La Révélation a 22 chapitres. C'est le livre prophétique qui ferme le Nouveau Testament."
+  },
+  {
+    "id": 318,
+    "fase": 318,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Car tu es sauvé par , par la foi. (Modifier le numéro 318)",
+    "alternativas": [
+      "droit",
+      "célébrité",
+      "Grâce",
+      "force"
+    ],
+    "correta": 2,
+    "referencia": "Éphésiens 2:8",
+    "curiosidade": "Verset enregistré en Éphésiens 2:8, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 319,
+    "fase": 319,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Exode?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Exode 1:1",
+    "curiosidade": "Exode a 40 chapitres. Il rapporte la délivrance d'Israël de l'Egypte et la reddition de la Loi."
+  },
+  {
+    "id": 320,
+    "fase": 320,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre d'Exode?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Cartes",
+      "Rois et prophètes"
+    ],
+    "correta": 0,
+    "referencia": "Exode (Ancien Testament)",
+    "curiosidade": "Il rapporte la délivrance d'Israël de l'Egypte et la reddition de la Loi."
+  },
+  {
+    "id": 321,
+    "fase": 321,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Nombres?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Numéros 1:1",
+    "curiosidade": "Les chiffres comportent 36 chapitres. Il décrit les recensements et le pèlerinage dans le désert."
+  },
+  {
+    "id": 322,
+    "fase": 322,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Nombres?",
+    "alternativas": [
+      "Cartes",
+      "Rois et prophètes",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 2,
+    "referencia": "Nombres (Ancien Testament)",
+    "curiosidade": "Il décrit les recensements et le pèlerinage dans le désert."
+  },
+  {
+    "id": 323,
+    "fase": 323,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Voici, je suis devant et je frappe; si quelqu'un entend ma voix et s'ouvre, j'entrerai. (Modifier le numéro 323)",
+    "alternativas": [
+      "carré",
+      "port",
+      "fenêtre",
+      "route"
+    ],
+    "correta": 1,
+    "referencia": "Révélation 3:20",
+    "curiosidade": "Verset enregistré dans Apocalypse 3:20, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 324,
+    "fase": 324,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Josué?",
+    "alternativas": [
+      "Historique",
+      "Pentateuque",
+      "Évangiles",
+      "Cartes"
+    ],
+    "correta": 0,
+    "referencia": "Josué (Ancien Testament)",
+    "curiosidade": "Elle raconte la conquête et la division de la Terre promise."
+  },
+  {
+    "id": 325,
+    "fase": 325,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Ruth?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Ruth 1:1",
+    "curiosidade": "Ruth a 4 chapitres. Elle montre la fidélité de Ruth et la rançon de Boaz."
+  },
+  {
+    "id": 326,
+    "fase": 326,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 326]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 327,
+    "fase": 327,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Néhémie?",
+    "alternativas": [
+      "Cartes",
+      "Historique",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "Néhémie (Ancien Testament)",
+    "curiosidade": "Il décrit la reconstruction des murs de Jérusalem."
+  },
+  {
+    "id": 328,
+    "fase": 328,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Parce que le Seigneur est bon, et éternel son . (Changement 328)",
+    "alternativas": [
+      "miséricorde",
+      "colère",
+      "ville",
+      "couronne"
+    ],
+    "correta": 0,
+    "referencia": "Psaumes 100:5",
+    "curiosidade": "Verset consigné dans Psaumes 100:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 329,
+    "fase": 329,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Rois?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "2 Rois 1:1",
+    "curiosidade": "2 Rois a 25 chapitres. Il raconte les miracles d'Élisée et l'exil des royaumes."
+  },
+  {
+    "id": 330,
+    "fase": 330,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Ezra?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra a 10 chapitres. Il rapporte le retour de l'exil et la reconstruction du Temple."
+  },
+  {
+    "id": 331,
+    "fase": 331,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Ecclésiaste?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Ecclésiaste 1:1",
+    "curiosidade": "Ecclésiaste a 12 chapitre(s). Il réfléchit au sens de la vie sous le soleil."
+  },
+  {
+    "id": 332,
+    "fase": 332,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Esther?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Esther 1:1",
+    "curiosidade": "Esther a 10 chapitres. Narre la délivrance des Juifs en Perse."
+  },
+  {
+    "id": 333,
+    "fase": 333,
+    "tipo": "complete_versiculo",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Parce que je connais les plans que j'ai pour vous, les plans pour vous faire. (Changement #333)",
+    "alternativas": [
+      "Oublie ça.",
+      "peur",
+      "Fuyez",
+      "prospérer"
+    ],
+    "correta": 3,
+    "referencia": "Jérémie 29:11",
+    "curiosidade": "Verset enregistré dans Jérémie 29:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 334,
+    "fase": 334,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre de Job est - il classé?",
+    "alternativas": [
+      "Évangiles",
+      "Cartes",
+      "Poétique",
+      "Pentateuque"
+    ],
+    "correta": 2,
+    "referencia": "Job (Ancien Testament)",
+    "curiosidade": "Traiter avec persévérance face à la souffrance."
+  },
+  {
+    "id": 335,
+    "fase": 335,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jonas?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas a 4 chapitres. Il montre que la miséricorde de Dieu atteint la ville de Ninive."
+  },
+  {
+    "id": 336,
+    "fase": 336,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 336]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 337,
+    "fase": 337,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Malachie?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Cartes",
+      "Rois et prophètes"
+    ],
+    "correta": 3,
+    "referencia": "Malachie (Ancien Testament)",
+    "curiosidade": "C'est le dernier livre de l'Ancien Testament."
+  },
+  {
+    "id": 338,
+    "fase": 338,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Et me voilà avec vous tous, jusqu'à la fin des temps. (Modifier le paragraphe 338)",
+    "alternativas": [
+      "Samedis",
+      "années",
+      "jours",
+      "mois"
+    ],
+    "correta": 2,
+    "referencia": "Matthieu 28:20",
+    "curiosidade": "Verset enregistré dans Matthieu 28:20, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 339,
+    "fase": 339,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Daniel?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel a 12 chapitres. Elle combine l'histoire à Babylone avec des visions prophétiques."
+  },
+  {
+    "id": 340,
+    "fase": 340,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Galates?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Galates 1:1",
+    "curiosidade": "Galates a 6 chapitres. Il met en lumière la liberté chrétienne et le fruit de l'Esprit."
+  },
+  {
+    "id": 341,
+    "fase": 341,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Actes des Apôtres?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Actes des Apôtres 1:1",
+    "curiosidade": "Actes des Apôtres a 28 chapitre(s). Elle raconte la naissance de l'Église et les voyages missionnaires."
+  },
+  {
+    "id": 342,
+    "fase": 342,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Matthieu?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Matthieu 1:1",
+    "curiosidade": "Matthieu a 28 chapitres. Il présente Jésus comme le Roi promis et apporte le Sermon sur la montagne."
+  },
+  {
+    "id": 343,
+    "fase": 343,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Parce que nous vivons, pas par ce que nous voyons. (Changement n°343)",
+    "alternativas": [
+      "or",
+      "foi",
+      "chance",
+      "force"
+    ],
+    "correta": 1,
+    "referencia": "2 Corinthiens 5:7",
+    "curiosidade": "Verset 2 Corinthiens 5:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 344,
+    "fase": 344,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Marc?",
+    "alternativas": [
+      "Évangiles",
+      "Pentateuque",
+      "Cartes",
+      "Rois et prophètes"
+    ],
+    "correta": 0,
+    "referencia": "Marc (Nouveau Testament)",
+    "curiosidade": "C'est l'Evangile le plus court et le plus dynamique, mettant en évidence les actions de Jésus."
+  },
+  {
+    "id": 345,
+    "fase": 345,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Pierre?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Pierre 1:1",
+    "curiosidade": "1 Pierre a 5 chapitres. Elle renforce les chrétiens confrontés à la persécution."
+  },
+  {
+    "id": 346,
+    "fase": 346,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 346]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 347,
+    "fase": 347,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Éphésiens?",
+    "alternativas": [
+      "Rois et prophètes",
+      "Cartes",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "Éphésiens (Nouveau Testament)",
+    "curiosidade": "Il présente l'armure de Dieu et l'unité de l'Église."
+  },
+  {
+    "id": 348,
+    "fase": 348,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Jetez-lui tout votre corps, parce qu'il s'occupe de vous. (Modification 348)",
+    "alternativas": [
+      "anxiété",
+      "vanité",
+      "richesse",
+      "culpabilité"
+    ],
+    "correta": 0,
+    "referencia": "1 Pierre 5:7",
+    "curiosidade": "Verset 1 Pierre 5:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 349,
+    "fase": 349,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Corinthiens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "2 Corinthiens 1:1",
+    "curiosidade": "2 Corinthiens a 13 chapitres. Il montre le cœur pastoral de Paul au milieu des tribulations."
+  },
+  {
+    "id": 350,
+    "fase": 350,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Juges?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Juges 1:1",
+    "curiosidade": "Les juges ont 21 chapitres. Présente des dirigeants comme Deborah, Gideon et Samson."
+  },
+  {
+    "id": 351,
+    "fase": 351,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Tite?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Titre 1:1",
+    "curiosidade": "Titus a 3 chapitres. Guide les bonnes œuvres et l'organisation des églises en Crète."
+  },
+  {
+    "id": 352,
+    "fase": 352,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Philippiens?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Philippiens 1:1",
+    "curiosidade": "Philippiens a 4 chapitres. C'est la lettre de joie."
+  },
+  {
+    "id": 353,
+    "fase": 353,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Dieu est notre refuge et notre force, bien présent dans l'angoisse. (Changement n°353)",
+    "alternativas": [
+      "Juge",
+      "chemin",
+      "trésor",
+      "Aide"
+    ],
+    "correta": 3,
+    "referencia": "Psaumes 46:1",
+    "curiosidade": "Verset enregistré dans Psaumes 46:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 354,
+    "fase": 354,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Colossiens?",
+    "alternativas": [
+      "Évangiles",
+      "Rois et prophètes",
+      "Cartes",
+      "Pentateuque"
+    ],
+    "correta": 2,
+    "referencia": "Colossiens (Nouveau Testament)",
+    "curiosidade": "Elle exalte la suprématie du Christ sur toute la création."
+  },
+  {
+    "id": 355,
+    "fase": 355,
+    "tipo": "quiz",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Psaumes?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Les Psaumes ont 150 chapitres. C'est le plus grand livre de la Bible en nombre de chapitres."
+  },
+  {
+    "id": 356,
+    "fase": 356,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 356]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 357,
+    "fase": 357,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique Jean est - il classé?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Rois et prophètes",
+      "Cartes"
+    ],
+    "correta": 3,
+    "referencia": "1 Jean (Nouveau Testament)",
+    "curiosidade": "Il réaffirme que Dieu est amour et lumière."
+  },
+  {
+    "id": 358,
+    "fase": 358,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "La tour forte est le nom de l'Éternel; pour elle court le et est en sécurité. (Modification 358)",
+    "alternativas": [
+      "forte",
+      "roi",
+      "équitable",
+      "riche"
+    ],
+    "correta": 2,
+    "referencia": "Proverbes 18:10",
+    "curiosidade": "Verset enregistré à Proverbes 18:10, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 359,
+    "fase": 359,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jacques?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Jacques 1:1",
+    "curiosidade": "Jacques a 5 chapitres. Elle enseigne que la vraie foi se manifeste dans les œuvres."
+  },
+  {
+    "id": 360,
+    "fase": 360,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Luc?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Luc 1:1",
+    "curiosidade": "Luc a 24 chapitres. Écrit par un médecin, il met en évidence la compassion de Jésus pour tous."
+  },
+  {
+    "id": 361,
+    "fase": 361,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Lévitique?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Lévitique 1:1",
+    "curiosidade": "Lévitique a 27 chapitres. Il apporte des conseils sur la sainteté, les offrandes et les fêtes sacrées."
+  },
+  {
+    "id": 362,
+    "fase": 362,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Judas?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas a 1 chapitre(s). Il exhorte les fidèles à lutter pour la foi donnée aux saints."
+  },
+  {
+    "id": 363,
+    "fase": 363,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Demandez, et il vous sera donné; cherchez, et . (Modifier #363)",
+    "alternativas": [
+      "Ils s'enfuiront.",
+      "Vous trouverez",
+      "Ils se reposeront.",
+      "Ils chanteront"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu 7:7",
+    "curiosidade": "Verset enregistré à Matthieu 7:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 364,
+    "fase": 364,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre de l'Apocalypse?",
+    "alternativas": [
+      "Apocalypse",
+      "Pentateuque",
+      "Évangiles",
+      "Cartes"
+    ],
+    "correta": 0,
+    "referencia": "Révélation (Nouveau Testament)",
+    "curiosidade": "C'est le livre prophétique qui ferme le Nouveau Testament."
+  },
+  {
+    "id": 365,
+    "fase": 365,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Thessaloniciens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Thessaloniciens 1:1",
+    "curiosidade": "1 Thessaloniciens a 5 chapitres. Encouragez les chrétiens à revenir sur Jésus."
+  },
+  {
+    "id": 366,
+    "fase": 366,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 366]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 367,
+    "fase": 367,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Ruth?",
+    "alternativas": [
+      "Cartes",
+      "Historique",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "Ruth (Ancien Testament)",
+    "curiosidade": "Elle montre la fidélité de Ruth et la rançon de Boaz."
+  },
+  {
+    "id": 368,
+    "fase": 368,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Nous savons que Dieu agit en toutes choses pour ceux qui l'aiment. (Modifier le numéro 368)",
+    "alternativas": [
+      "Très bien.",
+      "peur",
+      "fatigue",
+      "silence"
+    ],
+    "correta": 0,
+    "referencia": "Romains 8:28",
+    "curiosidade": "Verset enregistré en Romains 8:28, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 369,
+    "fase": 369,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Josué?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Josué 1:1",
+    "curiosidade": "Josué a 24 chapitres. Elle raconte la conquête et la division de la Terre promise."
+  },
+  {
+    "id": 370,
+    "fase": 370,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jacques?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Jacques 1:1",
+    "curiosidade": "Jacques a 5 chapitres. Elle enseigne que la vraie foi se manifeste dans les œuvres."
+  },
+  {
+    "id": 371,
+    "fase": 371,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Pierre?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "1 Pierre 1:1",
+    "curiosidade": "1 Pierre a 5 chapitres. Elle renforce les chrétiens confrontés à la persécution."
+  },
+  {
+    "id": 372,
+    "fase": 372,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Samuel?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel a 31 chapitres. Il rapporte la transition des juges à la monarchie avec Saül et David."
+  },
+  {
+    "id": 373,
+    "fase": 373,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Mettez tout le Dieu, pour que vous puissiez vous tenir contre le piège du diable. (Modifier le numéro 373)",
+    "alternativas": [
+      "couronne",
+      "tunique",
+      "couverture",
+      "armure"
+    ],
+    "correta": 3,
+    "referencia": "Éphésiens 6:11",
+    "curiosidade": "Verset enregistré en Éphésiens 6:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 374,
+    "fase": 374,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Rois?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "1 Rois 1:1",
+    "curiosidade": "1 Rois a 22 chapitres. Elle rapporte la construction du Temple par Salomon et le ministère d'Élie."
+  },
+  {
+    "id": 375,
+    "fase": 375,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de la Genèse?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Genèse 1:1",
+    "curiosidade": "Genèse a 50 chapitres. Narrate la création du monde, le déluge et les patriarches."
+  },
+  {
+    "id": 376,
+    "fase": 376,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 376]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 377,
+    "fase": 377,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Lévitique?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Lévitique 1:1",
+    "curiosidade": "Lévitique a 27 chapitres. Il apporte des conseils sur la sainteté, les offrandes et les fêtes sacrées."
+  },
+  {
+    "id": 378,
+    "fase": 378,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Heureux l'homme qui ne marche pas selon le conseil du . (Change 378)",
+    "alternativas": [
+      "sage",
+      "scribes",
+      "Sans Dieu",
+      "Rois"
+    ],
+    "correta": 2,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Verset enregistré en Psaume 1:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 379,
+    "fase": 379,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jérémie?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Jérémie 1:1",
+    "curiosidade": "Jérémie a 52 chapitres. Annonce de la nouvelle alliance et de l'exil à Babylone."
+  },
+  {
+    "id": 380,
+    "fase": 380,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Josué?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Josué 1:1",
+    "curiosidade": "Josué a 24 chapitres. Elle raconte la conquête et la division de la Terre promise."
+  },
+  {
+    "id": 381,
+    "fase": 381,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Juges?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Juges 1:1",
+    "curiosidade": "Les juges ont 21 chapitres. Présente des dirigeants comme Deborah, Gideon et Samson."
+  },
+  {
+    "id": 382,
+    "fase": 382,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Ruth?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Ruth 1:1",
+    "curiosidade": "Ruth a 4 chapitres. Elle montre la fidélité de Ruth et la rançon de Boaz."
+  },
+  {
+    "id": 383,
+    "fase": 383,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "Faites confiance au Seigneur de tous vos hommes, et ne vous fiez pas à votre intelligence. (Modifier le numéro 383)",
+    "alternativas": [
+      "heure",
+      "coeur",
+      "bras",
+      "or"
+    ],
+    "correta": 1,
+    "referencia": "Proverbes 3:5",
+    "curiosidade": "Verset enregistré en Proverbes 3:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 384,
+    "fase": 384,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Corinthiens?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "1 Corinthiens 1:1",
+    "curiosidade": "1 Corinthiens a 16 chapitres. Il dirige l'église corinthienne sur l'unité, les dons et l'amour."
+  },
+  {
+    "id": 385,
+    "fase": 385,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Rois?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Rois 1:1",
+    "curiosidade": "1 Rois a 22 chapitres. Elle rapporte la construction du Temple par Salomon et le ministère d'Élie."
+  },
+  {
+    "id": 386,
+    "fase": 386,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 386]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 387,
+    "fase": 387,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Ezra?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra a 10 chapitres. Il rapporte le retour de l'exil et la reconstruction du Temple."
+  },
+  {
+    "id": 388,
+    "fase": 388,
+    "tipo": "complete_versiculo",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Sois fort et ! Ne paniquez pas ou ne vous découragez pas. (Changement 388)",
+    "alternativas": [
+      "Brave.",
+      "silencieux",
+      "rapide",
+      "riche"
+    ],
+    "correta": 0,
+    "referencia": "Josué 1:9",
+    "curiosidade": "Verset enregistré en Josué 1:9, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 389,
+    "fase": 389,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Hébreux?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Hébreux 1:1",
+    "curiosidade": "Les Hébreux ont 13 chapitres. Il montre la supériorité du Christ sur l'ancienne alliance."
+  },
+  {
+    "id": 390,
+    "fase": 390,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Job?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Emploi 1:1",
+    "curiosidade": "Job a 42 chapitres. Traiter avec persévérance face à la souffrance."
+  },
+  {
+    "id": 391,
+    "fase": 391,
+    "tipo": "quiz",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Psaumes?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Les Psaumes ont 150 chapitres. C'est le plus grand livre de la Bible en nombre de chapitres."
+  },
+  {
+    "id": 392,
+    "fase": 392,
+    "tipo": "quiz",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Proverbes?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Proverbes 1:1",
+    "curiosidade": "Proverbes a 31 chapitres. Il recueille des conseils pratiques de sagesse pour la vie quotidienne."
+  },
+  {
+    "id": 393,
+    "fase": 393,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Et ils connaîtront la vérité, et la vérité la (changement n° 393)",
+    "alternativas": [
+      "Vous jugerez",
+      "Tu vas te cacher.",
+      "Ils vont la fermer.",
+      "Vous relâcherez"
+    ],
+    "correta": 3,
+    "referencia": "Jean 8:32",
+    "curiosidade": "Verset enregistré dans Jean 8:32, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 394,
+    "fase": 394,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Deutéronome?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Deutéronome 1:1",
+    "curiosidade": "Deutéronome a 34 chapitres. Il contient les derniers discours de Moïse avant son entrée en Canaan."
+  },
+  {
+    "id": 395,
+    "fase": 395,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jérémie?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Jérémie 1:1",
+    "curiosidade": "Jérémie a 52 chapitres. Annonce de la nouvelle alliance et de l'exil à Babylone."
+  },
+  {
+    "id": 396,
+    "fase": 396,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle ? » [Phase 396]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 397,
+    "fase": 397,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jonas?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas a 4 chapitres. Il montre que la miséricorde de Dieu atteint la ville de Ninive."
+  },
+  {
+    "id": 398,
+    "fase": 398,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Mais le fruit de l'Esprit est l'amour, la joie, la paix, la patience, la bonté, la bonté et . (Changement #398)",
+    "alternativas": [
+      "Vite !",
+      "richesse",
+      "Fidélité",
+      "fierté"
+    ],
+    "correta": 2,
+    "referencia": "Galates 5:22",
+    "curiosidade": "Verset enregistré en Galates 5:22, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 399,
+    "fase": 399,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Matthieu?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu 1:1",
+    "curiosidade": "Matthieu a 28 chapitres. Il présente Jésus comme le Roi promis et apporte le Sermon sur la montagne."
+  },
+  {
+    "id": 400,
+    "fase": 400,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Marc?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Marque 1:1",
+    "curiosidade": "Mark a 16 chapitres. C'est l'Evangile le plus court et le plus dynamique, mettant en évidence les actions de Jésus."
+  },
+  {
+    "id": 401,
+    "fase": 401,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Luc?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Luc 1:1",
+    "curiosidade": "Luc a 24 chapitres. Écrit par un médecin, il met en évidence la compassion de Jésus pour tous."
+  },
+  {
+    "id": 402,
+    "fase": 402,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jean?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Jean 1:1",
+    "curiosidade": "Jean a 21 chapitres. Il souligne la divinité de Jésus et ses sept signes."
+  },
+  {
+    "id": 403,
+    "fase": 403,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Ceux qui n'aiment pas ne connaissent pas Dieu, parce que Dieu est .",
+    "alternativas": [
+      "silence",
+      "Amour",
+      "rigueur",
+      "peur"
+    ],
+    "correta": 1,
+    "referencia": "1 Jean 4:8",
+    "curiosidade": "Verset 1 Jean 4:8, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 404,
+    "fase": 404,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Romains?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Romains 1:1",
+    "curiosidade": "Les Romains ont 16 chapitres. Il explique profondément la justification par la foi."
+  },
+  {
+    "id": 405,
+    "fase": 405,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Corinthiens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Corinthiens 1:1",
+    "curiosidade": "1 Corinthiens a 16 chapitres. Il dirige l'église corinthienne sur l'unité, les dons et l'amour."
+  },
+  {
+    "id": 406,
+    "fase": 406,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 406]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 407,
+    "fase": 407,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Galates?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Galates 1:1",
+    "curiosidade": "Galates a 6 chapitres. Il met en lumière la liberté chrétienne et le fruit de l'Esprit."
+  },
+  {
+    "id": 408,
+    "fase": 408,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 3,
+    "pergunta": "Celui qui habite dans la cachette du Très-Haut, au Tout-Puissant, se reposera. (Modifier le numéro 408)",
+    "alternativas": [
+      "ombre",
+      "port",
+      "Tableau",
+      "devant"
+    ],
+    "correta": 0,
+    "referencia": "Psaumes 91:1",
+    "curiosidade": "Verset consigné dans les Psaumes 91:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 409,
+    "fase": 409,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Philippiens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Philippiens 1:1",
+    "curiosidade": "Philippiens a 4 chapitres. C'est la lettre de joie."
+  },
+  {
+    "id": 410,
+    "fase": 410,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Colossiens?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Colossiens 1:1",
+    "curiosidade": "Les Colossiens ont 4 chapitres. Elle exalte la suprématie du Christ sur toute la création."
+  },
+  {
+    "id": 411,
+    "fase": 411,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Thessaloniciens?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "1 Thessaloniciens 1:1",
+    "curiosidade": "1 Thessaloniciens a 5 chapitres. Encouragez les chrétiens à revenir sur Jésus."
+  },
+  {
+    "id": 412,
+    "fase": 412,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Timothée?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "1 Timothée 1:1",
+    "curiosidade": "1 Timothée a 6 chapitres. Il apporte des conseils pratiques pour la direction de l'église."
+  },
+  {
+    "id": 413,
+    "fase": 413,
+    "tipo": "complete_versiculo",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Ne crains pas, car je suis avec toi; ne sois pas étonné, car je suis ton . (Changer #413)",
+    "alternativas": [
+      "frère",
+      "serviteur",
+      "prophète",
+      "Mon Dieu."
+    ],
+    "correta": 3,
+    "referencia": "Ésaïe 41:10",
+    "curiosidade": "Verset enregistré à Ésaïe 41:10, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 414,
+    "fase": 414,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Philémon?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Philémon 1:1",
+    "curiosidade": "Philémon a 1 chapitre(s). Demandez pardon et bienvenue chrétienne pour Onesime."
+  },
+  {
+    "id": 415,
+    "fase": 415,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Hébreux?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Hébreux 1:1",
+    "curiosidade": "Les Hébreux ont 13 chapitres. Il montre la supériorité du Christ sur l'ancienne alliance."
+  },
+  {
+    "id": 416,
+    "fase": 416,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 416]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 417,
+    "fase": 417,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Pierre?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Pierre 1:1",
+    "curiosidade": "1 Pierre a 5 chapitres. Elle renforce les chrétiens confrontés à la persécution."
+  },
+  {
+    "id": 418,
+    "fase": 418,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Venez à moi, tous ceux qui sont fatigués et chargés, et je vous donnerai . (Changer #418)",
+    "alternativas": [
+      "célébrité",
+      "Puissance",
+      "repos",
+      "or"
+    ],
+    "correta": 2,
+    "referencia": "Matthieu 11:28",
+    "curiosidade": "Verset enregistré dans Matthieu 11:28, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 419,
+    "fase": 419,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Judas?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas a 1 chapitre(s). Il exhorte les fidèles à lutter pour la foi donnée aux saints."
+  },
+  {
+    "id": 420,
+    "fase": 420,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de l'Apocalypse?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Révélation 1:1",
+    "curiosidade": "La Révélation a 22 chapitres. C'est le livre prophétique qui ferme le Nouveau Testament."
+  },
+  {
+    "id": 421,
+    "fase": 421,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de la Genèse?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Genèse 1:1",
+    "curiosidade": "Genèse a 50 chapitres. Narrate la création du monde, le déluge et les patriarches."
+  },
+  {
+    "id": 422,
+    "fase": 422,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Exode?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Exode 1:1",
+    "curiosidade": "Exode a 40 chapitres. Il rapporte la délivrance d'Israël de l'Egypte et la reddition de la Loi."
+  },
+  {
+    "id": 423,
+    "fase": 423,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Ne vous conformez pas au modèle de ce monde, mais transformez-vous en renouvelant votre (Modification n°423)",
+    "alternativas": [
+      "voix",
+      "esprit",
+      "chez soi",
+      "vêtements"
+    ],
+    "correta": 1,
+    "referencia": "Romains 12:2",
+    "curiosidade": "Verset enregistré en Romains 12:2, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 424,
+    "fase": 424,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Nombres?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Numéros 1:1",
+    "curiosidade": "Les chiffres comportent 36 chapitres. Il décrit les recensements et le pèlerinage dans le désert."
+  },
+  {
+    "id": 425,
+    "fase": 425,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Deutéronome?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Deutéronome 1:1",
+    "curiosidade": "Deutéronome a 34 chapitres. Il contient les derniers discours de Moïse avant son entrée en Canaan."
+  },
+  {
+    "id": 426,
+    "fase": 426,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle? » [Phase 426]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 427,
+    "fase": 427,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Juges?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Juges 1:1",
+    "curiosidade": "Les juges ont 21 chapitres. Présente des dirigeants comme Deborah, Gideon et Samson."
+  },
+  {
+    "id": 428,
+    "fase": 428,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Si l'un d'entre vous manque, demandez à Dieu, qui le donne à tous librement. (Modifier 428)",
+    "alternativas": [
+      "sagesse",
+      "richesse",
+      "terres",
+      "célébrité"
+    ],
+    "correta": 0,
+    "referencia": "Jacques 1:5",
+    "curiosidade": "Verset enregistré à Jacques 1:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 429,
+    "fase": 429,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Samuel?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel a 31 chapitres. Il rapporte la transition des juges à la monarchie avec Saül et David."
+  },
+  {
+    "id": 430,
+    "fase": 430,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Samuel?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel a 24 chapitres. Le règne de David sur tout Israël est raconté."
+  },
+  {
+    "id": 431,
+    "fase": 431,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Rois?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "1 Rois 1:1",
+    "curiosidade": "1 Rois a 22 chapitres. Elle rapporte la construction du Temple par Salomon et le ministère d'Élie."
+  },
+  {
+    "id": 432,
+    "fase": 432,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Rois?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "2 Rois 1:1",
+    "curiosidade": "2 Rois a 25 chapitres. Il raconte les miracles d'Élisée et l'exil des royaumes."
+  },
+  {
+    "id": 433,
+    "fase": 433,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Le Seigneur est ma lumière et ma ; qui craindrai-je ? (Modifier le numéro 433)",
+    "alternativas": [
+      "couronne",
+      "richesse",
+      "épée",
+      "salut"
+    ],
+    "correta": 3,
+    "referencia": "Psaumes 27:1",
+    "curiosidade": "Verset enregistré dans Psaumes 27:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 434,
+    "fase": 434,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Néhémie?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Néhémie 1:1",
+    "curiosidade": "Néhémie a 13 chapitres. Il décrit la reconstruction des murs de Jérusalem."
+  },
+  {
+    "id": 435,
+    "fase": 435,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Esther?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Esther 1:1",
+    "curiosidade": "Esther a 10 chapitres. Narre la délivrance des Juifs en Perse."
+  },
+  {
+    "id": 436,
+    "fase": 436,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 436]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 437,
+    "fase": 437,
+    "tipo": "quiz",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Psaumes?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Les Psaumes ont 150 chapitres. C'est le plus grand livre de la Bible en nombre de chapitres."
+  },
+  {
+    "id": 438,
+    "fase": 438,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 2,
+    "pergunta": "Consacrez tout ce que vous faites au Seigneur et à votre (changement 438)",
+    "alternativas": [
+      "rêves",
+      "biens",
+      "plan",
+      "ennemis"
+    ],
+    "correta": 2,
+    "referencia": "Proverbes 16:3",
+    "curiosidade": "Verset rapporté en Proverbes 16:3, beaucoup utilisé pour construire et mémoriser."
+  },
+  {
+    "id": 439,
+    "fase": 439,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Ecclésiaste?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Ecclésiaste 1:1",
+    "curiosidade": "Ecclésiaste a 12 chapitre(s). Il réfléchit au sens de la vie sous le soleil."
+  },
+  {
+    "id": 440,
+    "fase": 440,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Ésaïe?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Ésaïe 1:1",
+    "curiosidade": "Ésaïe a 66 chapitres. Il contient de nombreuses prophéties messianiques accomplies en Jésus."
+  },
+  {
+    "id": 441,
+    "fase": 441,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jérémie?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jérémie 1:1",
+    "curiosidade": "Jérémie a 52 chapitres. Annonce de la nouvelle alliance et de l'exil à Babylone."
+  },
+  {
+    "id": 442,
+    "fase": 442,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Daniel?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel a 12 chapitres. Elle combine l'histoire à Babylone avec des visions prophétiques."
+  },
+  {
+    "id": 443,
+    "fase": 443,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Heureux les artisans de paix, car ils seront appelés Dieu.",
+    "alternativas": [
+      "Maîtres",
+      "Enfants",
+      "Juges",
+      "anges"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu 5:9",
+    "curiosidade": "Verset enregistré dans Matthieu 5:9, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 444,
+    "fase": 444,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Malachie?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Malachie 1:1",
+    "curiosidade": "Malachie a 4 chapitres. C'est le dernier livre de l'Ancien Testament."
+  },
+  {
+    "id": 445,
+    "fase": 445,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Matthieu?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Matthieu 1:1",
+    "curiosidade": "Matthieu a 28 chapitres. Il présente Jésus comme le Roi promis et apporte le Sermon sur la montagne."
+  },
+  {
+    "id": 446,
+    "fase": 446,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 446]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 447,
+    "fase": 447,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Luc?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Luc 1:1",
+    "curiosidade": "Luc a 24 chapitres. Écrit par un médecin, il met en évidence la compassion de Jésus pour tous."
+  },
+  {
+    "id": 448,
+    "fase": 448,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Je suis le bon berger. Le bon berger donne sa vie pour .",
+    "alternativas": [
+      "ovins",
+      "villes",
+      "arbres",
+      "lois"
+    ],
+    "correta": 0,
+    "referencia": "Jean 10:11",
+    "curiosidade": "Verset enregistré dans Jean 10:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 449,
+    "fase": 449,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Actes des Apôtres?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Actes des Apôtres 1:1",
+    "curiosidade": "Actes des Apôtres a 28 chapitre(s). Elle raconte la naissance de l'Église et les voyages missionnaires."
+  },
+  {
+    "id": 450,
+    "fase": 450,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Romains?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Romains 1:1",
+    "curiosidade": "Les Romains ont 16 chapitres. Il explique profondément la justification par la foi."
+  },
+  {
+    "id": 451,
+    "fase": 451,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Corinthiens?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "1 Corinthiens 1:1",
+    "curiosidade": "1 Corinthiens a 16 chapitres. Il dirige l'église corinthienne sur l'unité, les dons et l'amour."
+  },
+  {
+    "id": 452,
+    "fase": 452,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Corinthiens?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "2 Corinthiens 1:1",
+    "curiosidade": "2 Corinthiens a 13 chapitres. Il montre le cœur pastoral de Paul au milieu des tribulations."
+  },
+  {
+    "id": 453,
+    "fase": 453,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Car tu es sauvé par , par la foi. (Modifier 453)",
+    "alternativas": [
+      "force",
+      "droit",
+      "célébrité",
+      "Grâce"
+    ],
+    "correta": 3,
+    "referencia": "Éphésiens 2:8",
+    "curiosidade": "Verset enregistré en Éphésiens 2:8, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 454,
+    "fase": 454,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Éphésiens?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Éphésiens 1:1",
+    "curiosidade": "Les Éphésiens ont 6 chapitres. Il présente l'armure de Dieu et l'unité de l'Église."
+  },
+  {
+    "id": 455,
+    "fase": 455,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Philippiens?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Philippiens 1:1",
+    "curiosidade": "Philippiens a 4 chapitres. C'est la lettre de joie."
+  },
+  {
+    "id": 456,
+    "fase": 456,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle ? » [Phase 456]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 457,
+    "fase": 457,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Thessaloniciens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Thessaloniciens 1:1",
+    "curiosidade": "1 Thessaloniciens a 5 chapitres. Encouragez les chrétiens à revenir sur Jésus."
+  },
+  {
+    "id": 458,
+    "fase": 458,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalypse",
+    "dificuldade": 2,
+    "pergunta": "Voici, je suis devant et je frappe; si quelqu'un entend ma voix et s'ouvre, j'entrerai. (Modification no 458)",
+    "alternativas": [
+      "route",
+      "carré",
+      "port",
+      "fenêtre"
+    ],
+    "correta": 2,
+    "referencia": "Révélation 3:20",
+    "curiosidade": "Verset enregistré dans Apocalypse 3:20, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 459,
+    "fase": 459,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Tite?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Titre 1:1",
+    "curiosidade": "Titus a 3 chapitres. Guide les bonnes œuvres et l'organisation des églises en Crète."
+  },
+  {
+    "id": 460,
+    "fase": 460,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Philémon?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Philémon 1:1",
+    "curiosidade": "Philémon a 1 chapitre(s). Demandez pardon et bienvenue chrétienne pour Onesime."
+  },
+  {
+    "id": 461,
+    "fase": 461,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Hébreux?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Hébreux 1:1",
+    "curiosidade": "Les Hébreux ont 13 chapitres. Il montre la supériorité du Christ sur l'ancienne alliance."
+  },
+  {
+    "id": 462,
+    "fase": 462,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jacques?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Jacques 1:1",
+    "curiosidade": "Jacques a 5 chapitres. Elle enseigne que la vraie foi se manifeste dans les œuvres."
+  },
+  {
+    "id": 463,
+    "fase": 463,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Parce que le Seigneur est bon, et éternel son .",
+    "alternativas": [
+      "couronne",
+      "miséricorde",
+      "colère",
+      "ville"
+    ],
+    "correta": 1,
+    "referencia": "Psaumes 100:5",
+    "curiosidade": "Verset consigné dans Psaumes 100:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 464,
+    "fase": 464,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Jean?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "1 Jean 1:1",
+    "curiosidade": "1 Jean a 5 chapitres. Il réaffirme que Dieu est amour et lumière."
+  },
+  {
+    "id": 465,
+    "fase": 465,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Judas?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas a 1 chapitre(s). Il exhorte les fidèles à lutter pour la foi donnée aux saints."
+  },
+  {
+    "id": 466,
+    "fase": 466,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 466]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 467,
+    "fase": 467,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de la Genèse?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Genèse 1:1",
+    "curiosidade": "Genèse a 50 chapitres. Narrate la création du monde, le déluge et les patriarches."
+  },
+  {
+    "id": 468,
+    "fase": 468,
+    "tipo": "complete_versiculo",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Parce que je connais les plans que j'ai pour vous, les plans pour vous faire.",
+    "alternativas": [
+      "prospérer",
+      "Oublie ça.",
+      "peur",
+      "Fuyez"
+    ],
+    "correta": 0,
+    "referencia": "Jérémie 29:11",
+    "curiosidade": "Verset enregistré dans Jérémie 29:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 469,
+    "fase": 469,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Lévitique?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Lévitique 1:1",
+    "curiosidade": "Lévitique a 27 chapitres. Il apporte des conseils sur la sainteté, les offrandes et les fêtes sacrées."
+  },
+  {
+    "id": 470,
+    "fase": 470,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Nombres?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Numéros 1:1",
+    "curiosidade": "Les chiffres comportent 36 chapitres. Il décrit les recensements et le pèlerinage dans le désert."
+  },
+  {
+    "id": 471,
+    "fase": 471,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Deutéronome?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Deutéronome 1:1",
+    "curiosidade": "Deutéronome a 34 chapitres. Il contient les derniers discours de Moïse avant son entrée en Canaan."
+  },
+  {
+    "id": 472,
+    "fase": 472,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Josué?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Josué 1:1",
+    "curiosidade": "Josué a 24 chapitres. Elle raconte la conquête et la division de la Terre promise."
+  },
+  {
+    "id": 473,
+    "fase": 473,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Et me voilà avec vous tous, jusqu'à la fin des temps. (Changement #473)",
+    "alternativas": [
+      "mois",
+      "Samedis",
+      "années",
+      "jours"
+    ],
+    "correta": 3,
+    "referencia": "Matthieu 28:20",
+    "curiosidade": "Verset enregistré dans Matthieu 28:20, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 474,
+    "fase": 474,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Ruth?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Ruth 1:1",
+    "curiosidade": "Ruth a 4 chapitres. Elle montre la fidélité de Ruth et la rançon de Boaz."
+  },
+  {
+    "id": 475,
+    "fase": 475,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Samuel?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel a 31 chapitres. Il rapporte la transition des juges à la monarchie avec Saül et David."
+  },
+  {
+    "id": 476,
+    "fase": 476,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 476]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 477,
+    "fase": 477,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Rois?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Rois 1:1",
+    "curiosidade": "1 Rois a 22 chapitres. Elle rapporte la construction du Temple par Salomon et le ministère d'Élie."
+  },
+  {
+    "id": 478,
+    "fase": 478,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Parce que nous vivons, pas par ce que nous voyons. (Modification 478)",
+    "alternativas": [
+      "force",
+      "or",
+      "foi",
+      "chance"
+    ],
+    "correta": 2,
+    "referencia": "2 Corinthiens 5:7",
+    "curiosidade": "Verset 2 Corinthiens 5:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 479,
+    "fase": 479,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Ezra?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra a 10 chapitres. Il rapporte le retour de l'exil et la reconstruction du Temple."
+  },
+  {
+    "id": 480,
+    "fase": 480,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Néhémie?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Néhémie 1:1",
+    "curiosidade": "Néhémie a 13 chapitres. Il décrit la reconstruction des murs de Jérusalem."
+  },
+  {
+    "id": 481,
+    "fase": 481,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Esther?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Esther 1:1",
+    "curiosidade": "Esther a 10 chapitres. Narre la délivrance des Juifs en Perse."
+  },
+  {
+    "id": 482,
+    "fase": 482,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Job?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Emploi 1:1",
+    "curiosidade": "Job a 42 chapitres. Traiter avec persévérance face à la souffrance."
+  },
+  {
+    "id": 483,
+    "fase": 483,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Jetez-lui tout votre corps, parce qu'il s'occupe de vous. (Changement n°483)",
+    "alternativas": [
+      "culpabilité",
+      "anxiété",
+      "vanité",
+      "richesse"
+    ],
+    "correta": 1,
+    "referencia": "1 Pierre 5:7",
+    "curiosidade": "Verset 1 Pierre 5:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 484,
+    "fase": 484,
+    "tipo": "quiz",
+    "categoria": "Proverbes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Proverbes?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Proverbes 1:1",
+    "curiosidade": "Proverbes a 31 chapitres. Il recueille des conseils pratiques de sagesse pour la vie quotidienne."
+  },
+  {
+    "id": 485,
+    "fase": 485,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Ecclésiaste?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Ecclésiaste 1:1",
+    "curiosidade": "Ecclésiaste a 12 chapitre(s). Il réfléchit au sens de la vie sous le soleil."
+  },
+  {
+    "id": 486,
+    "fase": 486,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 486]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 487,
+    "fase": 487,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jérémie?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Jérémie 1:1",
+    "curiosidade": "Jérémie a 52 chapitres. Annonce de la nouvelle alliance et de l'exil à Babylone."
+  },
+  {
+    "id": 488,
+    "fase": 488,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 3,
+    "pergunta": "Dieu est notre refuge et notre force, bien présent dans l'angoisse. (Modifier 488)",
+    "alternativas": [
+      "Aide",
+      "Juge",
+      "chemin",
+      "trésor"
+    ],
+    "correta": 0,
+    "referencia": "Psaumes 46:1",
+    "curiosidade": "Verset enregistré dans Psaumes 46:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 489,
+    "fase": 489,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jonas?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas a 4 chapitres. Il montre que la miséricorde de Dieu atteint la ville de Ninive."
+  },
+  {
+    "id": 490,
+    "fase": 490,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Malachie?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Malachie 1:1",
+    "curiosidade": "Malachie a 4 chapitres. C'est le dernier livre de l'Ancien Testament."
+  },
+  {
+    "id": 491,
+    "fase": 491,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Matthieu?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu 1:1",
+    "curiosidade": "Matthieu a 28 chapitres. Il présente Jésus comme le Roi promis et apporte le Sermon sur la montagne."
+  },
+  {
+    "id": 492,
+    "fase": 492,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Marc?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Marque 1:1",
+    "curiosidade": "Mark a 16 chapitres. C'est l'Evangile le plus court et le plus dynamique, mettant en évidence les actions de Jésus."
+  },
+  {
+    "id": 493,
+    "fase": 493,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 2,
+    "pergunta": "La tour forte est le nom de l'Éternel; pour elle court le et est en sécurité. (Changement n°493)",
+    "alternativas": [
+      "riche",
+      "forte",
+      "roi",
+      "équitable"
+    ],
+    "correta": 3,
+    "referencia": "Proverbes 18:10",
+    "curiosidade": "Verset enregistré à Proverbes 18:10, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 494,
+    "fase": 494,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jean?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Jean 1:1",
+    "curiosidade": "Jean a 21 chapitres. Il souligne la divinité de Jésus et ses sept signes."
+  },
+  {
+    "id": 495,
+    "fase": 495,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Actes des Apôtres?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Actes des Apôtres 1:1",
+    "curiosidade": "Actes des Apôtres a 28 chapitre(s). Elle raconte la naissance de l'Église et les voyages missionnaires."
+  },
+  {
+    "id": 496,
+    "fase": 496,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 496]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 497,
+    "fase": 497,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Corinthiens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Corinthiens 1:1",
+    "curiosidade": "1 Corinthiens a 16 chapitres. Il dirige l'église corinthienne sur l'unité, les dons et l'amour."
+  },
+  {
+    "id": 498,
+    "fase": 498,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Demandez, et il vous sera donné; cherchez, et .",
+    "alternativas": [
+      "Ils chanteront",
+      "Ils s'enfuiront.",
+      "Vous trouverez",
+      "Ils se reposeront."
+    ],
+    "correta": 2,
+    "referencia": "Matthieu 7:7",
+    "curiosidade": "Verset enregistré à Matthieu 7:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 499,
+    "fase": 499,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Galates?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Galates 1:1",
+    "curiosidade": "Galates a 6 chapitres. Il met en lumière la liberté chrétienne et le fruit de l'Esprit."
+  },
+  {
+    "id": 500,
+    "fase": 500,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Éphésiens?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Éphésiens 1:1",
+    "curiosidade": "Les Éphésiens ont 6 chapitres. Il présente l'armure de Dieu et l'unité de l'Église."
+  },
+  {
+    "id": 501,
+    "fase": 501,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Philippiens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Philippiens 1:1",
+    "curiosidade": "Philippiens a 4 chapitres. C'est la lettre de joie."
+  },
+  {
+    "id": 502,
+    "fase": 502,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Colossiens?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Colossiens 1:1",
+    "curiosidade": "Les Colossiens ont 4 chapitres. Elle exalte la suprématie du Christ sur toute la création."
+  },
+  {
+    "id": 503,
+    "fase": 503,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Nous savons que Dieu agit en toutes choses pour ceux qui l'aiment. (Modifier le numéro 503)",
+    "alternativas": [
+      "silence",
+      "Très bien.",
+      "peur",
+      "fatigue"
+    ],
+    "correta": 1,
+    "referencia": "Romains 8:28",
+    "curiosidade": "Verset enregistré en Romains 8:28, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 504,
+    "fase": 504,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Timothée?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "1 Timothée 1:1",
+    "curiosidade": "1 Timothée a 6 chapitres. Il apporte des conseils pratiques pour la direction de l'église."
+  },
+  {
+    "id": 505,
+    "fase": 505,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Tite?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Titre 1:1",
+    "curiosidade": "Titus a 3 chapitres. Guide les bonnes œuvres et l'organisation des églises en Crète."
+  },
+  {
+    "id": 506,
+    "fase": 506,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 506]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 507,
+    "fase": 507,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Hébreux?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Hébreux 1:1",
+    "curiosidade": "Les Hébreux ont 13 chapitres. Il montre la supériorité du Christ sur l'ancienne alliance."
+  },
+  {
+    "id": 508,
+    "fase": 508,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Mettez tout le Dieu, pour que vous puissiez vous tenir contre le piège du diable. (Modifier le numéro 508)",
+    "alternativas": [
+      "armure",
+      "couronne",
+      "tunique",
+      "couverture"
+    ],
+    "correta": 0,
+    "referencia": "Éphésiens 6:11",
+    "curiosidade": "Verset enregistré en Éphésiens 6:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 509,
+    "fase": 509,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Pierre?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Pierre 1:1",
+    "curiosidade": "1 Pierre a 5 chapitres. Elle renforce les chrétiens confrontés à la persécution."
+  },
+  {
+    "id": 510,
+    "fase": 510,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Jean?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "1 Jean 1:1",
+    "curiosidade": "1 Jean a 5 chapitres. Il réaffirme que Dieu est amour et lumière."
+  },
+  {
+    "id": 511,
+    "fase": 511,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Judas?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas a 1 chapitre(s). Il exhorte les fidèles à lutter pour la foi donnée aux saints."
+  },
+  {
+    "id": 512,
+    "fase": 512,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de l'Apocalypse?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Révélation 1:1",
+    "curiosidade": "La Révélation a 22 chapitres. C'est le livre prophétique qui ferme le Nouveau Testament."
+  },
+  {
+    "id": 513,
+    "fase": 513,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Heureux l'homme qui ne marche pas selon le conseil du . (Modification #513)",
+    "alternativas": [
+      "Rois",
+      "sage",
+      "scribes",
+      "Sans Dieu"
+    ],
+    "correta": 3,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Verset enregistré en Psaume 1:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 514,
+    "fase": 514,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Exode?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Exode 1:1",
+    "curiosidade": "Exode a 40 chapitres. Il rapporte la délivrance d'Israël de l'Egypte et la reddition de la Loi."
+  },
+  {
+    "id": 515,
+    "fase": 515,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Lévitique?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Lévitique 1:1",
+    "curiosidade": "Lévitique a 27 chapitres. Il apporte des conseils sur la sainteté, les offrandes et les fêtes sacrées."
+  },
+  {
+    "id": 516,
+    "fase": 516,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 516]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 517,
+    "fase": 517,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Deutéronome?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Deutéronome 1:1",
+    "curiosidade": "Deutéronome a 34 chapitres. Il contient les derniers discours de Moïse avant son entrée en Canaan."
+  },
+  {
+    "id": 518,
+    "fase": 518,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 2,
+    "pergunta": "Faites confiance au Seigneur de tous vos hommes, et ne vous fiez pas à votre intelligence. (Modification no 518)",
+    "alternativas": [
+      "or",
+      "heure",
+      "coeur",
+      "bras"
+    ],
+    "correta": 2,
+    "referencia": "Proverbes 3:5",
+    "curiosidade": "Verset enregistré en Proverbes 3:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 519,
+    "fase": 519,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Juges?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Juges 1:1",
+    "curiosidade": "Les juges ont 21 chapitres. Présente des dirigeants comme Deborah, Gideon et Samson."
+  },
+  {
+    "id": 520,
+    "fase": 520,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Ruth?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Ruth 1:1",
+    "curiosidade": "Ruth a 4 chapitres. Elle montre la fidélité de Ruth et la rançon de Boaz."
+  },
+  {
+    "id": 521,
+    "fase": 521,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Samuel?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel a 31 chapitres. Il rapporte la transition des juges à la monarchie avec Saül et David."
+  },
+  {
+    "id": 522,
+    "fase": 522,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Samuel?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel a 24 chapitres. Le règne de David sur tout Israël est raconté."
+  },
+  {
+    "id": 523,
+    "fase": 523,
+    "tipo": "complete_versiculo",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Sois fort et ! Ne paniquez pas ou ne vous découragez pas. (Modification no 523)",
+    "alternativas": [
+      "riche",
+      "Brave.",
+      "silencieux",
+      "rapide"
+    ],
+    "correta": 1,
+    "referencia": "Josué 1:9",
+    "curiosidade": "Verset enregistré en Josué 1:9, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 524,
+    "fase": 524,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Rois?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "2 Rois 1:1",
+    "curiosidade": "2 Rois a 25 chapitres. Il raconte les miracles d'Élisée et l'exil des royaumes."
+  },
+  {
+    "id": 525,
+    "fase": 525,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Ezra?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra a 10 chapitres. Il rapporte le retour de l'exil et la reconstruction du Temple."
+  },
+  {
+    "id": 526,
+    "fase": 526,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 526]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 527,
+    "fase": 527,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Esther?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Esther 1:1",
+    "curiosidade": "Esther a 10 chapitres. Narre la délivrance des Juifs en Perse."
+  },
+  {
+    "id": 528,
+    "fase": 528,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Et ils connaîtront la vérité, et la vérité la . (Modifier 528)",
+    "alternativas": [
+      "Vous relâcherez",
+      "Vous jugerez",
+      "Tu vas te cacher.",
+      "Ils vont la fermer."
+    ],
+    "correta": 0,
+    "referencia": "Jean 8:32",
+    "curiosidade": "Verset enregistré dans Jean 8:32, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 529,
+    "fase": 529,
+    "tipo": "quiz",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Psaumes?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Les Psaumes ont 150 chapitres. C'est le plus grand livre de la Bible en nombre de chapitres."
+  },
+  {
+    "id": 530,
+    "fase": 530,
+    "tipo": "quiz",
+    "categoria": "Proverbes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Proverbes?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Proverbes 1:1",
+    "curiosidade": "Proverbes a 31 chapitres. Il recueille des conseils pratiques de sagesse pour la vie quotidienne."
+  },
+  {
+    "id": 531,
+    "fase": 531,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Ecclésiaste?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Ecclésiaste 1:1",
+    "curiosidade": "Ecclésiaste a 12 chapitre(s). Il réfléchit au sens de la vie sous le soleil."
+  },
+  {
+    "id": 532,
+    "fase": 532,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Ésaïe?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Ésaïe 1:1",
+    "curiosidade": "Ésaïe a 66 chapitres. Il contient de nombreuses prophéties messianiques accomplies en Jésus."
+  },
+  {
+    "id": 533,
+    "fase": 533,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Mais le fruit de l'Esprit est l'amour, la joie, la paix, la patience, la bonté, la bonté et . (Changer #533)",
+    "alternativas": [
+      "fierté",
+      "Vite !",
+      "richesse",
+      "Fidélité"
+    ],
+    "correta": 3,
+    "referencia": "Galates 5:22",
+    "curiosidade": "Verset enregistré en Galates 5:22, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 534,
+    "fase": 534,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Daniel?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel a 12 chapitres. Elle combine l'histoire à Babylone avec des visions prophétiques."
+  },
+  {
+    "id": 535,
+    "fase": 535,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jonas?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas a 4 chapitres. Il montre que la miséricorde de Dieu atteint la ville de Ninive."
+  },
+  {
+    "id": 536,
+    "fase": 536,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 536]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 537,
+    "fase": 537,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Matthieu?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Matthieu 1:1",
+    "curiosidade": "Matthieu a 28 chapitres. Il présente Jésus comme le Roi promis et apporte le Sermon sur la montagne."
+  },
+  {
+    "id": 538,
+    "fase": 538,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Ceux qui n'aiment pas ne connaissent pas Dieu, parce que Dieu est . (Modifier 538)",
+    "alternativas": [
+      "peur",
+      "silence",
+      "Amour",
+      "rigueur"
+    ],
+    "correta": 2,
+    "referencia": "1 Jean 4:8",
+    "curiosidade": "Verset 1 Jean 4:8, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 539,
+    "fase": 539,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Luc?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Luc 1:1",
+    "curiosidade": "Luc a 24 chapitres. Écrit par un médecin, il met en évidence la compassion de Jésus pour tous."
+  },
+  {
+    "id": 540,
+    "fase": 540,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jean?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Jean 1:1",
+    "curiosidade": "Jean a 21 chapitres. Il souligne la divinité de Jésus et ses sept signes."
+  },
+  {
+    "id": 541,
+    "fase": 541,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Actes des Apôtres?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Actes des Apôtres 1:1",
+    "curiosidade": "Actes des Apôtres a 28 chapitre(s). Elle raconte la naissance de l'Église et les voyages missionnaires."
+  },
+  {
+    "id": 542,
+    "fase": 542,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Romains?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Romains 1:1",
+    "curiosidade": "Les Romains ont 16 chapitres. Il explique profondément la justification par la foi."
+  },
+  {
+    "id": 543,
+    "fase": 543,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Celui qui habite dans la cachette du Très-Haut, au Tout-Puissant, se reposera. (Modification n° 543)",
+    "alternativas": [
+      "devant",
+      "ombre",
+      "port",
+      "Tableau"
+    ],
+    "correta": 1,
+    "referencia": "Psaumes 91:1",
+    "curiosidade": "Verset consigné dans les Psaumes 91:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 544,
+    "fase": 544,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Corinthiens?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "2 Corinthiens 1:1",
+    "curiosidade": "2 Corinthiens a 13 chapitres. Il montre le cœur pastoral de Paul au milieu des tribulations."
+  },
+  {
+    "id": 545,
+    "fase": 545,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Galates?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Galates 1:1",
+    "curiosidade": "Galates a 6 chapitres. Il met en lumière la liberté chrétienne et le fruit de l'Esprit."
+  },
+  {
+    "id": 546,
+    "fase": 546,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 546]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 547,
+    "fase": 547,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Philippiens?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Philippiens 1:1",
+    "curiosidade": "Philippiens a 4 chapitres. C'est la lettre de joie."
+  },
+  {
+    "id": 548,
+    "fase": 548,
+    "tipo": "complete_versiculo",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Ne craignez pas, car je suis avec vous; ne soyez pas étonnés, car je suis votre .",
+    "alternativas": [
+      "Mon Dieu.",
+      "frère",
+      "serviteur",
+      "prophète"
+    ],
+    "correta": 0,
+    "referencia": "Ésaïe 41:10",
+    "curiosidade": "Verset enregistré à Ésaïe 41:10, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 549,
+    "fase": 549,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Thessaloniciens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Thessaloniciens 1:1",
+    "curiosidade": "1 Thessaloniciens a 5 chapitres. Encouragez les chrétiens à revenir sur Jésus."
+  },
+  {
+    "id": 550,
+    "fase": 550,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Timothée?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "1 Timothée 1:1",
+    "curiosidade": "1 Timothée a 6 chapitres. Il apporte des conseils pratiques pour la direction de l'église."
+  },
+  {
+    "id": 551,
+    "fase": 551,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Tite?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Titre 1:1",
+    "curiosidade": "Titus a 3 chapitres. Guide les bonnes œuvres et l'organisation des églises en Crète."
+  },
+  {
+    "id": 552,
+    "fase": 552,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Philémon?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Philémon 1:1",
+    "curiosidade": "Philémon a 1 chapitre(s). Demandez pardon et bienvenue chrétienne pour Onesime."
+  },
+  {
+    "id": 553,
+    "fase": 553,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Venez à moi, tous ceux qui sont fatigués et chargés, et je vous donnerai.",
+    "alternativas": [
+      "or",
+      "célébrité",
+      "Puissance",
+      "repos"
+    ],
+    "correta": 3,
+    "referencia": "Matthieu 11:28",
+    "curiosidade": "Verset enregistré dans Matthieu 11:28, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 554,
+    "fase": 554,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jacques?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Jacques 1:1",
+    "curiosidade": "Jacques a 5 chapitres. Elle enseigne que la vraie foi se manifeste dans les œuvres."
+  },
+  {
+    "id": 555,
+    "fase": 555,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Pierre?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "1 Pierre 1:1",
+    "curiosidade": "1 Pierre a 5 chapitres. Elle renforce les chrétiens confrontés à la persécution."
+  },
+  {
+    "id": 556,
+    "fase": 556,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 556]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 557,
+    "fase": 557,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Judas?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas a 1 chapitre(s). Il exhorte les fidèles à lutter pour la foi donnée aux saints."
+  },
+  {
+    "id": 558,
+    "fase": 558,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Ne vous conformez pas au modèle de ce monde, mais transformez-vous en renouvelant votre (Changement 558)",
+    "alternativas": [
+      "vêtements",
+      "voix",
+      "esprit",
+      "chez soi"
+    ],
+    "correta": 2,
+    "referencia": "Romains 12:2",
+    "curiosidade": "Verset enregistré en Romains 12:2, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 559,
+    "fase": 559,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de la Genèse?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Genèse 1:1",
+    "curiosidade": "Genèse a 50 chapitres. Narrate la création du monde, le déluge et les patriarches."
+  },
+  {
+    "id": 560,
+    "fase": 560,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Exode?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Exode 1:1",
+    "curiosidade": "Exode a 40 chapitres. Il rapporte la délivrance d'Israël de l'Egypte et la reddition de la Loi."
+  },
+  {
+    "id": 561,
+    "fase": 561,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Lévitique?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Lévitique 1:1",
+    "curiosidade": "Lévitique a 27 chapitres. Il apporte des conseils sur la sainteté, les offrandes et les fêtes sacrées."
+  },
+  {
+    "id": 562,
+    "fase": 562,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Nombres?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Numéros 1:1",
+    "curiosidade": "Les chiffres comportent 36 chapitres. Il décrit les recensements et le pèlerinage dans le désert."
+  },
+  {
+    "id": 563,
+    "fase": 563,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Si l'un d'entre vous manque, demandez à Dieu, qui le donne à tous librement. (Modifier le numéro 563)",
+    "alternativas": [
+      "célébrité",
+      "sagesse",
+      "richesse",
+      "terres"
+    ],
+    "correta": 1,
+    "referencia": "Jacques 1:5",
+    "curiosidade": "Verset enregistré à Jacques 1:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 564,
+    "fase": 564,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Josué?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Josué 1:1",
+    "curiosidade": "Josué a 24 chapitres. Elle raconte la conquête et la division de la Terre promise."
+  },
+  {
+    "id": 565,
+    "fase": 565,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Juges?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Juges 1:1",
+    "curiosidade": "Les juges ont 21 chapitres. Présente des dirigeants comme Deborah, Gideon et Samson."
+  },
+  {
+    "id": 566,
+    "fase": 566,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 566]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 567,
+    "fase": 567,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Samuel?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel a 31 chapitres. Il rapporte la transition des juges à la monarchie avec Saül et David."
+  },
+  {
+    "id": 568,
+    "fase": 568,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 3,
+    "pergunta": "Le Seigneur est ma lumière et ma ; qui craindrai-je ? (Modifier 568)",
+    "alternativas": [
+      "salut",
+      "couronne",
+      "richesse",
+      "épée"
+    ],
+    "correta": 0,
+    "referencia": "Psaumes 27:1",
+    "curiosidade": "Verset enregistré dans Psaumes 27:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 569,
+    "fase": 569,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Rois?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Rois 1:1",
+    "curiosidade": "1 Rois a 22 chapitres. Elle rapporte la construction du Temple par Salomon et le ministère d'Élie."
+  },
+  {
+    "id": 570,
+    "fase": 570,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Rois?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "2 Rois 1:1",
+    "curiosidade": "2 Rois a 25 chapitres. Il raconte les miracles d'Élisée et l'exil des royaumes."
+  },
+  {
+    "id": 571,
+    "fase": 571,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Ezra?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra a 10 chapitres. Il rapporte le retour de l'exil et la reconstruction du Temple."
+  },
+  {
+    "id": 572,
+    "fase": 572,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Néhémie?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Néhémie 1:1",
+    "curiosidade": "Néhémie a 13 chapitres. Il décrit la reconstruction des murs de Jérusalem."
+  },
+  {
+    "id": 573,
+    "fase": 573,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 2,
+    "pergunta": "Consacrez tout ce que vous faites au Seigneur et à votre (Modification 573)",
+    "alternativas": [
+      "ennemis",
+      "rêves",
+      "biens",
+      "plan"
+    ],
+    "correta": 3,
+    "referencia": "Proverbes 16:3",
+    "curiosidade": "Verset rapporté en Proverbes 16:3, beaucoup utilisé pour construire et mémoriser."
+  },
+  {
+    "id": 574,
+    "fase": 574,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Job?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Emploi 1:1",
+    "curiosidade": "Job a 42 chapitres. Traiter avec persévérance face à la souffrance."
+  },
+  {
+    "id": 575,
+    "fase": 575,
+    "tipo": "quiz",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Psaumes?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Les Psaumes ont 150 chapitres. C'est le plus grand livre de la Bible en nombre de chapitres."
+  },
+  {
+    "id": 576,
+    "fase": 576,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 576]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 577,
+    "fase": 577,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Ecclésiaste?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Ecclésiaste 1:1",
+    "curiosidade": "Ecclésiaste a 12 chapitre(s). Il réfléchit au sens de la vie sous le soleil."
+  },
+  {
+    "id": 578,
+    "fase": 578,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Heureux les artisans de paix, car ils seront appelés Dieu.",
+    "alternativas": [
+      "anges",
+      "Maîtres",
+      "Enfants",
+      "Juges"
+    ],
+    "correta": 2,
+    "referencia": "Matthieu 5:9",
+    "curiosidade": "Verset enregistré dans Matthieu 5:9, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 579,
+    "fase": 579,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jérémie?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Jérémie 1:1",
+    "curiosidade": "Jérémie a 52 chapitres. Annonce de la nouvelle alliance et de l'exil à Babylone."
+  },
+  {
+    "id": 580,
+    "fase": 580,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Daniel?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel a 12 chapitres. Elle combine l'histoire à Babylone avec des visions prophétiques."
+  },
+  {
+    "id": 581,
+    "fase": 581,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jonas?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jonas 1:1",
+    "curiosidade": "Jonas a 4 chapitres. Il montre que la miséricorde de Dieu atteint la ville de Ninive."
+  },
+  {
+    "id": 582,
+    "fase": 582,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Malachie?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Malachie 1:1",
+    "curiosidade": "Malachie a 4 chapitres. C'est le dernier livre de l'Ancien Testament."
+  },
+  {
+    "id": 583,
+    "fase": 583,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Je suis le bon berger. Le bon berger donne sa vie pour .",
+    "alternativas": [
+      "lois",
+      "ovins",
+      "villes",
+      "arbres"
+    ],
+    "correta": 1,
+    "referencia": "Jean 10:11",
+    "curiosidade": "Verset enregistré dans Jean 10:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 584,
+    "fase": 584,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Marc?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Marque 1:1",
+    "curiosidade": "Mark a 16 chapitres. C'est l'Evangile le plus court et le plus dynamique, mettant en évidence les actions de Jésus."
+  },
+  {
+    "id": 585,
+    "fase": 585,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Luc?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Luc 1:1",
+    "curiosidade": "Luc a 24 chapitres. Écrit par un médecin, il met en évidence la compassion de Jésus pour tous."
+  },
+  {
+    "id": 586,
+    "fase": 586,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle ? » [Phase 586]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 587,
+    "fase": 587,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Actes des Apôtres?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Actes des Apôtres 1:1",
+    "curiosidade": "Actes des Apôtres a 28 chapitre(s). Elle raconte la naissance de l'Église et les voyages missionnaires."
+  },
+  {
+    "id": 588,
+    "fase": 588,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Car tu es sauvé par , par la foi. (Modification no 588)",
+    "alternativas": [
+      "Grâce",
+      "force",
+      "droit",
+      "célébrité"
+    ],
+    "correta": 0,
+    "referencia": "Éphésiens 2:8",
+    "curiosidade": "Verset enregistré en Éphésiens 2:8, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 589,
+    "fase": 589,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Corinthiens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Corinthiens 1:1",
+    "curiosidade": "1 Corinthiens a 16 chapitres. Il dirige l'église corinthienne sur l'unité, les dons et l'amour."
+  },
+  {
+    "id": 590,
+    "fase": 590,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Corinthiens?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "2 Corinthiens 1:1",
+    "curiosidade": "2 Corinthiens a 13 chapitres. Il montre le cœur pastoral de Paul au milieu des tribulations."
+  },
+  {
+    "id": 591,
+    "fase": 591,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Galates?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Galates 1:1",
+    "curiosidade": "Galates a 6 chapitres. Il met en lumière la liberté chrétienne et le fruit de l'Esprit."
+  },
+  {
+    "id": 592,
+    "fase": 592,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Éphésiens?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Éphésiens 1:1",
+    "curiosidade": "Les Éphésiens ont 6 chapitres. Il présente l'armure de Dieu et l'unité de l'Église."
+  },
+  {
+    "id": 593,
+    "fase": 593,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalypse",
+    "dificuldade": 2,
+    "pergunta": "Voici, je suis devant et je frappe; si quelqu'un entend ma voix et s'ouvre, j'entrerai. (Modification no 593)",
+    "alternativas": [
+      "fenêtre",
+      "route",
+      "carré",
+      "port"
+    ],
+    "correta": 3,
+    "referencia": "Révélation 3:20",
+    "curiosidade": "Verset enregistré dans Apocalypse 3:20, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 594,
+    "fase": 594,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Colossiens?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Colossiens 1:1",
+    "curiosidade": "Les Colossiens ont 4 chapitres. Elle exalte la suprématie du Christ sur toute la création."
+  },
+  {
+    "id": 595,
+    "fase": 595,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Thessaloniciens?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "1 Thessaloniciens 1:1",
+    "curiosidade": "1 Thessaloniciens a 5 chapitres. Encouragez les chrétiens à revenir sur Jésus."
+  },
+  {
+    "id": 596,
+    "fase": 596,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 596]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 597,
+    "fase": 597,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Tite?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Titre 1:1",
+    "curiosidade": "Titus a 3 chapitres. Guide les bonnes œuvres et l'organisation des églises en Crète."
+  },
+  {
+    "id": 598,
+    "fase": 598,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Parce que le Seigneur est bon, et éternel son .",
+    "alternativas": [
+      "ville",
+      "couronne",
+      "miséricorde",
+      "colère"
+    ],
+    "correta": 2,
+    "referencia": "Psaumes 100:5",
+    "curiosidade": "Verset consigné dans Psaumes 100:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 599,
+    "fase": 599,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Hébreux?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Hébreux 1:1",
+    "curiosidade": "Les Hébreux ont 13 chapitres. Il montre la supériorité du Christ sur l'ancienne alliance."
+  },
+  {
+    "id": 600,
+    "fase": 600,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jacques?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Jacques 1:1",
+    "curiosidade": "Jacques a 5 chapitres. Elle enseigne que la vraie foi se manifeste dans les œuvres."
+  }
+]

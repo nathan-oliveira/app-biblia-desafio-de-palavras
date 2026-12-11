@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowUp, Check, X } from 'lucide-react';
 import { ReactNode } from 'react';
+import { AppLocale, getGuideText } from '../i18n';
 
 interface MenuGuideCardProps {
   icon: ReactNode;
@@ -7,6 +8,7 @@ interface MenuGuideCardProps {
   tips: string[];
   showDismissArrow?: boolean;
   onDismiss: () => void;
+  locale: AppLocale;
 }
 
 export function TourCloseButton({
@@ -76,6 +78,7 @@ export default function MenuGuideCard({
   tips,
   showDismissArrow = true,
   onDismiss,
+  locale,
 }: MenuGuideCardProps) {
   return (
     <div
@@ -99,7 +102,7 @@ export default function MenuGuideCard({
           </strong>
         </div>
         <span className="badge badge-gold" style={{ fontSize: '0.7em', padding: '2px 8px' }}>
-          Guia Rápido
+          {getGuideText(locale, 'quickGuide')}
         </span>
       </div>
 
@@ -156,7 +159,7 @@ export default function MenuGuideCard({
           onClick={onDismiss}
           style={{ padding: '9px 12px', fontSize: '0.86em' }}
         >
-          <Check size={15} /> Entendi!
+          <Check size={15} /> {getGuideText(locale, 'understood')}
         </button>
       </div>
     </div>

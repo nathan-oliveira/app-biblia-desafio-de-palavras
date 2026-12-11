@@ -1,37 +1,18 @@
 import { ArrowDown, ChevronLeft, ChevronRight, Eye, Scissors, SkipForward, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { BibleBookIcon, SparkleStarIcon } from './GameIcons';
+import { AppLocale, getQuizTutorialHint, getQuizTutorialText, getTourCommonText, t } from '../i18n';
 
 interface QuizStep {
-  id: string;
+  id: 'question' | 'powerups' | 'ready';
   target: string | null;
-  title: string;
-  description: string;
   showHintsLegend?: boolean;
 }
 
 const QUIZ_STEPS: QuizStep[] = [
-  {
-    id: 'question',
-    target: 'question',
-    title: 'Pergunta e Alternativas',
-    description:
-      'Leia o desafio bíblico com calma e toque em uma das alternativas (A, B, C ou D) logo abaixo para responder.',
-  },
-  {
-    id: 'powerups',
-    target: 'powerups',
-    title: 'Como usar as Ajudas',
-    description: 'Se ficar em dúvida, use uma das 3 ajudas na barra abaixo:',
-    showHintsLegend: true,
-  },
-  {
-    id: 'ready',
-    target: null,
-    title: 'Tudo pronto na Fase 1!',
-    description:
-      'Cada acerto soma pontos para subir de patente e rende Moedas de Sabedoria. Boa jornada!',
-  },
+  { id: 'question', target: 'question' },
+  { id: 'powerups', target: 'powerups', showHintsLegend: true },
+  { id: 'ready', target: null },
 ];
 
 interface Rect {
@@ -41,7 +22,7 @@ interface Rect {
   height: number;
 }
 
-export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void }) {
+export default function QuizTutorialOverlay({ locale, onFinish }: { locale: AppLocale; onFinish: () => void }) {
   const [stepIndex, setStepIndex] = useState(0);
   const [targetRect, setTargetRect] = useState<Rect | null>(null);
 
@@ -106,8 +87,10 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
         width: 'min(92vw, 400px)',
       };
 
+  const stepText = getQuizTutorialText(locale, step.id);
+
   return (
-    <div role="dialog" aria-modal="true" aria-label="Tutorial da Fase 1" style={{ position: 'fixed', inset: 0, zIndex: 90 }}>
+    <div role="dialog" aria-modal="true" aria-label={getTourCommonText(locale, 'tutorial')} style={{ position: 'fixed', inset: 0, zIndex: 90 }}>
       {!targetRect ? (
         <div
           style={{
@@ -158,7 +141,7 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
             onClick={onFinish}
             style={{ padding: '4px 10px', fontSize: '0.78em', borderRadius: 999 }}
           >
-            Pular <X size={13} />
+            {getTourCommonText(locale, 'skip')} <X size={13} />
           </button>
         </div>
 
@@ -169,12 +152,12 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
             <SparkleStarIcon size={20} />
           )}
           <h3 className="title-gold display-serif" style={{ margin: 0, fontSize: '1.1em' }}>
-            {step.title}
+            {stepText.title}
           </h3>
         </div>
 
         <p style={{ margin: 0, fontSize: '0.88em', lineHeight: 1.45, color: 'var(--text)' }}>
-          {step.description}
+          {stepText.description}
         </p>
 
         {step.showHintsLegend && (
@@ -182,19 +165,19 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
             <div className="row-center">
               <Scissors size={15} color="var(--gold)" />
               <span>
-                <strong className="text-gold">50/50:</strong> elimina 2 alternativas erradas.
+                <strong className="text-gold">50/50:</strong> {getQuizTutorialHint(locale, 'hint50')}
               </span>
             </div>
             <div className="row-center">
               <Eye size={15} color="var(--cyan)" />
               <span>
-                <strong className="text-cyan">Referência:</strong> mostra o livro e versículo.
+                <strong className="text-cyan">{t(locale, 'quiz.reference')}:</strong> {getQuizTutorialHint(locale, 'hintReference')}
               </span>
             </div>
             <div className="row-center">
               <SkipForward size={15} color="var(--text)" />
               <span>
-                <strong>Pular:</strong> avança para a próxima se estiver difícil.
+                <strong>{getTourCommonText(locale, 'skip')}:</strong> {getQuizTutorialHint(locale, 'hintSkip')}
               </span>
             </div>
           </div>
@@ -207,7 +190,7 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
               onClick={() => setStepIndex((i) => Math.max(0, i - 1))}
               style={{ padding: '9px 14px', fontSize: '0.86em' }}
             >
-              <ChevronLeft size={16} /> Anterior
+              <ChevronLeft size={16} /> {getTourCommonText(locale, 'previous')}
             </button>
           ) : (
             <span />
@@ -253,7 +236,7 @@ export default function QuizTutorialOverlay({ onFinish }: { onFinish: () => void
               }}
               style={{ padding: '9px 16px', fontSize: '0.88em' }}
             >
-              {isLast ? 'Começar Fase 1!' : 'Próximo'}
+              {isLast ? getQuizTutorialHint(locale, 'startQuiz') : getTourCommonText(locale, 'next')}
               {!isLast && <ChevronRight size={16} />}
             </button>
           </div>

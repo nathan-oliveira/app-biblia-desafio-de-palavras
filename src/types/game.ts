@@ -4,6 +4,8 @@ export type ThemeMode = 'claro' | 'escuro';
 
 export type FontScale = 'normal' | 'grande' | 'extra-grande';
 
+export type AppLocale = 'pt-BR' | 'en' | 'es' | 'fr';
+
 export interface Question {
   id: number;
   fase: number;
@@ -21,6 +23,9 @@ export interface RankTier {
   id: string;
   tier: number;
   nome: string;
+  nomeKey?: string;
+  tituloCompletoKey?: string;
+  visualKey?: string;
   divisao: 'I' | 'II' | 'III';
   tituloCompleto: string;
   minPontos: number;
@@ -33,6 +38,8 @@ export interface Achievement {
   id: string;
   titulo: string;
   descricao: string;
+  tituloKey: string;
+  descricaoKey: string;
   recompensaMoedas: number;
 }
 
@@ -74,6 +81,8 @@ export interface PlayerSettings {
   tema: ThemeMode;
   tamanhoFonte: FontScale;
   traducaoBase: string;
+  idioma: AppLocale;
+  idiomaSelecionado: boolean;
 }
 
 export interface MenuTutorialsState {

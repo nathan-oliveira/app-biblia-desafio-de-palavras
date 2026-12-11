@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "cap:sync": "npx cap sync",
-    "cap:android": "npx cap open android"
+    "cap:android": "npx cap open android",
+    "generate:localized-questions": "node scripts/generateLocalizedQuestions.mjs"
   },
   "dependencies": {
     "@capacitor-community/admob": "^7.2.0",
@@ -16,6 +17,7 @@
     "@capacitor/core": "^7.0.0",
     "@fontsource/lora": "^5.3.1",
     "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "@vitalets/google-translate-api": "^9.2.1",
     "lucide-react": "^0.475.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

@@ -6,9 +6,11 @@ import { getQuestionsByIds } from '../utils/questionLoader';
 import { playSuccessChime } from '../utils/sound';
 import { ReviewCyanIcon } from './GameIcons';
 import MenuGuideCard, { TourCloseButton } from './MenuGuideCard';
+import { AppLocale, t } from '../i18n';
 
 interface ReviewErrorsModalProps {
   errorIds: number[];
+  locale: AppLocale;
   vibracaoAtiva: boolean;
   somAtivo: boolean;
   showGuide: boolean;
@@ -20,6 +22,7 @@ interface ReviewErrorsModalProps {
 
 export default function ReviewErrorsModal({
   errorIds,
+  locale,
   vibracaoAtiva,
   somAtivo,
   showGuide,
@@ -36,7 +39,7 @@ export default function ReviewErrorsModal({
   useEffect(() => {
     let active = true;
     setLoading(true);
-    getQuestionsByIds(errorIds).then((list) => {
+    getQuestionsByIds(errorIds, locale).then((list) => {
       if (active) {
         setQuestions(list);
         setLoading(false);
@@ -45,7 +48,7 @@ export default function ReviewErrorsModal({
     return () => {
       active = false;
     };
-  }, [errorIds]);
+  }, [errorIds, locale]);
 
   const current = questions[index];
 
@@ -75,35 +78,36 @@ export default function ReviewErrorsModal({
         <div className="row-between">
           <div className="row-center">
             <ReviewCyanIcon size={22} />
-            <h2 className="display-serif text-cyan" style={{ margin: 0, fontSize: '1.12em' }}>Revisão de Erros</h2>
+            <h2 className="display-serif text-cyan" style={{ margin: 0, fontSize: '1.12em' }}>{t(locale, 'review.title')}</h2>
           </div>
-          <TourCloseButton onClick={onClose} highlight={highlightClose} ariaLabel="Fechar" />
+          <TourCloseButton onClick={onClose} highlight={highlightClose} ariaLabel={t(locale, 'review.close')} />
         </div>
 
         {showGuide && (
           <MenuGuideCard
+            locale={locale}
             icon={<ReviewCyanIcon size={20} />}
-            title="Como funciona a Revisão"
+            title={t(locale, 'review.guideTitle')}
             tips={[
-              'Sempre que você errar uma pergunta nas fases, ela é salva automaticamente aqui.',
-              'Quando acertar uma pergunta na Revisão, ela sai da lista e você fixa o conteúdo bíblico.',
+              t(locale, 'review.guide1'),
+              t(locale, 'review.guide2'),
             ]}
             onDismiss={onDismissGuide}
           />
         )}
 
         {loading ? (
-          <p className="muted">Carregando perguntas...</p>
+          <p className="muted">{t(locale, 'review.loading')}</p>
         ) : questions.length === 0 ? (
           <p className="muted">
-            Você não tem erros pendentes para revisar! Continue avançando nas fases.
+            {t(locale, 'review.empty')}
           </p>
         ) : (
           current && (
             <>
               <div className="row-between muted">
                 <span>
-                  Pergunta {index + 1} de {questions.length}
+                  {t(locale, 'review.question', { current: index + 1, total: questions.length })}
                 </span>
                 <span>{current.categoria}</span>
               </div>
@@ -147,7 +151,7 @@ export default function ReviewErrorsModal({
                     {current.curiosidade}
                   </p>
                   <button className="btn btn-primary btn-full" onClick={handleNext}>
-                    {index + 1 < questions.length ? 'Próxima Revisão' : 'Concluir Revisão'}
+                    {index + 1 < questions.length ? t(locale, 'review.next') : t(locale, 'review.finish')}
                   </button>
                 </div>
               )}

@@ -1,5 +1,6 @@
 import { INITIAL_PROGRESS } from '../data/gameConfig';
 import { PlayerProgress } from '../types/game';
+import { normalizeLocale, getSystemLocale } from '../i18n';
 
 const STORAGE_KEY = 'biblia_desafio_save_v1';
 const BACKUP_KEY = 'biblia_desafio_save_v1_bak';
@@ -55,6 +56,14 @@ function mergeProgress(parsed: Partial<PlayerProgress>): PlayerProgress {
         typeof parsed.configuracoes?.somAtivo === 'boolean'
           ? parsed.configuracoes.somAtivo
           : true,
+      idioma:
+        normalizeLocale(parsed.configuracoes?.idioma) ??
+        getSystemLocale() ??
+        'pt-BR',
+      idiomaSelecionado:
+        typeof parsed.configuracoes?.idiomaSelecionado === 'boolean'
+          ? parsed.configuracoes.idiomaSelecionado
+          : normalizeLocale(parsed.configuracoes?.idioma) !== null,
     },
     patentesInvictasIds: Array.isArray(parsed.patentesInvictasIds)
       ? parsed.patentesInvictasIds

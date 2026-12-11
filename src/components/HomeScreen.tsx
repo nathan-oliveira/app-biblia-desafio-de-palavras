@@ -24,6 +24,7 @@ import {
   TrophyGoldIcon,
 } from './GameIcons';
 import RankEmblem from './RankEmblem';
+import { getLocalizedCityName, t } from '../i18n';
 
 interface HomeScreenProps {
   progress: PlayerProgress;
@@ -56,6 +57,7 @@ export default function HomeScreen({
   const giftsRemaining = Math.max(0, MAX_PRESENTES_DIA - progress.presenteDiario.usosHoje);
   const specialNext = isSpecialPhase(progress.faseAtual);
   const currentCity = getCityForPhase(progress.faseAtual);
+  const locale = progress.configuracoes.idioma;
 
   let rankProgressPct = 100;
   if (nextRank) {
@@ -88,7 +90,7 @@ export default function HomeScreen({
         <button
           className="icon-circle-btn"
           onClick={onOpenSettings}
-          aria-label="Configurações"
+          aria-label={t(locale, 'home.settings')}
         >
           <Settings size={19} />
         </button>
@@ -122,7 +124,7 @@ export default function HomeScreen({
               lineHeight: 1.15,
             }}
           >
-            Bíblia: Desafio de Palavras
+            {t(locale, 'home.appName')}
           </h1>
         </div>
 
@@ -154,7 +156,7 @@ export default function HomeScreen({
               background: 'rgba(18, 16, 32, 0.72)',
             }}
           >
-            <SparkleStarIcon size={12} /> +900 Fases • 30 Cidades
+            <SparkleStarIcon size={12} /> {t(locale, 'home.plus900')}
           </span>
           <span
             style={{
@@ -177,16 +179,16 @@ export default function HomeScreen({
           />
           <div style={{ flex: 1, minWidth: 0 }}>
             <div className="row-center" style={{ flexWrap: 'wrap' }}>
-              <strong className="display-serif" style={{ fontSize: '1.12em' }}>{rank.tituloCompleto}</strong>
+              <strong className="display-serif" style={{ fontSize: '1.12em' }}>{rank.tituloCompletoKey ? `${t(locale, rank.tituloCompletoKey)} ${rank.divisao}` : rank.tituloCompleto}</strong>
               {isInvicto && (
                 <span className="badge badge-gold">
-                  <ShieldCheck size={13} /> Invicto
+                  <ShieldCheck size={13} /> {t(locale, 'home.invincible')}
                 </span>
               )}
             </div>
             <div className="muted tabular" style={{ marginTop: 4 }}>
-              <strong className="text-gold">{progress.pontosPatente}</strong> pts
-              {nextRank ? ` • faltam ${Math.max(0, nextRank.minPontos - progress.pontosPatente)} pts` : ' • Patente Máxima!'}
+              <strong className="text-gold">{progress.pontosPatente}</strong> {t(locale, 'home.points')}
+              {nextRank ? ` • ${t(locale, 'home.missingPoints', { points: Math.max(0, nextRank.minPontos - progress.pontosPatente) })}` : ` • ${t(locale, 'home.maxRank')}`}
             </div>
             <div className="progress-bar-track" style={{ marginTop: 8 }}>
               <div className="progress-bar-fill" style={{ width: `${rankProgressPct}%` }} />
@@ -197,15 +199,15 @@ export default function HomeScreen({
         <div className="metrics-strip tabular">
           <div className="metric-item">
             <span className="metric-value text-gold">{progress.faseAtual}</span>
-            <span className="metric-label">Fase Atual</span>
+            <span className="metric-label">{t(locale, 'home.phase')}</span>
           </div>
           <div className="metric-item">
             <span className="metric-value">{accuracy}%</span>
-            <span className="metric-label">Precisão</span>
+            <span className="metric-label">{t(locale, 'home.accuracy')}</span>
           </div>
           <div className="metric-item">
             <span className="metric-value">{progress.streakAtual}</span>
-            <span className="metric-label">Sequência</span>
+            <span className="metric-label">{t(locale, 'home.streak')}</span>
           </div>
         </div>
       </section>
@@ -219,8 +221,8 @@ export default function HomeScreen({
         >
           {specialNext ? <SparkleStarIcon size={20} /> : <PlayBadgeIcon size={22} dark />}
           <span className="display-serif">
-            Jogar Fase {progress.faseAtual}
-            {specialNext ? ' • Especial (2x)' : ''}
+            {t(locale, 'home.playPhase', { phase: progress.faseAtual })}
+            {specialNext ? ` • ${t(locale, 'home.special')}` : ''}
           </span>
         </button>
 
@@ -232,7 +234,7 @@ export default function HomeScreen({
         >
           <MapPinGoldIcon size={19} />
           <span>
-            O Caminho • <span className="text-gold">{currentCity.name}</span>
+            {t(locale, 'home.path')} • <span className="text-gold">{getLocalizedCityName(locale, currentCity.id)}</span>
           </span>
         </button>
       </div>
@@ -241,19 +243,19 @@ export default function HomeScreen({
         <div className="row-between">
           <div className="row-center">
             <CalendarGoldIcon size={19} />
-            <strong className="display-serif" style={{ fontSize: '1.02em' }}>Desafio Diário</strong>
+            <strong className="display-serif" style={{ fontSize: '1.02em' }}>{t(locale, 'home.dailyChallenge')}</strong>
           </div>
           <span className="muted tabular" style={{ fontSize: '0.84em' }}>
-            <strong className="text-gold">{progress.desafioDiario.diasSeguidos}</strong> dia(s) seguido(s)
+            <strong className="text-gold">{progress.desafioDiario.diasSeguidos}</strong> {t(locale, 'home.daysInRow')}
           </span>
         </div>
         <div className="row-between" style={{ gap: 10 }}>
           <p className="muted" style={{ margin: 0, flex: 1, fontSize: '0.84em' }}>
             {progress.desafioDiario.concluidoHoje ? (
-              'Concluído hoje! Jogue uma rodada extra.'
+              t(locale, 'home.completedToday')
             ) : (
               <>
-                Ganhe <span className="text-gold">+40 moedas</span> extras hoje.
+                {t(locale, 'home.extraCoinsToday', { coins: 40 })}
               </>
             )}
           </p>
@@ -262,7 +264,7 @@ export default function HomeScreen({
             onClick={onOpenDaily}
             style={{ padding: '8px 14px', fontSize: '0.86em', whiteSpace: 'nowrap', borderColor: 'var(--border-glow)' }}
           >
-            {progress.desafioDiario.concluidoHoje ? 'Extra' : 'Jogar'}
+            {progress.desafioDiario.concluidoHoje ? t(locale, 'home.extra') : t(locale, 'home.play')}
           </button>
         </div>
       </section>
@@ -276,39 +278,39 @@ export default function HomeScreen({
         <GiftBoxIcon size={19} />
         {giftsRemaining > 0 ? (
           <span>
-            Presente: <span className="text-gold">+{PRESENTE_HOME_MOEDAS} Moedas</span> ({giftsRemaining}/{MAX_PRESENTES_DIA})
+            {t(locale, 'home.gift')}: <span className="text-gold">+{PRESENTE_HOME_MOEDAS} {t(locale, 'home.coins')}</span> ({giftsRemaining}/{MAX_PRESENTES_DIA})
           </span>
         ) : (
-          'Presentes diários esgotados por hoje'
+          t(locale, 'home.giftsUsed')
         )}
       </button>
 
-      <nav data-tour="dock" className="bottom-dock" aria-label="Menu principal">
+      <nav data-tour="dock" className="bottom-dock" aria-label={t(locale, 'home.mainMenu')}>
         <button data-tour="dock-map" className="dock-btn" onClick={onOpenMap}>
           <span className="dock-icon-wrap">
             <CompassGoldIcon size={21} />
           </span>
-          <span>Mapa</span>
+          <span>{t(locale, 'home.map')}</span>
         </button>
         <button data-tour="dock-ranks" className="dock-btn" onClick={onOpenRanks}>
           <span className="dock-icon-wrap">
             <TrophyGoldIcon size={21} />
           </span>
-          <span>Patentes</span>
+          <span>{t(locale, 'home.ranks')}</span>
         </button>
         <button data-tour="dock-achievements" className="dock-btn" onClick={onOpenAchievements}>
           <span className="dock-count tabular">{progress.conquistasDesbloqueadas.length}/5</span>
           <span className="dock-icon-wrap">
             <RibbonMedalIcon size={21} />
           </span>
-          <span>Conquistas</span>
+          <span>{t(locale, 'home.achievements')}</span>
         </button>
         <button data-tour="dock-review" className="dock-btn" onClick={onOpenReviewErrors}>
           <span className="dock-count tabular text-cyan">{progress.errosRecentesIds.length}</span>
           <span className="dock-icon-wrap cyan">
             <ReviewCyanIcon size={21} />
           </span>
-          <span>Revisão</span>
+          <span>{t(locale, 'home.review')}</span>
         </button>
       </nav>
     </>

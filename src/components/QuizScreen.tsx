@@ -38,6 +38,7 @@ import {
 } from './GameIcons';
 import LionMascot from './LionMascot';
 import QuizTutorialOverlay from './QuizTutorialOverlay';
+import { getLocalizedCityName, t } from '../i18n';
 
 export interface QuizAnswerOutcome {
   pointsDelta: number;
@@ -104,6 +105,7 @@ export default function QuizScreen({
   const [doubledChest, setDoubledChest] = useState(false);
 
   const fase = progress.faseAtual;
+  const locale = progress.configuracoes.idioma;
   const special = isSpecialPhase(fase);
   const rank = getRankById(progress.patenteAtualId);
   const blockStep = ((fase - 1) % 10) + 1;
@@ -119,7 +121,7 @@ export default function QuizScreen({
   useEffect(() => {
     let active = true;
     setLoading(true);
-    getQuestionForPhase(fase).then((q) => {
+    getQuestionForPhase(fase, locale).then((q) => {
       if (!active) return;
       setQuestion(q);
       setLoading(false);
@@ -138,7 +140,7 @@ export default function QuizScreen({
     return () => {
       active = false;
     };
-  }, [fase]);
+  }, [fase, locale]);
 
   useEffect(() => {
     if (!special || selected !== null || secondChanceOffered || loading) return;
@@ -270,13 +272,13 @@ export default function QuizScreen({
           onClick={() => onExitHome(quizzesInSession)}
           style={{ cursor: 'pointer', color: 'var(--text)' }}
         >
-          <ArrowLeft size={16} /> Início
+          <ArrowLeft size={16} /> {t(locale, 'common.home')}
         </button>
 
         <div style={{ textAlign: 'center' }}>
-          <strong className="display-serif text-gold" style={{ fontSize: '0.96em' }}>{currentCity.name}</strong>
+          <strong className="display-serif text-gold" style={{ fontSize: '0.96em' }}>{getLocalizedCityName(locale, currentCity.id)}</strong>
           <div className="muted" style={{ fontSize: '0.72em' }}>
-            {rank.tituloCompleto}
+            {rank.tituloCompletoKey ? `${t(locale, rank.tituloCompletoKey)} ${rank.divisao}` : rank.tituloCompleto}
           </div>
         </div>
 
@@ -290,7 +292,7 @@ export default function QuizScreen({
         </div>
       </header>
 
-      <div className="step-dots" aria-label={`Etapa ${blockStep} de 10`}>
+      <div className="step-dots" aria-label={t(locale, 'quiz.step', { step: blockStep })}>
         {Array.from({ length: 10 }, (_, idx) => {
           const stepNum = idx + 1;
           const cls =
@@ -334,12 +336,12 @@ export default function QuizScreen({
               {timerLeft <= 0 ? (
                 <>
                   <Clock size={14} />
-                  <strong>Tempo esgotado!</strong>
+                  <strong>{t(locale, 'quiz.timeUp')}</strong>
                 </>
               ) : (
                 <>
                   <SparkleStarIcon size={14} />
-                  <span>Especial 2x</span>
+                  <span>{t(locale, 'quiz.special2x')}</span>
                   <span style={{ opacity: 0.5 }}>•</span>
                   <Clock size={14} />
                   <strong>{timerLeft}s</strong>
@@ -359,20 +361,20 @@ export default function QuizScreen({
       </div>
 
       {loading || !question ? (
-        <div className="card">Carregando desafio bíblico...</div>
+        <div className="card">{t(locale, 'quiz.loading')}</div>
       ) : (
         <div className="quiz-body question-enter" key={fase}>
           <section data-quiz-tour="question" className="question-card-pro">
             <div className="question-card-banner">
               <span className="tabular">
-                Fase {fase} • {question.categoria}
+                {t(locale, 'quiz.phase', { phase: fase })} • {question.categoria}
               </span>
               <span className="difficulty-pill">
                 {question.dificuldade === 1
-                  ? 'Fácil'
+                  ? t(locale, 'quiz.easy')
                   : question.dificuldade === 2
-                  ? 'Médio'
-                  : 'Difícil'}
+                  ? t(locale, 'quiz.medium')
+                  : t(locale, 'quiz.hard')}
               </span>
             </div>
             <div className="question-card-body">
@@ -381,7 +383,7 @@ export default function QuizScreen({
               </h2>
               {showRefHint && (
                 <div className="badge badge-gold">
-                  <BookOpen size={14} /> Referência: {question.referencia}
+                  <BookOpen size={14} /> {t(locale, 'quiz.reference')}: {question.referencia}
                 </div>
               )}
             </div>
@@ -452,7 +454,7 @@ export default function QuizScreen({
                 <span className="dock-icon-wrap cyan">
                   <ReferenceEyeIcon size={20} />
                 </span>
-                <span>Referência</span>
+                <span>{t(locale, 'quiz.reference')}</span>
               </button>
 
               <button
@@ -473,7 +475,7 @@ export default function QuizScreen({
                 <span className="dock-icon-wrap">
                   <SkipGoldIcon size={20} />
                 </span>
-                <span>Pular</span>
+                <span>{t(locale, 'quiz.skip')}</span>
               </button>
             </div>
           )}
@@ -490,29 +492,29 @@ export default function QuizScreen({
             >
               <div className="row-center">
                 <ShieldAlert size={20} color="var(--danger)" />
-                <strong>{timeExpired ? 'Tempo esgotado!' : 'Resposta incorreta!'}</strong>
+                <strong>{timeExpired ? t(locale, 'quiz.timeUp') : t(locale, 'quiz.incorrectAnswer')}</strong>
               </div>
               <p className="muted" style={{ margin: 0 }}>
-                Escolha uma opção para continuar:
+                {t(locale, 'quiz.chooseOption')}
               </p>
               {progress.moedasSabedoria < COST_SEGUNDA_CHANCE ||
               (progress.tentativasSegundaChance ?? 0) >= 5 ? (
                 <button className="btn btn-gold btn-full" onClick={handleSecondChanceWithAd}>
-                  <Film size={16} /> Tentar Novamente
+                  <Film size={16} /> {t(locale, 'quiz.tryAgain')}
                 </button>
               ) : (
                 <button className="btn btn-primary btn-full" onClick={handleSecondChanceWithCoins}>
-                  <Coins size={16} /> Tentar ({COST_SEGUNDA_CHANCE}m)
+                  <Coins size={16} /> {t(locale, 'quiz.try')} ({COST_SEGUNDA_CHANCE}m)
                 </button>
               )}
               <button className="btn btn-secondary btn-full" onClick={handleSkipAfterError}>
                 {progress.moedasSabedoria >= skipCost ? (
                   <>
-                    <SkipGoldIcon size={17} /> Pular para Próxima Fase ({skipCost}m)
+                    <SkipGoldIcon size={17} /> {t(locale, 'quiz.nextPhase')} ({skipCost}m)
                   </>
                 ) : (
                   <>
-                    <Film size={15} /> Pular para Próxima Fase
+                    <Film size={15} /> {t(locale, 'quiz.nextPhase')}
                   </>
                 )}
               </button>
@@ -531,8 +533,8 @@ export default function QuizScreen({
                   }}
                 >
                   {outcome.pointsDelta >= 0
-                    ? `Correto! +${outcome.pointsDelta} pts • +${outcome.coinsEarned} moedas`
-                    : `Incorreto (${outcome.pointsDelta} pts)`}
+                    ? `${t(locale, 'quiz.correct')} +${outcome.pointsDelta} ${t(locale, 'quiz.points')} • +${outcome.coinsEarned} ${t(locale, 'quiz.coins')}`
+                    : `${t(locale, 'quiz.incorrect')} (${outcome.pointsDelta} ${t(locale, 'quiz.points')})`}
                 </strong>
                 <span
                   className="badge badge-gold"
@@ -548,14 +550,14 @@ export default function QuizScreen({
 
               {outcome.promotedTo && (
                 <div className="badge badge-gold">
-                  <Trophy size={15} /> Subiu para {outcome.promotedTo.tituloCompleto}
+                  <Trophy size={15} /> {t(locale, 'quiz.promoted')} {outcome.promotedTo.tituloCompletoKey ? `${t(locale, outcome.promotedTo.tituloCompletoKey)} ${outcome.promotedTo.divisao}` : outcome.promotedTo.tituloCompleto}
                   {outcome.earnedInvicto ? ' (Selo Invicto!)' : ''}!
                 </div>
               )}
 
               {outcome.demotedTo && (
                 <div className="badge" style={{ color: 'var(--danger)' }}>
-                  Rebaixado para {outcome.demotedTo.tituloCompleto}
+                  {t(locale, 'quiz.demoted')} {outcome.demotedTo.tituloCompletoKey ? `${t(locale, outcome.demotedTo.tituloCompletoKey)} ${outcome.demotedTo.divisao}` : outcome.demotedTo.tituloCompleto}
                 </div>
               )}
 
@@ -572,10 +574,10 @@ export default function QuizScreen({
                 >
                   <div className="row-center">
                     <ChestIcon size={22} />
-                    <strong>Baú de Sabedoria (Bloco de 25 Fases)!</strong>
+                    <strong>{t(locale, 'quiz.chestTitle')}</strong>
                   </div>
                   <span className="muted">
-                    Você ganhou +{BAU_SABEDORIA_MOEDAS} moedas + 1 dica 50/50 pela sua precisão!
+                    {t(locale, 'quiz.chestReward', { coins: BAU_SABEDORIA_MOEDAS })}
                   </span>
                   {!doubledChest && (
                     <button
@@ -588,7 +590,7 @@ export default function QuizScreen({
                         }
                       }}
                     >
-                      <Film size={16} /> Abrir Baú em Dobro
+                      <Film size={16} /> {t(locale, 'quiz.openChestDouble')}
                     </button>
                   )}
                 </div>
@@ -613,7 +615,7 @@ export default function QuizScreen({
                         }
                       }}
                     >
-                      <Film size={14} /> 2x Moedas (+{REWARD_FASE_ESPECIAL_MOEDAS})
+                      <Film size={14} /> {t(locale, 'quiz.doubleCoins')} (+{REWARD_FASE_ESPECIAL_MOEDAS})
                     </button>
                   )}
                   {!claimedHonorBonus && (
@@ -633,7 +635,7 @@ export default function QuizScreen({
                         }
                       }}
                     >
-                      <Sparkles size={14} /> Honra (+25 pts)
+                      <Sparkles size={14} /> {t(locale, 'quiz.honorBonus')} <strong className="text-gold">(+25)</strong>
                     </button>
                   )}
                 </div>
@@ -654,7 +656,7 @@ export default function QuizScreen({
                   <span className="row-center" style={{ gap: 8 }}>
                     <SparkleStarIcon size={17} />
                     <span>
-                      Bônus de Honra <strong className="text-gold">(+25 pts)</strong>
+                      {t(locale, 'quiz.honorBonus')} <strong className="text-gold">(+25 pts)</strong>
                     </span>
                   </span>
                   <span
@@ -678,7 +680,7 @@ export default function QuizScreen({
                 style={{ justifyContent: 'space-between' }}
               >
                 <CelebrationIcon size={25} />
-                <span className="display-serif">Próxima Fase</span>
+                <span className="display-serif">{t(locale, 'quiz.nextPhaseButton')}</span>
                 <span
                   style={{
                     width: 28,
@@ -699,7 +701,7 @@ export default function QuizScreen({
       )}
 
       {fase === 1 && showQuizTutorial && !loading && question && onFinishQuizTutorial && (
-        <QuizTutorialOverlay onFinish={onFinishQuizTutorial} />
+        <QuizTutorialOverlay locale={locale} onFinish={onFinishQuizTutorial} />
       )}
     </>
   );

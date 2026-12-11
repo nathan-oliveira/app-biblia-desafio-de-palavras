@@ -1,0 +1,342 @@
+[
+  {
+    "id": 901,
+    "fase": 901,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Jeremiah located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jeremiah 1:1",
+    "curiosidade": "Jeremiah has 52 chapter(s). Announced the New Covenant and exile in Babylon."
+  },
+  {
+    "id": 902,
+    "fase": 902,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Daniel located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel has 12 chapter(s). It combines history in Babylon with prophetic visions."
+  },
+  {
+    "id": 903,
+    "fase": 903,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Ask, and it will be given to you; seek, and       . (Change #903)",
+    "alternativas": [
+      "They'll run away",
+      "You'll find",
+      "They'll rest",
+      "They'll sing"
+    ],
+    "correta": 1,
+    "referencia": "Matthew 7:7",
+    "curiosidade": "Verse recorded at Matthew 7:7, much used for edification and memorization."
+  },
+  {
+    "id": 904,
+    "fase": 904,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Malachi located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Malachi 1:1",
+    "curiosidade": "Malachi has 4 chapter(s). It's the last book of the Old Testament."
+  },
+  {
+    "id": 905,
+    "fase": 905,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Matthew located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Matthew 1:1",
+    "curiosidade": "Matthew has 28 chapter(s). He presents Jesus as the promised King and brings the Sermon on the Mount."
+  },
+  {
+    "id": 906,
+    "fase": 906,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 906]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 907,
+    "fase": 907,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is Luke’s book located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Luke 1:1",
+    "curiosidade": "Luke has 24 chapter(s). Written by a doctor, it highlights Jesus ’ compassion for all."
+  },
+  {
+    "id": 908,
+    "fase": 908,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "We know that God acts in all things for the         of those who love him. (Change #908)",
+    "alternativas": [
+      "Fine.",
+      "fear",
+      "tiredness",
+      "silence"
+    ],
+    "correta": 0,
+    "referencia": "Romans 8:28",
+    "curiosidade": "Verse recorded in Romans 8:28, much used for edification and memorization."
+  },
+  {
+    "id": 909,
+    "fase": 909,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Acts of the Apostles located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Acts of the Apostles 1:1",
+    "curiosidade": "Acts of the Apostles has 28 chapter(s). It narrates the birth of the Church and missionary journeys."
+  },
+  {
+    "id": 910,
+    "fase": 910,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Romans located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Romans 1:1",
+    "curiosidade": "Romans has 16 chapter(s). It deeply explains justification by faith."
+  },
+  {
+    "id": 911,
+    "fase": 911,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of 1 Corinthians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "1 Corinthians 1:1",
+    "curiosidade": "1 Corinthians has 16 chapter(s). He directs the Corinthian church on unity, gifts and love."
+  },
+  {
+    "id": 912,
+    "fase": 912,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 2 Corinthians located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "2 Corinthians 1:1",
+    "curiosidade": "2 Corinthians has 13 chapter(s). It shows Paul’s pastoral heart amid tribulations."
+  },
+  {
+    "id": 913,
+    "fase": 913,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "Put on the whole        of God, so you can stand against the devil's trap. (Change #913)",
+    "alternativas": [
+      "crown",
+      "tunic",
+      "cover",
+      "armor"
+    ],
+    "correta": 3,
+    "referencia": "Ephesians 6:11",
+    "curiosidade": "Verse recorded in Ephesians 6:11, much used for edification and memorization."
+  },
+  {
+    "id": 914,
+    "fase": 914,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Ephesians located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Ephesians 1:1",
+    "curiosidade": "Ephesians has 6 chapter(s). It presents the armor of God and the unity of the Church."
+  },
+  {
+    "id": 915,
+    "fase": 915,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Philippians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Philippians 1:1",
+    "curiosidade": "Philippians has 4 chapter(s). It's known as the letter of joy."
+  },
+  {
+    "id": 916,
+    "fase": 916,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 916]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 917,
+    "fase": 917,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of 1 Thessalonians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Thessalonians 1:1",
+    "curiosidade": "1 Thessalonians has 5 chapter(s). Encourage Christians about Jesus ’ return."
+  },
+  {
+    "id": 918,
+    "fase": 918,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "Blessed is the man who does not walk according to the counsel of the      . (Change #918)",
+    "alternativas": [
+      "wise",
+      "scribes",
+      "Godless",
+      "kings"
+    ],
+    "correta": 2,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Verse recorded at Psalm 1:1, much used for edification and memorization."
+  },
+  {
+    "id": 919,
+    "fase": 919,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Titus located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Titus 1:1",
+    "curiosidade": "Titus has 3 chapter(s). Guides good works and organization of churches in Crete."
+  },
+  {
+    "id": 920,
+    "fase": 920,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Philemon located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Philemon 1:1",
+    "curiosidade": "Philemon has 1 chapter(s). Ask forgiveness and Christian welcome for Onesimus."
+  }
+]

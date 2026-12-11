@@ -11,9 +11,11 @@ import { PlayerProgress } from '../types/game';
 import LionMascot from './LionMascot';
 import { MapLandmark } from './MapLandmark';
 import MenuGuideCard, { TourCloseButton } from './MenuGuideCard';
+import { getLocalizedCityName, getLocalizedCitySubtitle, AppLocale, getMapChapterLabel, getMapChapterTitle, t } from '../i18n';
 
 interface JourneyMapModalProps {
   progress: PlayerProgress;
+  locale: AppLocale;
   showGuide: boolean;
   highlightClose?: boolean;
   onDismissGuide: () => void;
@@ -23,6 +25,7 @@ interface JourneyMapModalProps {
 
 export default function JourneyMapModal({
   progress,
+  locale,
   showGuide,
   highlightClose = false,
   onDismissGuide,
@@ -103,20 +106,20 @@ export default function JourneyMapModal({
         >
           <div className="row-between">
             <div className="row-center">
-              <TourCloseButton onClick={onClose} highlight={highlightClose} ariaLabel="Voltar" />
+              <TourCloseButton onClick={onClose} highlight={highlightClose} ariaLabel={t(locale, 'map.back')} />
               <div>
                 <div className="row-center">
                   <CompassGoldIcon size={20} />
-                  <h2 className="title-gold" style={{ margin: 0, fontSize: '1.12em' }}>O Caminho</h2>
+                  <h2 className="title-gold" style={{ margin: 0, fontSize: '1.12em' }}>{t(locale, 'map.title')}</h2>
                 </div>
                 <span className="muted" style={{ fontSize: '0.78em' }}>
-                  {activeChapterInfo.title}
+                  {getMapChapterTitle(locale, selectedChapter)}
                 </span>
               </div>
             </div>
 
             <span className="hud-pill hud-pill-gold tabular" style={{ fontSize: '0.78em' }}>
-              {completedCitiesCount} de {BIBLICAL_CITIES.length} cidades
+              {t(locale, 'map.citiesCount', { completed: completedCitiesCount, total: BIBLICAL_CITIES.length })}
             </span>
           </div>
 
@@ -145,7 +148,7 @@ export default function JourneyMapModal({
                       }
                     }}
                   >
-                    <span>{chap.shortLabel}</span>
+                    <span>{getMapChapterLabel(locale, chap.id)}</span>
                     {isVisitedTab && <Check size={13} strokeWidth={2.8} />}
                   </button>
                   {isHighlightedTab && (
@@ -185,14 +188,15 @@ export default function JourneyMapModal({
 
           {showGuide && (
             <MenuGuideCard
+              locale={locale}
               icon={<CompassGoldIcon size={20} />}
-              title="Como funciona O Caminho"
+              title={t(locale, 'map.guideTitle')}
               tips={[
                 nextGuideMapId
-                  ? `Toque na aba "${MAP_CHAPTERS.find((m) => m.id === nextGuideMapId)?.shortLabel}" acima para conhecer os 3 mapas.`
-                  : 'Você explorou os 3 mapas: Jesus, Apóstolos e Profetas (30 cidades ao todo)!',
-                'O leãozinho mostra em qual cidade você está agora; cada cidade tem 30 fases.',
-                'Toque em qualquer cidade desbloqueada para ver detalhes ou no botão dourado abaixo para jogar.',
+                  ? t(locale, 'map.guideTab', { label: getMapChapterLabel(locale, nextGuideMapId) })
+                  : t(locale, 'map.guideVisited'),
+                t(locale, 'map.guideLion'),
+                t(locale, 'map.guideUnlocked'),
               ]}
               showDismissArrow={allMapsVisited}
               onDismiss={onDismissGuide}
@@ -337,7 +341,7 @@ export default function JourneyMapModal({
                         marginBottom: 2,
                       }}
                     >
-                      <PlayBadgeIcon size={14} dark /> CONTINUAR AQUI
+                      <PlayBadgeIcon size={14} dark /> {t(locale, 'map.continueHere')}
                     </button>
                   )}
 
@@ -350,7 +354,7 @@ export default function JourneyMapModal({
                         setPreviewCity(city);
                       }
                     }}
-                    aria-label={city.name}
+                    aria-label={getLocalizedCityName(locale, city.id)}
                     style={{
                       width: isCurrent ? 54 : 34,
                       height: isCurrent ? 54 : 34,
@@ -405,9 +409,9 @@ export default function JourneyMapModal({
                       whiteSpace: 'nowrap',
                     }}
                   >
-                    <div style={{ fontWeight: 800, fontSize: '0.76em' }}>{city.name}</div>
+                    <div style={{ fontWeight: 800, fontSize: '0.76em' }}>{getLocalizedCityName(locale, city.id)}</div>
                     <div style={{ fontSize: '0.64em', opacity: 0.78 }}>
-                      Fases {city.startPhase}–{city.endPhase}
+                      {t(locale, 'map.phases', { start: city.startPhase, end: city.endPhase })}
                     </div>
                   </div>
                 </div>
@@ -431,7 +435,7 @@ export default function JourneyMapModal({
           >
             <div className="row-between">
               <strong>
-                {previewCity.order}. {previewCity.name}
+                {previewCity.order}. {getLocalizedCityName(locale, previewCity.id)}
               </strong>
               <button
                 className="icon-circle-btn"
@@ -442,7 +446,7 @@ export default function JourneyMapModal({
               </button>
             </div>
             <p className="muted" style={{ margin: '4px 0 0', fontSize: '0.82em' }}>
-              {previewCity.subtitle} • Fases {previewCity.startPhase}–{previewCity.endPhase}
+              {getLocalizedCitySubtitle(locale, previewCity.id)} • {t(locale, 'map.phases', { start: previewCity.startPhase, end: previewCity.endPhase })}
             </p>
           </div>
         )}
@@ -454,7 +458,7 @@ export default function JourneyMapModal({
             onClose();
             onPlayFromMap();
           }}
-          aria-label="Jogar fase atual"
+          aria-label={t(locale, 'map.playCurrent')}
           style={{
             position: 'absolute',
             right: 16,

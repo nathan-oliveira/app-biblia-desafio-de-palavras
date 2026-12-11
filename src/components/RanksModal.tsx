@@ -4,9 +4,11 @@ import { PlayerProgress } from '../types/game';
 import { TrophyGoldIcon } from './GameIcons';
 import MenuGuideCard, { TourCloseButton } from './MenuGuideCard';
 import RankEmblem from './RankEmblem';
+import { AppLocale, getRankVisual, t } from '../i18n';
 
 interface RanksModalProps {
   progress: PlayerProgress;
+  locale: AppLocale;
   showGuide: boolean;
   highlightClose?: boolean;
   onDismissGuide: () => void;
@@ -15,6 +17,7 @@ interface RanksModalProps {
 
 export default function RanksModal({
   progress,
+  locale,
   showGuide,
   highlightClose = false,
   onDismissGuide,
@@ -26,24 +29,25 @@ export default function RanksModal({
         <div className="row-between">
           <div className="row-center">
             <TrophyGoldIcon size={22} />
-            <h2 className="title-gold" style={{ margin: 0, fontSize: '1.14em' }}>Patentes (21 Níveis)</h2>
+            <h2 className="title-gold" style={{ margin: 0, fontSize: '1.14em' }}>{t(locale, 'ranks.title')}</h2>
           </div>
-          <TourCloseButton onClick={onClose} highlight={highlightClose} ariaLabel="Fechar" />
+          <TourCloseButton onClick={onClose} highlight={highlightClose} ariaLabel={t(locale, 'common.close')} />
         </div>
 
         <p className="muted" style={{ margin: 0 }}>
-          Sua pontuação atual: <strong className="tabular">{progress.pontosPatente} pts</strong>.
-          Ao subir de patente, você ganha 2 rodadas de proteção contra rebaixamento.
+          {t(locale, 'ranks.currentPoints', { points: progress.pontosPatente })}
+          {' '}{t(locale, 'ranks.protection')}
         </p>
 
         {showGuide && (
           <MenuGuideCard
+            locale={locale}
             icon={<TrophyGoldIcon size={20} />}
-            title="Como funcionam as Patentes"
+            title={t(locale, 'ranks.guideTitle')}
             tips={[
-              'São 21 níveis bíblicos — de Ouvinte I até Guardião da Palavra.',
-              'Acertar perguntas soma pontos de patente; errar sem proteção pode reduzir pontos.',
-              'Ao subir de nível você ganha 2 rodadas de proteção e pode conquistar o selo Invicto.',
+              t(locale, 'ranks.guide1'),
+              t(locale, 'ranks.guide2'),
+              t(locale, 'ranks.guide3'),
             ]}
             onDismiss={onDismissGuide}
           />
@@ -74,11 +78,11 @@ export default function RanksModal({
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <div className="row-between">
                       <div className="row-center" style={{ flexWrap: 'wrap' }}>
-                        <strong>{r.tituloCompleto}</strong>
-                        {isCurrent && <span className="badge badge-success">Atual</span>}
+                        <strong>{r.tituloCompletoKey ? `${t(locale, r.tituloCompletoKey)} ${r.divisao}` : r.tituloCompleto}</strong>
+                        {isCurrent && <span className="badge badge-success">{t(locale, 'ranks.current')}</span>}
                         {isInvicto && (
                           <span className="badge badge-gold">
-                            <ShieldCheck size={13} /> Invicto
+                            <ShieldCheck size={13} /> {t(locale, 'ranks.invincible')}
                           </span>
                         )}
                       </div>
@@ -87,7 +91,7 @@ export default function RanksModal({
                       </span>
                     </div>
                     <div className="muted" style={{ marginTop: 2, fontSize: '0.78em' }}>
-                      {r.visual}
+                      {r.visualKey ? t(locale, r.visualKey) : getRankVisual(locale, r.id)}
                     </div>
                   </div>
                 </div>

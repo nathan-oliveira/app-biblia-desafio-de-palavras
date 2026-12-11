@@ -6,6 +6,7 @@ import {
   InterstitialAdPluginEvents,
   RewardAdPluginEvents,
 } from '@capacitor-community/admob';
+import { getAdmobText, normalizeLocale, AppLocale } from '../i18n';
 
 // Deixe false nos testes; mude para true e preencha os IDs reais do painel AdMob antes de gerar o .aab final.
 const IS_PROD_ADS = false;
@@ -230,9 +231,8 @@ export async function showRewardedAd(): Promise<boolean> {
   }
 
   if (typeof navigator !== 'undefined' && navigator.onLine === false) {
-    window.alert(
-      'Sem conexão com a internet. Ligue o Wi-Fi ou os Dados Móveis para assistir ao anúncio.'
-    );
+    const locale = getAdmobLocale();
+    window.alert(getAdmobText(locale, 'offline'));
     return false;
   }
 
@@ -244,9 +244,8 @@ export async function showRewardedAd(): Promise<boolean> {
       ready = await prepareRewarded();
     }
     if (!ready) {
-      window.alert(
-        `Anúncio indisponível no momento. Verifique sua conexão com a internet.${lastAdError ? `\n(${lastAdError})` : ''}`
-      );
+      const locale = getAdmobLocale();
+      window.alert(`${getAdmobText(locale, 'unavailable')}${lastAdError ? `\n(${lastAdError})` : ''}`);
       return false;
     }
 
@@ -287,7 +286,17 @@ export async function showRewardedAd(): Promise<boolean> {
   } catch (err) {
     rewardedReady = false;
     const msg = err instanceof Error ? err.message : String(err);
-    window.alert(`Erro ao abrir anúncio: ${msg}`);
+    const locale = getAdmobLocale();
+    window.alert(`${getAdmobText(locale, 'openError')}: ${msg}`);
     return false;
+  }
+}
+
+function getAdmobLocale(): AppLocale {
+  try {
+    const saved = JSON.parse(localStorage.getItem('biblia_desafio_save_v1') || '{}');
+    return normalizeLocale(saved?.configuracoes?.idioma) ?? normalizeLocale(navigator.language) ?? 'pt-BR';
+  } catch {
+    return 'pt-BR';
   }
 }

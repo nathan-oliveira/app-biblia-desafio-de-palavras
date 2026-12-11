@@ -1,0 +1,5102 @@
+[
+  {
+    "id": 301,
+    "fase": 301,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Romans located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Romans 1:1",
+    "curiosidade": "Romans has 16 chapter(s). It deeply explains justification by faith."
+  },
+  {
+    "id": 302,
+    "fase": 302,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Romans ranked?",
+    "alternativas": [
+      "Gospels",
+      "Kings and Prophets",
+      "Cards",
+      "Pentateuch"
+    ],
+    "correta": 2,
+    "referencia": "Romans (New Testament)",
+    "curiosidade": "It deeply explains justification by faith."
+  },
+  {
+    "id": 303,
+    "fase": 303,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 2,
+    "pergunta": "Consecrate everything you do to the Lord, and your                                                                                                                                                                                                                                                       (Change #303)",
+    "alternativas": [
+      "goods",
+      "plan",
+      "enemies",
+      "dreams"
+    ],
+    "correta": 1,
+    "referencia": "Proverbs 16:3",
+    "curiosidade": "Verse recorded at Proverbs 16:3, much used for building and memorizing."
+  },
+  {
+    "id": 304,
+    "fase": 304,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group the book of 2 Is Corinthians ranked?",
+    "alternativas": [
+      "Cards",
+      "Pentateuch",
+      "Gospels",
+      "Kings and Prophets"
+    ],
+    "correta": 0,
+    "referencia": "2 Corinthians (New Testament)",
+    "curiosidade": "It shows Paul’s pastoral heart amid tribulations."
+  },
+  {
+    "id": 305,
+    "fase": 305,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Ephesians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Ephesians 1:1",
+    "curiosidade": "Ephesians has 6 chapter(s). It presents the armor of God and the unity of the Church."
+  },
+  {
+    "id": 306,
+    "fase": 306,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 306]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 307,
+    "fase": 307,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Colossians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Colossians 1:1",
+    "curiosidade": "Colossians have 4 chapter(s). It exalts Christ's supremacy over all creation."
+  },
+  {
+    "id": 308,
+    "fase": 308,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Blessed are the peacemakers, for they shall be called God. (Change #308)",
+    "alternativas": [
+      "children",
+      "Judges",
+      "angels",
+      "masters"
+    ],
+    "correta": 0,
+    "referencia": "Matthew 5:9",
+    "curiosidade": "Verse recorded in Matthew 5:9, much used for edification and memorization."
+  },
+  {
+    "id": 309,
+    "fase": 309,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Timothy located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Timothy 1:1",
+    "curiosidade": "1 Timothy has 6 chapter(s). It brings practical advice for church leadership."
+  },
+  {
+    "id": 310,
+    "fase": 310,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible Group the Book of 1 Is Timothy classified?",
+    "alternativas": [
+      "Gospels",
+      "Kings and Prophets",
+      "Cards",
+      "Pentateuch"
+    ],
+    "correta": 2,
+    "referencia": "1 Timothy (New Testament)",
+    "curiosidade": "It brings practical advice for church leadership."
+  },
+  {
+    "id": 311,
+    "fase": 311,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Philemon located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Philemon 1:1",
+    "curiosidade": "Philemon has 1 chapter(s). Ask forgiveness and Christian welcome for Onesimus."
+  },
+  {
+    "id": 312,
+    "fase": 312,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which Bible group is the book of Philemon ranked?",
+    "alternativas": [
+      "Cards",
+      "Pentateuch",
+      "Gospels",
+      "Kings and Prophets"
+    ],
+    "correta": 0,
+    "referencia": "Philemon (New Testament)",
+    "curiosidade": "Ask forgiveness and Christian welcome for Onesimus."
+  },
+  {
+    "id": 313,
+    "fase": 313,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "I'm the good shepherd. The good shepherd gives his life for      . (Change #313)",
+    "alternativas": [
+      "cities",
+      "trees",
+      "laws",
+      "sheep"
+    ],
+    "correta": 3,
+    "referencia": "John 10:11",
+    "curiosidade": "Verse recorded in John 10:11, much used for edification and memorization."
+  },
+  {
+    "id": 314,
+    "fase": 314,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of James ranked?",
+    "alternativas": [
+      "Gospels",
+      "Kings and Prophets",
+      "Cards",
+      "Pentateuch"
+    ],
+    "correta": 2,
+    "referencia": "James (New Testament)",
+    "curiosidade": "It teaches that true faith is manifested in works."
+  },
+  {
+    "id": 315,
+    "fase": 315,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 John located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "1 John 1:1",
+    "curiosidade": "1 John has 5 chapter(s). It reaffirms that God is love and light."
+  },
+  {
+    "id": 316,
+    "fase": 316,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 316]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 317,
+    "fase": 317,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Revelation located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Revelation 1:1",
+    "curiosidade": "Revelation has 22 chapter(s). It is the prophetic book that closes the New Testament."
+  },
+  {
+    "id": 318,
+    "fase": 318,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "For you are saved by      , through faith. (Change #318)",
+    "alternativas": [
+      "law",
+      "fame",
+      "Grace",
+      "force"
+    ],
+    "correta": 2,
+    "referencia": "Ephesians 2:8",
+    "curiosidade": "Verse recorded in Ephesians 2:8, much used for edification and memorization."
+  },
+  {
+    "id": 319,
+    "fase": 319,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Exodus located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Exodus 1:1",
+    "curiosidade": "Exodus has 40 chapter(s). It reports Israel’s deliverance from Egypt and the surrender of the Law."
+  },
+  {
+    "id": 320,
+    "fase": 320,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Exodus ranked?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Cards",
+      "Kings and Prophets"
+    ],
+    "correta": 0,
+    "referencia": "Exodus (Old Testament)",
+    "curiosidade": "It reports Israel’s deliverance from Egypt and the surrender of the Law."
+  },
+  {
+    "id": 321,
+    "fase": 321,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Numbers located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Numbers 1:1",
+    "curiosidade": "Numbers have 36 chapter(s). It describes the censuses and the pilgrimage through the desert."
+  },
+  {
+    "id": 322,
+    "fase": 322,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Numbers ranked?",
+    "alternativas": [
+      "Cards",
+      "Kings and Prophets",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 2,
+    "referencia": "Numbers (Old Testament)",
+    "curiosidade": "It describes the censuses and the pilgrimage through the desert."
+  },
+  {
+    "id": 323,
+    "fase": 323,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Behold, I am at        and knock; if anyone hears my voice and opens, I will come in. (Change #323)",
+    "alternativas": [
+      "square",
+      "port",
+      "window",
+      "road"
+    ],
+    "correta": 1,
+    "referencia": "Revelation 3:20",
+    "curiosidade": "Verse recorded in Revelation 3:20, much used for edification and memorization."
+  },
+  {
+    "id": 324,
+    "fase": 324,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which Bible group is the book of Joshua ranked?",
+    "alternativas": [
+      "History",
+      "Pentateuch",
+      "Gospels",
+      "Cards"
+    ],
+    "correta": 0,
+    "referencia": "Joshua (Old Testament)",
+    "curiosidade": "It narrates the conquest and division of the Promised Land."
+  },
+  {
+    "id": 325,
+    "fase": 325,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Ruth located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Ruth 1:1",
+    "curiosidade": "Ruth has 4 chapter(s). It shows Ruth's faithfulness and Boaz's ransom."
+  },
+  {
+    "id": 326,
+    "fase": 326,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 326]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 327,
+    "fase": 327,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which Bible group is the book of Nehemiah ranked?",
+    "alternativas": [
+      "Cards",
+      "History",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "Nehemiah (Old Testament)",
+    "curiosidade": "It describes the reconstruction of the walls of Jerusalem."
+  },
+  {
+    "id": 328,
+    "fase": 328,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "Because the Lord is good, and eternal his       . (Change #328)",
+    "alternativas": [
+      "mercy",
+      "anger",
+      "city",
+      "crown"
+    ],
+    "correta": 0,
+    "referencia": "Psalms 100:5",
+    "curiosidade": "Verse recorded at Psalms 100:5, much used for edification and memorization."
+  },
+  {
+    "id": 329,
+    "fase": 329,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of 2 Kings located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "2 Kings 1:1",
+    "curiosidade": "2 Kings has 25 chapter(s). He narrates the miracles of Elisha and the exile of the kingdoms."
+  },
+  {
+    "id": 330,
+    "fase": 330,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ezra located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra has 10 chapter(s). It reports the return of exile and the reconstruction of the Temple."
+  },
+  {
+    "id": 331,
+    "fase": 331,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Ecclesiastes located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Ecclesiastes 1:1",
+    "curiosidade": "Ecclesiastes has 12 chapter(s). It reflects on the meaning of life under the sun."
+  },
+  {
+    "id": 332,
+    "fase": 332,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Esther located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Esther 1:1",
+    "curiosidade": "Esther has 10 chapter(s). Narrates the deliverance of the Jews in Persia."
+  },
+  {
+    "id": 333,
+    "fase": 333,
+    "tipo": "complete_versiculo",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "Because I know the plans I have for you, plans to make you      . (Change #333)",
+    "alternativas": [
+      "Forget it",
+      "fear",
+      "run away",
+      "prosper"
+    ],
+    "correta": 3,
+    "referencia": "Jeremiah 29:11",
+    "curiosidade": "Verse recorded in Jeremiah 29:11, much used for edification and memorization."
+  },
+  {
+    "id": 334,
+    "fase": 334,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Job ranked?",
+    "alternativas": [
+      "Gospels",
+      "Cards",
+      "Poetics",
+      "Pentateuch"
+    ],
+    "correta": 2,
+    "referencia": "Job (Old Testament)",
+    "curiosidade": "Deal with perseverance in the face of suffering."
+  },
+  {
+    "id": 335,
+    "fase": 335,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Jonah located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Jonah 1:1",
+    "curiosidade": "Jonah has 4 chapter(s). It shows the mercy of God reaching the city of Nineveh."
+  },
+  {
+    "id": 336,
+    "fase": 336,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 336]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 337,
+    "fase": 337,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Malachi ranked?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Cards",
+      "Kings and Prophets"
+    ],
+    "correta": 3,
+    "referencia": "Malachi (Old Testament)",
+    "curiosidade": "It's the last book of the Old Testament."
+  },
+  {
+    "id": 338,
+    "fase": 338,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "And here I am with you all       , until the end of time. (Change #338)",
+    "alternativas": [
+      "Saturdays",
+      "years",
+      "days",
+      "months"
+    ],
+    "correta": 2,
+    "referencia": "Matthew 28:20",
+    "curiosidade": "Verse recorded in Matthew 28:20, much used for edification and memorization."
+  },
+  {
+    "id": 339,
+    "fase": 339,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Daniel located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel has 12 chapter(s). It combines history in Babylon with prophetic visions."
+  },
+  {
+    "id": 340,
+    "fase": 340,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Galatians located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Galatians 1:1",
+    "curiosidade": "Galatians has 6 chapter(s). It highlights Christian freedom and the fruit of the Spirit."
+  },
+  {
+    "id": 341,
+    "fase": 341,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Acts of the Apostles located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Acts of the Apostles 1:1",
+    "curiosidade": "Acts of the Apostles has 28 chapter(s). It narrates the birth of the Church and missionary journeys."
+  },
+  {
+    "id": 342,
+    "fase": 342,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Matthew located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Matthew 1:1",
+    "curiosidade": "Matthew has 28 chapter(s). He presents Jesus as the promised King and brings the Sermon on the Mount."
+  },
+  {
+    "id": 343,
+    "fase": 343,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Because we live by      , not by what we see. (Change #343)",
+    "alternativas": [
+      "gold",
+      "faith",
+      "luck",
+      "force"
+    ],
+    "correta": 1,
+    "referencia": "2 Corinthians 5:7",
+    "curiosidade": "Verse 2 Corinthians 5:7, much used for edification and memorization."
+  },
+  {
+    "id": 344,
+    "fase": 344,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Mark ranked?",
+    "alternativas": [
+      "Gospels",
+      "Pentateuch",
+      "Cards",
+      "Kings and Prophets"
+    ],
+    "correta": 0,
+    "referencia": "Mark (New Testament)",
+    "curiosidade": "It is the shortest and most dynamic Gospel, highlighting the actions of Jesus."
+  },
+  {
+    "id": 345,
+    "fase": 345,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Peter located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Peter 1:1",
+    "curiosidade": "1 Peter has 5 chapter(s). It strengthens Christians facing persecution."
+  },
+  {
+    "id": 346,
+    "fase": 346,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 346]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 347,
+    "fase": 347,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Ephesians ranked?",
+    "alternativas": [
+      "Kings and Prophets",
+      "Cards",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "Ephesians (New Testament)",
+    "curiosidade": "It presents the armor of God and the unity of the Church."
+  },
+  {
+    "id": 348,
+    "fase": 348,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Throw all your        on him, because he's been taking care of you. (Change #348)",
+    "alternativas": [
+      "anxiety",
+      "vanity",
+      "wealth",
+      "guilt"
+    ],
+    "correta": 0,
+    "referencia": "1 Peter 5:7",
+    "curiosidade": "Verse 1 Peter 5:7, much used for edification and memorization."
+  },
+  {
+    "id": 349,
+    "fase": 349,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of 2 Corinthians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "2 Corinthians 1:1",
+    "curiosidade": "2 Corinthians has 13 chapter(s). It shows Paul’s pastoral heart amid tribulations."
+  },
+  {
+    "id": 350,
+    "fase": 350,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Judges located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Judges 1:1",
+    "curiosidade": "Judges have 21 chapter(s). Presents leaders like Deborah, Gideon and Samson."
+  },
+  {
+    "id": 351,
+    "fase": 351,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Titus located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Titus 1:1",
+    "curiosidade": "Titus has 3 chapter(s). Guides good works and organization of churches in Crete."
+  },
+  {
+    "id": 352,
+    "fase": 352,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Philippians located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Philippians 1:1",
+    "curiosidade": "Philippians has 4 chapter(s). It's known as the letter of joy."
+  },
+  {
+    "id": 353,
+    "fase": 353,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "God is our refuge and strength, well present in anguish. (Change #353)",
+    "alternativas": [
+      "Judge",
+      "path",
+      "treasure",
+      "help"
+    ],
+    "correta": 3,
+    "referencia": "Psalms 46:1",
+    "curiosidade": "Verse recorded in Psalms 46:1, much used for edification and memorization."
+  },
+  {
+    "id": 354,
+    "fase": 354,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which Bible group is the book of Colossians ranked?",
+    "alternativas": [
+      "Gospels",
+      "Kings and Prophets",
+      "Cards",
+      "Pentateuch"
+    ],
+    "correta": 2,
+    "referencia": "Colossians (New Testament)",
+    "curiosidade": "It exalts Christ's supremacy over all creation."
+  },
+  {
+    "id": 355,
+    "fase": 355,
+    "tipo": "quiz",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Psalms located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Psalms have 150 chapter(s). It is the largest book in the Bible in number of chapters."
+  },
+  {
+    "id": 356,
+    "fase": 356,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 356]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 357,
+    "fase": 357,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which Bible Group the Book of 1 Is John classified?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Kings and Prophets",
+      "Cards"
+    ],
+    "correta": 3,
+    "referencia": "1 John (New Testament)",
+    "curiosidade": "It reaffirms that God is love and light."
+  },
+  {
+    "id": 358,
+    "fase": 358,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "Strong tower is the name of the Lord; to it runs the        and is safe. (Change #358)",
+    "alternativas": [
+      "strong",
+      "king",
+      "fair",
+      "rich"
+    ],
+    "correta": 2,
+    "referencia": "Proverbs 18:10",
+    "curiosidade": "Verse recorded at Proverbs 18:10, much used for edification and memorization."
+  },
+  {
+    "id": 359,
+    "fase": 359,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of James located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "James 1:1",
+    "curiosidade": "James has 5 chapter(s). It teaches that true faith is manifested in works."
+  },
+  {
+    "id": 360,
+    "fase": 360,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is Luke’s book located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Luke 1:1",
+    "curiosidade": "Luke has 24 chapter(s). Written by a doctor, it highlights Jesus ’ compassion for all."
+  },
+  {
+    "id": 361,
+    "fase": 361,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Leviticus located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Leviticus 1:1",
+    "curiosidade": "Leviticus has 27 chapter(s). It brings guidance on holiness, offerings and sacred feasts."
+  },
+  {
+    "id": 362,
+    "fase": 362,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Judas located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas has 1 chapter(s). He exhorts the faithful to battle for faith given to the saints."
+  },
+  {
+    "id": 363,
+    "fase": 363,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Ask, and it will be given to you; seek, and       . (Change #363)",
+    "alternativas": [
+      "They'll run away",
+      "You'll find",
+      "They'll rest",
+      "They'll sing"
+    ],
+    "correta": 1,
+    "referencia": "Matthew 7:7",
+    "curiosidade": "Verse recorded at Matthew 7:7, much used for edification and memorization."
+  },
+  {
+    "id": 364,
+    "fase": 364,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Revelation ranked?",
+    "alternativas": [
+      "Apocalypse",
+      "Pentateuch",
+      "Gospels",
+      "Cards"
+    ],
+    "correta": 0,
+    "referencia": "Revelation (New Testament)",
+    "curiosidade": "It is the prophetic book that closes the New Testament."
+  },
+  {
+    "id": 365,
+    "fase": 365,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of 1 Thessalonians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Thessalonians 1:1",
+    "curiosidade": "1 Thessalonians has 5 chapter(s). Encourage Christians about Jesus ’ return."
+  },
+  {
+    "id": 366,
+    "fase": 366,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 366]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 367,
+    "fase": 367,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Ruth ranked?",
+    "alternativas": [
+      "Cards",
+      "History",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "Ruth (Old Testament)",
+    "curiosidade": "It shows Ruth's faithfulness and Boaz's ransom."
+  },
+  {
+    "id": 368,
+    "fase": 368,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "We know that God acts in all things for the         of those who love him. (Change #368)",
+    "alternativas": [
+      "Fine.",
+      "fear",
+      "tiredness",
+      "silence"
+    ],
+    "correta": 0,
+    "referencia": "Romans 8:28",
+    "curiosidade": "Verse recorded in Romans 8:28, much used for edification and memorization."
+  },
+  {
+    "id": 369,
+    "fase": 369,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Joshua located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Joshua 1:1",
+    "curiosidade": "Joshua has 24 chapter(s). It narrates the conquest and division of the Promised Land."
+  },
+  {
+    "id": 370,
+    "fase": 370,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of James located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "James 1:1",
+    "curiosidade": "James has 5 chapter(s). It teaches that true faith is manifested in works."
+  },
+  {
+    "id": 371,
+    "fase": 371,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of 1 Peter located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "1 Peter 1:1",
+    "curiosidade": "1 Peter has 5 chapter(s). It strengthens Christians facing persecution."
+  },
+  {
+    "id": 372,
+    "fase": 372,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Samuel located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel has 31 chapter(s). He reports the transition of the judges to the monarchy with Saul and David."
+  },
+  {
+    "id": 373,
+    "fase": 373,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Put on the whole        of God, so you can stand against the devil's trap. (Change #373)",
+    "alternativas": [
+      "crown",
+      "tunic",
+      "cover",
+      "armor"
+    ],
+    "correta": 3,
+    "referencia": "Ephesians 6:11",
+    "curiosidade": "Verse recorded in Ephesians 6:11, much used for edification and memorization."
+  },
+  {
+    "id": 374,
+    "fase": 374,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of 1 Kings located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "1 Kings 1:1",
+    "curiosidade": "1 Kings has 22 chapter(s). It records the construction of the Temple by Solomon and the ministry of Elijah."
+  },
+  {
+    "id": 375,
+    "fase": 375,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Genesis located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Genesis 1:1",
+    "curiosidade": "Genesis has 50 chapter(s). Narrates the creation of the world, the flood and the patriarchs."
+  },
+  {
+    "id": 376,
+    "fase": 376,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 376]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 377,
+    "fase": 377,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Leviticus located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Leviticus 1:1",
+    "curiosidade": "Leviticus has 27 chapter(s). It brings guidance on holiness, offerings and sacred feasts."
+  },
+  {
+    "id": 378,
+    "fase": 378,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "Blessed is the man who does not walk according to the counsel of the      . (Change #378)",
+    "alternativas": [
+      "wise",
+      "scribes",
+      "Godless",
+      "kings"
+    ],
+    "correta": 2,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Verse recorded at Psalm 1:1, much used for edification and memorization."
+  },
+  {
+    "id": 379,
+    "fase": 379,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Jeremiah located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Jeremiah 1:1",
+    "curiosidade": "Jeremiah has 52 chapter(s). Announced the New Covenant and exile in Babylon."
+  },
+  {
+    "id": 380,
+    "fase": 380,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Joshua located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Joshua 1:1",
+    "curiosidade": "Joshua has 24 chapter(s). It narrates the conquest and division of the Promised Land."
+  },
+  {
+    "id": 381,
+    "fase": 381,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Judges located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Judges 1:1",
+    "curiosidade": "Judges have 21 chapter(s). Presents leaders like Deborah, Gideon and Samson."
+  },
+  {
+    "id": 382,
+    "fase": 382,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Ruth located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Ruth 1:1",
+    "curiosidade": "Ruth has 4 chapter(s). It shows Ruth's faithfulness and Boaz's ransom."
+  },
+  {
+    "id": 383,
+    "fase": 383,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "Trust in the Lord of all your       , and do not lean on your own understanding. (Change #383)",
+    "alternativas": [
+      "time",
+      "heart",
+      "arm",
+      "gold"
+    ],
+    "correta": 1,
+    "referencia": "Proverbs 3:5",
+    "curiosidade": "Verse recorded at Proverbs 3:5, much used for edification and memorization."
+  },
+  {
+    "id": 384,
+    "fase": 384,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Corinthians located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "1 Corinthians 1:1",
+    "curiosidade": "1 Corinthians has 16 chapter(s). He directs the Corinthian church on unity, gifts and love."
+  },
+  {
+    "id": 385,
+    "fase": 385,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of 1 Kings located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Kings 1:1",
+    "curiosidade": "1 Kings has 22 chapter(s). It records the construction of the Temple by Solomon and the ministry of Elijah."
+  },
+  {
+    "id": 386,
+    "fase": 386,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 386]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 387,
+    "fase": 387,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ezra located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra has 10 chapter(s). It reports the return of exile and the reconstruction of the Temple."
+  },
+  {
+    "id": 388,
+    "fase": 388,
+    "tipo": "complete_versiculo",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "Be strong and       ! Don't panic or be discouraged. (Change #388)",
+    "alternativas": [
+      "Brave.",
+      "silent",
+      "fast",
+      "rich"
+    ],
+    "correta": 0,
+    "referencia": "Joshua 1:9",
+    "curiosidade": "Verse recorded at Joshua 1:9, much used for edification and memorization."
+  },
+  {
+    "id": 389,
+    "fase": 389,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Hebrews located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Hebrews 1:1",
+    "curiosidade": "Hebrews has 13 chapter(s). It shows Christ's superiority over the old covenant."
+  },
+  {
+    "id": 390,
+    "fase": 390,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Job located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Job 1:1",
+    "curiosidade": "Job has 42 chapter(s). Deal with perseverance in the face of suffering."
+  },
+  {
+    "id": 391,
+    "fase": 391,
+    "tipo": "quiz",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Psalms located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Psalms have 150 chapter(s). It is the largest book in the Bible in number of chapters."
+  },
+  {
+    "id": 392,
+    "fase": 392,
+    "tipo": "quiz",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Proverbs located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Proverbs 1:1",
+    "curiosidade": "Proverbs has 31 chapter(s). It gathers practical wisdom advice for daily life."
+  },
+  {
+    "id": 393,
+    "fase": 393,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "And they will know the truth, and the truth the      . (Change #393)",
+    "alternativas": [
+      "You'll judge",
+      "You'll hide",
+      "They'll shut up.",
+      "You'll release"
+    ],
+    "correta": 3,
+    "referencia": "John 8:32",
+    "curiosidade": "Verse recorded in John 8:32, much used for edification and memorization."
+  },
+  {
+    "id": 394,
+    "fase": 394,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Deuteronomy located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Deuteronomy 1:1",
+    "curiosidade": "Deuteronomy has 34 chapter(s). It contains Moses' final speeches before his entry into Canaan."
+  },
+  {
+    "id": 395,
+    "fase": 395,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Jeremiah located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Jeremiah 1:1",
+    "curiosidade": "Jeremiah has 52 chapter(s). Announced the New Covenant and exile in Babylon."
+  },
+  {
+    "id": 396,
+    "fase": 396,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 396]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 397,
+    "fase": 397,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Jonah located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jonah 1:1",
+    "curiosidade": "Jonah has 4 chapter(s). It shows the mercy of God reaching the city of Nineveh."
+  },
+  {
+    "id": 398,
+    "fase": 398,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness and       . (Change #398)",
+    "alternativas": [
+      "Hurry",
+      "wealth",
+      "fidelity",
+      "pride"
+    ],
+    "correta": 2,
+    "referencia": "Galatians 5:22",
+    "curiosidade": "Verse recorded in Galatians 5:22, much used for edification and memorization."
+  },
+  {
+    "id": 399,
+    "fase": 399,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Matthew located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Matthew 1:1",
+    "curiosidade": "Matthew has 28 chapter(s). He presents Jesus as the promised King and brings the Sermon on the Mount."
+  },
+  {
+    "id": 400,
+    "fase": 400,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Mark located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Mark 1:1",
+    "curiosidade": "Mark has 16 chapter(s). It is the shortest and most dynamic Gospel, highlighting the actions of Jesus."
+  },
+  {
+    "id": 401,
+    "fase": 401,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is Luke’s book located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Luke 1:1",
+    "curiosidade": "Luke has 24 chapter(s). Written by a doctor, it highlights Jesus ’ compassion for all."
+  },
+  {
+    "id": 402,
+    "fase": 402,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of John located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "John 1:1",
+    "curiosidade": "John has 21 chapter(s). He emphasizes the divinity of Jesus and his seven signs."
+  },
+  {
+    "id": 403,
+    "fase": 403,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Those who do not love do not know God, because God is      . (Change #403)",
+    "alternativas": [
+      "silence",
+      "Love",
+      "rigor",
+      "fear"
+    ],
+    "correta": 1,
+    "referencia": "1 John 4:8",
+    "curiosidade": "Verse 1 John 4:8, much used for edification and memorization."
+  },
+  {
+    "id": 404,
+    "fase": 404,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Romans located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Romans 1:1",
+    "curiosidade": "Romans has 16 chapter(s). It deeply explains justification by faith."
+  },
+  {
+    "id": 405,
+    "fase": 405,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Corinthians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Corinthians 1:1",
+    "curiosidade": "1 Corinthians has 16 chapter(s). He directs the Corinthian church on unity, gifts and love."
+  },
+  {
+    "id": 406,
+    "fase": 406,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 406]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 407,
+    "fase": 407,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Galatians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Galatians 1:1",
+    "curiosidade": "Galatians has 6 chapter(s). It highlights Christian freedom and the fruit of the Spirit."
+  },
+  {
+    "id": 408,
+    "fase": 408,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 3,
+    "pergunta": "He who dwells in the hiding place of the Most High, to the Almighty shall rest. (Change #408)",
+    "alternativas": [
+      "shadow",
+      "port",
+      "table",
+      "front"
+    ],
+    "correta": 0,
+    "referencia": "Psalms 91:1",
+    "curiosidade": "Verse recorded in Psalms 91:1, much used for edification and memorization."
+  },
+  {
+    "id": 409,
+    "fase": 409,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Philippians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Philippians 1:1",
+    "curiosidade": "Philippians has 4 chapter(s). It's known as the letter of joy."
+  },
+  {
+    "id": 410,
+    "fase": 410,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Colossians located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Colossians 1:1",
+    "curiosidade": "Colossians have 4 chapter(s). It exalts Christ's supremacy over all creation."
+  },
+  {
+    "id": 411,
+    "fase": 411,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Thessalonians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "1 Thessalonians 1:1",
+    "curiosidade": "1 Thessalonians has 5 chapter(s). Encourage Christians about Jesus ’ return."
+  },
+  {
+    "id": 412,
+    "fase": 412,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of 1 Timothy located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "1 Timothy 1:1",
+    "curiosidade": "1 Timothy has 6 chapter(s). It brings practical advice for church leadership."
+  },
+  {
+    "id": 413,
+    "fase": 413,
+    "tipo": "complete_versiculo",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "Fear not, for I am with you; be not astonished, for I am your       . (Change #413)",
+    "alternativas": [
+      "brother",
+      "servant",
+      "prophet",
+      "God."
+    ],
+    "correta": 3,
+    "referencia": "Isaiah 41:10",
+    "curiosidade": "Verse recorded at Isaiah 41:10, much used for edification and memorization."
+  },
+  {
+    "id": 414,
+    "fase": 414,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Philemon located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Philemon 1:1",
+    "curiosidade": "Philemon has 1 chapter(s). Ask forgiveness and Christian welcome for Onesimus."
+  },
+  {
+    "id": 415,
+    "fase": 415,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Hebrews located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Hebrews 1:1",
+    "curiosidade": "Hebrews has 13 chapter(s). It shows Christ's superiority over the old covenant."
+  },
+  {
+    "id": 416,
+    "fase": 416,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 416]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 417,
+    "fase": 417,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Peter located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Peter 1:1",
+    "curiosidade": "1 Peter has 5 chapter(s). It strengthens Christians facing persecution."
+  },
+  {
+    "id": 418,
+    "fase": 418,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Come to me, all who are tired and burdened, and I will give you      . (Change #418)",
+    "alternativas": [
+      "fame",
+      "power",
+      "rest",
+      "gold"
+    ],
+    "correta": 2,
+    "referencia": "Matthew 11:28",
+    "curiosidade": "Verse recorded in Matthew 11:28, much used for edification and memorization."
+  },
+  {
+    "id": 419,
+    "fase": 419,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Judas located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas has 1 chapter(s). He exhorts the faithful to battle for faith given to the saints."
+  },
+  {
+    "id": 420,
+    "fase": 420,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Revelation located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Revelation 1:1",
+    "curiosidade": "Revelation has 22 chapter(s). It is the prophetic book that closes the New Testament."
+  },
+  {
+    "id": 421,
+    "fase": 421,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Genesis located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Genesis 1:1",
+    "curiosidade": "Genesis has 50 chapter(s). Narrates the creation of the world, the flood and the patriarchs."
+  },
+  {
+    "id": 422,
+    "fase": 422,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Exodus located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Exodus 1:1",
+    "curiosidade": "Exodus has 40 chapter(s). It reports Israel’s deliverance from Egypt and the surrender of the Law."
+  },
+  {
+    "id": 423,
+    "fase": 423,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Do not conform to the pattern of this world, but transform yourselves by renewing your                                                                                                                                                                                                                                                 (Change #423)",
+    "alternativas": [
+      "voice",
+      "mind",
+      "home",
+      "clothing"
+    ],
+    "correta": 1,
+    "referencia": "Romans 12:2",
+    "curiosidade": "Verse recorded in Romans 12:2, much used for edification and memorization."
+  },
+  {
+    "id": 424,
+    "fase": 424,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Numbers located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Numbers 1:1",
+    "curiosidade": "Numbers have 36 chapter(s). It describes the censuses and the pilgrimage through the desert."
+  },
+  {
+    "id": 425,
+    "fase": 425,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Deuteronomy located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Deuteronomy 1:1",
+    "curiosidade": "Deuteronomy has 34 chapter(s). It contains Moses' final speeches before his entry into Canaan."
+  },
+  {
+    "id": 426,
+    "fase": 426,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 426]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 427,
+    "fase": 427,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Judges located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Judges 1:1",
+    "curiosidade": "Judges have 21 chapter(s). Presents leaders like Deborah, Gideon and Samson."
+  },
+  {
+    "id": 428,
+    "fase": 428,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "If any of you lack       , ask God, who gives it to all freely. (Change #428)",
+    "alternativas": [
+      "wisdom",
+      "wealth",
+      "land",
+      "fame"
+    ],
+    "correta": 0,
+    "referencia": "James 1:5",
+    "curiosidade": "Verse recorded at James 1:5, much used for edification and memorization."
+  },
+  {
+    "id": 429,
+    "fase": 429,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Samuel located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel has 31 chapter(s). He reports the transition of the judges to the monarchy with Saul and David."
+  },
+  {
+    "id": 430,
+    "fase": 430,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 2 Samuel located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel has 24 chapter(s). David's reign over all Israel is told."
+  },
+  {
+    "id": 431,
+    "fase": 431,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Kings located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "1 Kings 1:1",
+    "curiosidade": "1 Kings has 22 chapter(s). It records the construction of the Temple by Solomon and the ministry of Elijah."
+  },
+  {
+    "id": 432,
+    "fase": 432,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of 2 Kings located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "2 Kings 1:1",
+    "curiosidade": "2 Kings has 25 chapter(s). He narrates the miracles of Elisha and the exile of the kingdoms."
+  },
+  {
+    "id": 433,
+    "fase": 433,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "The Lord is my light and my        ; whom will I fear? (Change #433)",
+    "alternativas": [
+      "crown",
+      "wealth",
+      "sword",
+      "salvation"
+    ],
+    "correta": 3,
+    "referencia": "Psalms 27:1",
+    "curiosidade": "Verse recorded at Psalms 27:1, much used for edification and memorization."
+  },
+  {
+    "id": 434,
+    "fase": 434,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Nehemiah located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Nehemiah 1:1",
+    "curiosidade": "Nehemiah has 13 chapter(s). It describes the reconstruction of the walls of Jerusalem."
+  },
+  {
+    "id": 435,
+    "fase": 435,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Esther located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Esther 1:1",
+    "curiosidade": "Esther has 10 chapter(s). Narrates the deliverance of the Jews in Persia."
+  },
+  {
+    "id": 436,
+    "fase": 436,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 436]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 437,
+    "fase": 437,
+    "tipo": "quiz",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Psalms located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Psalms have 150 chapter(s). It is the largest book in the Bible in number of chapters."
+  },
+  {
+    "id": 438,
+    "fase": 438,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 2,
+    "pergunta": "Consecrate everything you do to the Lord, and your                                                                                                                                                                                                                                                       (Change #438)",
+    "alternativas": [
+      "dreams",
+      "goods",
+      "plan",
+      "enemies"
+    ],
+    "correta": 2,
+    "referencia": "Proverbs 16:3",
+    "curiosidade": "Verse recorded at Proverbs 16:3, much used for building and memorizing."
+  },
+  {
+    "id": 439,
+    "fase": 439,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ecclesiastes located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Ecclesiastes 1:1",
+    "curiosidade": "Ecclesiastes has 12 chapter(s). It reflects on the meaning of life under the sun."
+  },
+  {
+    "id": 440,
+    "fase": 440,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Isaiah located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Isaiah 1:1",
+    "curiosidade": "Isaiah has 66 chapter(s). It contains many fulfilled Messianic prophecies in Jesus."
+  },
+  {
+    "id": 441,
+    "fase": 441,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Jeremiah located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jeremiah 1:1",
+    "curiosidade": "Jeremiah has 52 chapter(s). Announced the New Covenant and exile in Babylon."
+  },
+  {
+    "id": 442,
+    "fase": 442,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Daniel located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel has 12 chapter(s). It combines history in Babylon with prophetic visions."
+  },
+  {
+    "id": 443,
+    "fase": 443,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Blessed are the peacemakers, for they shall be called God. (Change #443)",
+    "alternativas": [
+      "masters",
+      "children",
+      "Judges",
+      "angels"
+    ],
+    "correta": 1,
+    "referencia": "Matthew 5:9",
+    "curiosidade": "Verse recorded in Matthew 5:9, much used for edification and memorization."
+  },
+  {
+    "id": 444,
+    "fase": 444,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Malachi located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Malachi 1:1",
+    "curiosidade": "Malachi has 4 chapter(s). It's the last book of the Old Testament."
+  },
+  {
+    "id": 445,
+    "fase": 445,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Matthew located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Matthew 1:1",
+    "curiosidade": "Matthew has 28 chapter(s). He presents Jesus as the promised King and brings the Sermon on the Mount."
+  },
+  {
+    "id": 446,
+    "fase": 446,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 446]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 447,
+    "fase": 447,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is Luke’s book located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Luke 1:1",
+    "curiosidade": "Luke has 24 chapter(s). Written by a doctor, it highlights Jesus ’ compassion for all."
+  },
+  {
+    "id": 448,
+    "fase": 448,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "I'm the good shepherd. The good shepherd gives his life for      . (Change #448)",
+    "alternativas": [
+      "sheep",
+      "cities",
+      "trees",
+      "laws"
+    ],
+    "correta": 0,
+    "referencia": "John 10:11",
+    "curiosidade": "Verse recorded in John 10:11, much used for edification and memorization."
+  },
+  {
+    "id": 449,
+    "fase": 449,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Acts of the Apostles located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Acts of the Apostles 1:1",
+    "curiosidade": "Acts of the Apostles has 28 chapter(s). It narrates the birth of the Church and missionary journeys."
+  },
+  {
+    "id": 450,
+    "fase": 450,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Romans located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Romans 1:1",
+    "curiosidade": "Romans has 16 chapter(s). It deeply explains justification by faith."
+  },
+  {
+    "id": 451,
+    "fase": 451,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Corinthians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "1 Corinthians 1:1",
+    "curiosidade": "1 Corinthians has 16 chapter(s). He directs the Corinthian church on unity, gifts and love."
+  },
+  {
+    "id": 452,
+    "fase": 452,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of 2 Corinthians located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "2 Corinthians 1:1",
+    "curiosidade": "2 Corinthians has 13 chapter(s). It shows Paul’s pastoral heart amid tribulations."
+  },
+  {
+    "id": 453,
+    "fase": 453,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "For you are saved by      , through faith. (Change #453)",
+    "alternativas": [
+      "force",
+      "law",
+      "fame",
+      "Grace"
+    ],
+    "correta": 3,
+    "referencia": "Ephesians 2:8",
+    "curiosidade": "Verse recorded in Ephesians 2:8, much used for edification and memorization."
+  },
+  {
+    "id": 454,
+    "fase": 454,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ephesians located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Ephesians 1:1",
+    "curiosidade": "Ephesians has 6 chapter(s). It presents the armor of God and the unity of the Church."
+  },
+  {
+    "id": 455,
+    "fase": 455,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Philippians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Philippians 1:1",
+    "curiosidade": "Philippians has 4 chapter(s). It's known as the letter of joy."
+  },
+  {
+    "id": 456,
+    "fase": 456,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 456]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 457,
+    "fase": 457,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Thessalonians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Thessalonians 1:1",
+    "curiosidade": "1 Thessalonians has 5 chapter(s). Encourage Christians about Jesus ’ return."
+  },
+  {
+    "id": 458,
+    "fase": 458,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalypse",
+    "dificuldade": 2,
+    "pergunta": "Behold, I am at        and knock; if anyone hears my voice and opens, I will come in. (Change #458)",
+    "alternativas": [
+      "road",
+      "square",
+      "port",
+      "window"
+    ],
+    "correta": 2,
+    "referencia": "Revelation 3:20",
+    "curiosidade": "Verse recorded in Revelation 3:20, much used for edification and memorization."
+  },
+  {
+    "id": 459,
+    "fase": 459,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Titus located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Titus 1:1",
+    "curiosidade": "Titus has 3 chapter(s). Guides good works and organization of churches in Crete."
+  },
+  {
+    "id": 460,
+    "fase": 460,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Philemon located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Philemon 1:1",
+    "curiosidade": "Philemon has 1 chapter(s). Ask forgiveness and Christian welcome for Onesimus."
+  },
+  {
+    "id": 461,
+    "fase": 461,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Hebrews located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Hebrews 1:1",
+    "curiosidade": "Hebrews has 13 chapter(s). It shows Christ's superiority over the old covenant."
+  },
+  {
+    "id": 462,
+    "fase": 462,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of James located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "James 1:1",
+    "curiosidade": "James has 5 chapter(s). It teaches that true faith is manifested in works."
+  },
+  {
+    "id": 463,
+    "fase": 463,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "Because the Lord is good, and eternal his       . (Change #463)",
+    "alternativas": [
+      "crown",
+      "mercy",
+      "anger",
+      "city"
+    ],
+    "correta": 1,
+    "referencia": "Psalms 100:5",
+    "curiosidade": "Verse recorded at Psalms 100:5, much used for edification and memorization."
+  },
+  {
+    "id": 464,
+    "fase": 464,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of 1 John located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "1 John 1:1",
+    "curiosidade": "1 John has 5 chapter(s). It reaffirms that God is love and light."
+  },
+  {
+    "id": 465,
+    "fase": 465,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Judas located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas has 1 chapter(s). He exhorts the faithful to battle for faith given to the saints."
+  },
+  {
+    "id": 466,
+    "fase": 466,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 466]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 467,
+    "fase": 467,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Genesis located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Genesis 1:1",
+    "curiosidade": "Genesis has 50 chapter(s). Narrates the creation of the world, the flood and the patriarchs."
+  },
+  {
+    "id": 468,
+    "fase": 468,
+    "tipo": "complete_versiculo",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "Because I know the plans I have for you, plans to make you      . (Change #468)",
+    "alternativas": [
+      "prosper",
+      "Forget it",
+      "fear",
+      "run away"
+    ],
+    "correta": 0,
+    "referencia": "Jeremiah 29:11",
+    "curiosidade": "Verse recorded in Jeremiah 29:11, much used for edification and memorization."
+  },
+  {
+    "id": 469,
+    "fase": 469,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Leviticus located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Leviticus 1:1",
+    "curiosidade": "Leviticus has 27 chapter(s). It brings guidance on holiness, offerings and sacred feasts."
+  },
+  {
+    "id": 470,
+    "fase": 470,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Numbers located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Numbers 1:1",
+    "curiosidade": "Numbers have 36 chapter(s). It describes the censuses and the pilgrimage through the desert."
+  },
+  {
+    "id": 471,
+    "fase": 471,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Deuteronomy located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Deuteronomy 1:1",
+    "curiosidade": "Deuteronomy has 34 chapter(s). It contains Moses' final speeches before his entry into Canaan."
+  },
+  {
+    "id": 472,
+    "fase": 472,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Joshua located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Joshua 1:1",
+    "curiosidade": "Joshua has 24 chapter(s). It narrates the conquest and division of the Promised Land."
+  },
+  {
+    "id": 473,
+    "fase": 473,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "And here I am with you all       , until the end of time. (Change #473)",
+    "alternativas": [
+      "months",
+      "Saturdays",
+      "years",
+      "days"
+    ],
+    "correta": 3,
+    "referencia": "Matthew 28:20",
+    "curiosidade": "Verse recorded in Matthew 28:20, much used for edification and memorization."
+  },
+  {
+    "id": 474,
+    "fase": 474,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ruth located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Ruth 1:1",
+    "curiosidade": "Ruth has 4 chapter(s). It shows Ruth's faithfulness and Boaz's ransom."
+  },
+  {
+    "id": 475,
+    "fase": 475,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Samuel located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel has 31 chapter(s). He reports the transition of the judges to the monarchy with Saul and David."
+  },
+  {
+    "id": 476,
+    "fase": 476,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 476]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 477,
+    "fase": 477,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Kings located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Kings 1:1",
+    "curiosidade": "1 Kings has 22 chapter(s). It records the construction of the Temple by Solomon and the ministry of Elijah."
+  },
+  {
+    "id": 478,
+    "fase": 478,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Because we live by      , not by what we see. (Change #478)",
+    "alternativas": [
+      "force",
+      "gold",
+      "faith",
+      "luck"
+    ],
+    "correta": 2,
+    "referencia": "2 Corinthians 5:7",
+    "curiosidade": "Verse 2 Corinthians 5:7, much used for edification and memorization."
+  },
+  {
+    "id": 479,
+    "fase": 479,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ezra located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra has 10 chapter(s). It reports the return of exile and the reconstruction of the Temple."
+  },
+  {
+    "id": 480,
+    "fase": 480,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Nehemiah located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Nehemiah 1:1",
+    "curiosidade": "Nehemiah has 13 chapter(s). It describes the reconstruction of the walls of Jerusalem."
+  },
+  {
+    "id": 481,
+    "fase": 481,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Esther located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Esther 1:1",
+    "curiosidade": "Esther has 10 chapter(s). Narrates the deliverance of the Jews in Persia."
+  },
+  {
+    "id": 482,
+    "fase": 482,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Job located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Job 1:1",
+    "curiosidade": "Job has 42 chapter(s). Deal with perseverance in the face of suffering."
+  },
+  {
+    "id": 483,
+    "fase": 483,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Throw all your        on him, because he's been taking care of you. (Change #483)",
+    "alternativas": [
+      "guilt",
+      "anxiety",
+      "vanity",
+      "wealth"
+    ],
+    "correta": 1,
+    "referencia": "1 Peter 5:7",
+    "curiosidade": "Verse 1 Peter 5:7, much used for edification and memorization."
+  },
+  {
+    "id": 484,
+    "fase": 484,
+    "tipo": "quiz",
+    "categoria": "Proverbs",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Proverbs located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Proverbs 1:1",
+    "curiosidade": "Proverbs has 31 chapter(s). It gathers practical wisdom advice for daily life."
+  },
+  {
+    "id": 485,
+    "fase": 485,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ecclesiastes located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Ecclesiastes 1:1",
+    "curiosidade": "Ecclesiastes has 12 chapter(s). It reflects on the meaning of life under the sun."
+  },
+  {
+    "id": 486,
+    "fase": 486,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 486]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 487,
+    "fase": 487,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Jeremiah located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Jeremiah 1:1",
+    "curiosidade": "Jeremiah has 52 chapter(s). Announced the New Covenant and exile in Babylon."
+  },
+  {
+    "id": 488,
+    "fase": 488,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 3,
+    "pergunta": "God is our refuge and strength, well present in anguish. (Change #488)",
+    "alternativas": [
+      "help",
+      "Judge",
+      "path",
+      "treasure"
+    ],
+    "correta": 0,
+    "referencia": "Psalms 46:1",
+    "curiosidade": "Verse recorded in Psalms 46:1, much used for edification and memorization."
+  },
+  {
+    "id": 489,
+    "fase": 489,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Jonah located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jonah 1:1",
+    "curiosidade": "Jonah has 4 chapter(s). It shows the mercy of God reaching the city of Nineveh."
+  },
+  {
+    "id": 490,
+    "fase": 490,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Malachi located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Malachi 1:1",
+    "curiosidade": "Malachi has 4 chapter(s). It's the last book of the Old Testament."
+  },
+  {
+    "id": 491,
+    "fase": 491,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Matthew located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Matthew 1:1",
+    "curiosidade": "Matthew has 28 chapter(s). He presents Jesus as the promised King and brings the Sermon on the Mount."
+  },
+  {
+    "id": 492,
+    "fase": 492,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Mark located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Mark 1:1",
+    "curiosidade": "Mark has 16 chapter(s). It is the shortest and most dynamic Gospel, highlighting the actions of Jesus."
+  },
+  {
+    "id": 493,
+    "fase": 493,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 2,
+    "pergunta": "Strong tower is the name of the Lord; to it runs the        and is safe. (Change #493)",
+    "alternativas": [
+      "rich",
+      "strong",
+      "king",
+      "fair"
+    ],
+    "correta": 3,
+    "referencia": "Proverbs 18:10",
+    "curiosidade": "Verse recorded at Proverbs 18:10, much used for edification and memorization."
+  },
+  {
+    "id": 494,
+    "fase": 494,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of John located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "John 1:1",
+    "curiosidade": "John has 21 chapter(s). He emphasizes the divinity of Jesus and his seven signs."
+  },
+  {
+    "id": 495,
+    "fase": 495,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Acts of the Apostles located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Acts of the Apostles 1:1",
+    "curiosidade": "Acts of the Apostles has 28 chapter(s). It narrates the birth of the Church and missionary journeys."
+  },
+  {
+    "id": 496,
+    "fase": 496,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 496]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 497,
+    "fase": 497,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Corinthians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Corinthians 1:1",
+    "curiosidade": "1 Corinthians has 16 chapter(s). He directs the Corinthian church on unity, gifts and love."
+  },
+  {
+    "id": 498,
+    "fase": 498,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Ask, and it will be given to you; seek, and       . (Change #498)",
+    "alternativas": [
+      "They'll sing",
+      "They'll run away",
+      "You'll find",
+      "They'll rest"
+    ],
+    "correta": 2,
+    "referencia": "Matthew 7:7",
+    "curiosidade": "Verse recorded at Matthew 7:7, much used for edification and memorization."
+  },
+  {
+    "id": 499,
+    "fase": 499,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Galatians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Galatians 1:1",
+    "curiosidade": "Galatians has 6 chapter(s). It highlights Christian freedom and the fruit of the Spirit."
+  },
+  {
+    "id": 500,
+    "fase": 500,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Ephesians located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Ephesians 1:1",
+    "curiosidade": "Ephesians has 6 chapter(s). It presents the armor of God and the unity of the Church."
+  },
+  {
+    "id": 501,
+    "fase": 501,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Philippians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Philippians 1:1",
+    "curiosidade": "Philippians has 4 chapter(s). It's known as the letter of joy."
+  },
+  {
+    "id": 502,
+    "fase": 502,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Colossians located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Colossians 1:1",
+    "curiosidade": "Colossians have 4 chapter(s). It exalts Christ's supremacy over all creation."
+  },
+  {
+    "id": 503,
+    "fase": 503,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "We know that God acts in all things for the         of those who love him. (Change #503)",
+    "alternativas": [
+      "silence",
+      "Fine.",
+      "fear",
+      "tiredness"
+    ],
+    "correta": 1,
+    "referencia": "Romans 8:28",
+    "curiosidade": "Verse recorded in Romans 8:28, much used for edification and memorization."
+  },
+  {
+    "id": 504,
+    "fase": 504,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of 1 Timothy located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "1 Timothy 1:1",
+    "curiosidade": "1 Timothy has 6 chapter(s). It brings practical advice for church leadership."
+  },
+  {
+    "id": 505,
+    "fase": 505,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Titus located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Titus 1:1",
+    "curiosidade": "Titus has 3 chapter(s). Guides good works and organization of churches in Crete."
+  },
+  {
+    "id": 506,
+    "fase": 506,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 506]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 507,
+    "fase": 507,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Hebrews located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Hebrews 1:1",
+    "curiosidade": "Hebrews has 13 chapter(s). It shows Christ's superiority over the old covenant."
+  },
+  {
+    "id": 508,
+    "fase": 508,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "Put on the whole        of God, so you can stand against the devil's trap. (Change #508)",
+    "alternativas": [
+      "armor",
+      "crown",
+      "tunic",
+      "cover"
+    ],
+    "correta": 0,
+    "referencia": "Ephesians 6:11",
+    "curiosidade": "Verse recorded in Ephesians 6:11, much used for edification and memorization."
+  },
+  {
+    "id": 509,
+    "fase": 509,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Peter located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Peter 1:1",
+    "curiosidade": "1 Peter has 5 chapter(s). It strengthens Christians facing persecution."
+  },
+  {
+    "id": 510,
+    "fase": 510,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 John located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "1 John 1:1",
+    "curiosidade": "1 John has 5 chapter(s). It reaffirms that God is love and light."
+  },
+  {
+    "id": 511,
+    "fase": 511,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Judas located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas has 1 chapter(s). He exhorts the faithful to battle for faith given to the saints."
+  },
+  {
+    "id": 512,
+    "fase": 512,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Revelation located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Revelation 1:1",
+    "curiosidade": "Revelation has 22 chapter(s). It is the prophetic book that closes the New Testament."
+  },
+  {
+    "id": 513,
+    "fase": 513,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "Blessed is the man who does not walk according to the counsel of the      . (Change #513)",
+    "alternativas": [
+      "kings",
+      "wise",
+      "scribes",
+      "Godless"
+    ],
+    "correta": 3,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Verse recorded at Psalm 1:1, much used for edification and memorization."
+  },
+  {
+    "id": 514,
+    "fase": 514,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Exodus located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Exodus 1:1",
+    "curiosidade": "Exodus has 40 chapter(s). It reports Israel’s deliverance from Egypt and the surrender of the Law."
+  },
+  {
+    "id": 515,
+    "fase": 515,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Leviticus located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Leviticus 1:1",
+    "curiosidade": "Leviticus has 27 chapter(s). It brings guidance on holiness, offerings and sacred feasts."
+  },
+  {
+    "id": 516,
+    "fase": 516,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 516]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 517,
+    "fase": 517,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Deuteronomy located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Deuteronomy 1:1",
+    "curiosidade": "Deuteronomy has 34 chapter(s). It contains Moses' final speeches before his entry into Canaan."
+  },
+  {
+    "id": 518,
+    "fase": 518,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 2,
+    "pergunta": "Trust in the Lord of all your       , and do not lean on your own understanding. (Change #518)",
+    "alternativas": [
+      "gold",
+      "time",
+      "heart",
+      "arm"
+    ],
+    "correta": 2,
+    "referencia": "Proverbs 3:5",
+    "curiosidade": "Verse recorded at Proverbs 3:5, much used for edification and memorization."
+  },
+  {
+    "id": 519,
+    "fase": 519,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Judges located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Judges 1:1",
+    "curiosidade": "Judges have 21 chapter(s). Presents leaders like Deborah, Gideon and Samson."
+  },
+  {
+    "id": 520,
+    "fase": 520,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Ruth located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Ruth 1:1",
+    "curiosidade": "Ruth has 4 chapter(s). It shows Ruth's faithfulness and Boaz's ransom."
+  },
+  {
+    "id": 521,
+    "fase": 521,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Samuel located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel has 31 chapter(s). He reports the transition of the judges to the monarchy with Saul and David."
+  },
+  {
+    "id": 522,
+    "fase": 522,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 2 Samuel located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel has 24 chapter(s). David's reign over all Israel is told."
+  },
+  {
+    "id": 523,
+    "fase": 523,
+    "tipo": "complete_versiculo",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "Be strong and       ! Don't panic or be discouraged. (Change #523)",
+    "alternativas": [
+      "rich",
+      "Brave.",
+      "silent",
+      "fast"
+    ],
+    "correta": 1,
+    "referencia": "Joshua 1:9",
+    "curiosidade": "Verse recorded at Joshua 1:9, much used for edification and memorization."
+  },
+  {
+    "id": 524,
+    "fase": 524,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of 2 Kings located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "2 Kings 1:1",
+    "curiosidade": "2 Kings has 25 chapter(s). He narrates the miracles of Elisha and the exile of the kingdoms."
+  },
+  {
+    "id": 525,
+    "fase": 525,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ezra located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra has 10 chapter(s). It reports the return of exile and the reconstruction of the Temple."
+  },
+  {
+    "id": 526,
+    "fase": 526,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 526]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 527,
+    "fase": 527,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Esther located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Esther 1:1",
+    "curiosidade": "Esther has 10 chapter(s). Narrates the deliverance of the Jews in Persia."
+  },
+  {
+    "id": 528,
+    "fase": 528,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "And they will know the truth, and the truth the      . (Change #528)",
+    "alternativas": [
+      "You'll release",
+      "You'll judge",
+      "You'll hide",
+      "They'll shut up."
+    ],
+    "correta": 0,
+    "referencia": "John 8:32",
+    "curiosidade": "Verse recorded in John 8:32, much used for edification and memorization."
+  },
+  {
+    "id": 529,
+    "fase": 529,
+    "tipo": "quiz",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Psalms located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Psalms have 150 chapter(s). It is the largest book in the Bible in number of chapters."
+  },
+  {
+    "id": 530,
+    "fase": 530,
+    "tipo": "quiz",
+    "categoria": "Proverbs",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Proverbs located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Proverbs 1:1",
+    "curiosidade": "Proverbs has 31 chapter(s). It gathers practical wisdom advice for daily life."
+  },
+  {
+    "id": 531,
+    "fase": 531,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ecclesiastes located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Ecclesiastes 1:1",
+    "curiosidade": "Ecclesiastes has 12 chapter(s). It reflects on the meaning of life under the sun."
+  },
+  {
+    "id": 532,
+    "fase": 532,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Isaiah located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Isaiah 1:1",
+    "curiosidade": "Isaiah has 66 chapter(s). It contains many fulfilled Messianic prophecies in Jesus."
+  },
+  {
+    "id": 533,
+    "fase": 533,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness and       . (Change #533)",
+    "alternativas": [
+      "pride",
+      "Hurry",
+      "wealth",
+      "fidelity"
+    ],
+    "correta": 3,
+    "referencia": "Galatians 5:22",
+    "curiosidade": "Verse recorded in Galatians 5:22, much used for edification and memorization."
+  },
+  {
+    "id": 534,
+    "fase": 534,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Daniel located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel has 12 chapter(s). It combines history in Babylon with prophetic visions."
+  },
+  {
+    "id": 535,
+    "fase": 535,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Jonah located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Jonah 1:1",
+    "curiosidade": "Jonah has 4 chapter(s). It shows the mercy of God reaching the city of Nineveh."
+  },
+  {
+    "id": 536,
+    "fase": 536,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 536]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 537,
+    "fase": 537,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Matthew located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Matthew 1:1",
+    "curiosidade": "Matthew has 28 chapter(s). He presents Jesus as the promised King and brings the Sermon on the Mount."
+  },
+  {
+    "id": 538,
+    "fase": 538,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Those who do not love do not know God, because God is      . (Change #538)",
+    "alternativas": [
+      "fear",
+      "silence",
+      "Love",
+      "rigor"
+    ],
+    "correta": 2,
+    "referencia": "1 John 4:8",
+    "curiosidade": "Verse 1 John 4:8, much used for edification and memorization."
+  },
+  {
+    "id": 539,
+    "fase": 539,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is Luke’s book located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Luke 1:1",
+    "curiosidade": "Luke has 24 chapter(s). Written by a doctor, it highlights Jesus ’ compassion for all."
+  },
+  {
+    "id": 540,
+    "fase": 540,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of John located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "John 1:1",
+    "curiosidade": "John has 21 chapter(s). He emphasizes the divinity of Jesus and his seven signs."
+  },
+  {
+    "id": 541,
+    "fase": 541,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Acts of the Apostles located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Acts of the Apostles 1:1",
+    "curiosidade": "Acts of the Apostles has 28 chapter(s). It narrates the birth of the Church and missionary journeys."
+  },
+  {
+    "id": 542,
+    "fase": 542,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Romans located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Romans 1:1",
+    "curiosidade": "Romans has 16 chapter(s). It deeply explains justification by faith."
+  },
+  {
+    "id": 543,
+    "fase": 543,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "He who dwells in the hiding place of the Most High, to the Almighty shall rest. (Change #543)",
+    "alternativas": [
+      "front",
+      "shadow",
+      "port",
+      "table"
+    ],
+    "correta": 1,
+    "referencia": "Psalms 91:1",
+    "curiosidade": "Verse recorded in Psalms 91:1, much used for edification and memorization."
+  },
+  {
+    "id": 544,
+    "fase": 544,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of 2 Corinthians located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "2 Corinthians 1:1",
+    "curiosidade": "2 Corinthians has 13 chapter(s). It shows Paul’s pastoral heart amid tribulations."
+  },
+  {
+    "id": 545,
+    "fase": 545,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Galatians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Galatians 1:1",
+    "curiosidade": "Galatians has 6 chapter(s). It highlights Christian freedom and the fruit of the Spirit."
+  },
+  {
+    "id": 546,
+    "fase": 546,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 546]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 547,
+    "fase": 547,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Philippians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Philippians 1:1",
+    "curiosidade": "Philippians has 4 chapter(s). It's known as the letter of joy."
+  },
+  {
+    "id": 548,
+    "fase": 548,
+    "tipo": "complete_versiculo",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "Fear not, for I am with you; be not astonished, for I am your       . (Change #548)",
+    "alternativas": [
+      "God.",
+      "brother",
+      "servant",
+      "prophet"
+    ],
+    "correta": 0,
+    "referencia": "Isaiah 41:10",
+    "curiosidade": "Verse recorded at Isaiah 41:10, much used for edification and memorization."
+  },
+  {
+    "id": 549,
+    "fase": 549,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Thessalonians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Thessalonians 1:1",
+    "curiosidade": "1 Thessalonians has 5 chapter(s). Encourage Christians about Jesus ’ return."
+  },
+  {
+    "id": 550,
+    "fase": 550,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Timothy located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "1 Timothy 1:1",
+    "curiosidade": "1 Timothy has 6 chapter(s). It brings practical advice for church leadership."
+  },
+  {
+    "id": 551,
+    "fase": 551,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Titus located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Titus 1:1",
+    "curiosidade": "Titus has 3 chapter(s). Guides good works and organization of churches in Crete."
+  },
+  {
+    "id": 552,
+    "fase": 552,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Philemon located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Philemon 1:1",
+    "curiosidade": "Philemon has 1 chapter(s). Ask forgiveness and Christian welcome for Onesimus."
+  },
+  {
+    "id": 553,
+    "fase": 553,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Come to me, all who are tired and burdened, and I will give you      . (Change #553)",
+    "alternativas": [
+      "gold",
+      "fame",
+      "power",
+      "rest"
+    ],
+    "correta": 3,
+    "referencia": "Matthew 11:28",
+    "curiosidade": "Verse recorded in Matthew 11:28, much used for edification and memorization."
+  },
+  {
+    "id": 554,
+    "fase": 554,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of James located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "James 1:1",
+    "curiosidade": "James has 5 chapter(s). It teaches that true faith is manifested in works."
+  },
+  {
+    "id": 555,
+    "fase": 555,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Peter located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "1 Peter 1:1",
+    "curiosidade": "1 Peter has 5 chapter(s). It strengthens Christians facing persecution."
+  },
+  {
+    "id": 556,
+    "fase": 556,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 556]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 557,
+    "fase": 557,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Judas located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jude 1:1",
+    "curiosidade": "Judas has 1 chapter(s). He exhorts the faithful to battle for faith given to the saints."
+  },
+  {
+    "id": 558,
+    "fase": 558,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Do not conform to the pattern of this world, but transform yourselves by renewing your                                                                                                                                                                                                                                                 (Change #558)",
+    "alternativas": [
+      "clothing",
+      "voice",
+      "mind",
+      "home"
+    ],
+    "correta": 2,
+    "referencia": "Romans 12:2",
+    "curiosidade": "Verse recorded in Romans 12:2, much used for edification and memorization."
+  },
+  {
+    "id": 559,
+    "fase": 559,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Genesis located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Genesis 1:1",
+    "curiosidade": "Genesis has 50 chapter(s). Narrates the creation of the world, the flood and the patriarchs."
+  },
+  {
+    "id": 560,
+    "fase": 560,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Exodus located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Exodus 1:1",
+    "curiosidade": "Exodus has 40 chapter(s). It reports Israel’s deliverance from Egypt and the surrender of the Law."
+  },
+  {
+    "id": 561,
+    "fase": 561,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Leviticus located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Leviticus 1:1",
+    "curiosidade": "Leviticus has 27 chapter(s). It brings guidance on holiness, offerings and sacred feasts."
+  },
+  {
+    "id": 562,
+    "fase": 562,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Numbers located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Numbers 1:1",
+    "curiosidade": "Numbers have 36 chapter(s). It describes the censuses and the pilgrimage through the desert."
+  },
+  {
+    "id": 563,
+    "fase": 563,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "If any of you lack       , ask God, who gives it to all freely. (Change #563)",
+    "alternativas": [
+      "fame",
+      "wisdom",
+      "wealth",
+      "land"
+    ],
+    "correta": 1,
+    "referencia": "James 1:5",
+    "curiosidade": "Verse recorded at James 1:5, much used for edification and memorization."
+  },
+  {
+    "id": 564,
+    "fase": 564,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Joshua located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Joshua 1:1",
+    "curiosidade": "Joshua has 24 chapter(s). It narrates the conquest and division of the Promised Land."
+  },
+  {
+    "id": 565,
+    "fase": 565,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Judges located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Judges 1:1",
+    "curiosidade": "Judges have 21 chapter(s). Presents leaders like Deborah, Gideon and Samson."
+  },
+  {
+    "id": 566,
+    "fase": 566,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 566]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 567,
+    "fase": 567,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Samuel located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel 1:1",
+    "curiosidade": "1 Samuel has 31 chapter(s). He reports the transition of the judges to the monarchy with Saul and David."
+  },
+  {
+    "id": 568,
+    "fase": 568,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 3,
+    "pergunta": "The Lord is my light and my        ; whom will I fear? (Change #568)",
+    "alternativas": [
+      "salvation",
+      "crown",
+      "wealth",
+      "sword"
+    ],
+    "correta": 0,
+    "referencia": "Psalms 27:1",
+    "curiosidade": "Verse recorded at Psalms 27:1, much used for edification and memorization."
+  },
+  {
+    "id": 569,
+    "fase": 569,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Kings located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Kings 1:1",
+    "curiosidade": "1 Kings has 22 chapter(s). It records the construction of the Temple by Solomon and the ministry of Elijah."
+  },
+  {
+    "id": 570,
+    "fase": 570,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 2 Kings located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "2 Kings 1:1",
+    "curiosidade": "2 Kings has 25 chapter(s). He narrates the miracles of Elisha and the exile of the kingdoms."
+  },
+  {
+    "id": 571,
+    "fase": 571,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ezra located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Ezra 1:1",
+    "curiosidade": "Ezra has 10 chapter(s). It reports the return of exile and the reconstruction of the Temple."
+  },
+  {
+    "id": 572,
+    "fase": 572,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Nehemiah located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Nehemiah 1:1",
+    "curiosidade": "Nehemiah has 13 chapter(s). It describes the reconstruction of the walls of Jerusalem."
+  },
+  {
+    "id": 573,
+    "fase": 573,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 2,
+    "pergunta": "Consecrate everything you do to the Lord, and your                                                                                                                                                                                                                                                       (Change #573)",
+    "alternativas": [
+      "enemies",
+      "dreams",
+      "goods",
+      "plan"
+    ],
+    "correta": 3,
+    "referencia": "Proverbs 16:3",
+    "curiosidade": "Verse recorded at Proverbs 16:3, much used for building and memorizing."
+  },
+  {
+    "id": 574,
+    "fase": 574,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Job located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Job 1:1",
+    "curiosidade": "Job has 42 chapter(s). Deal with perseverance in the face of suffering."
+  },
+  {
+    "id": 575,
+    "fase": 575,
+    "tipo": "quiz",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Psalms located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Psalms have 150 chapter(s). It is the largest book in the Bible in number of chapters."
+  },
+  {
+    "id": 576,
+    "fase": 576,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 576]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 577,
+    "fase": 577,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Ecclesiastes located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Ecclesiastes 1:1",
+    "curiosidade": "Ecclesiastes has 12 chapter(s). It reflects on the meaning of life under the sun."
+  },
+  {
+    "id": 578,
+    "fase": 578,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Blessed are the peacemakers, for they shall be called God. (Change #578)",
+    "alternativas": [
+      "angels",
+      "masters",
+      "children",
+      "Judges"
+    ],
+    "correta": 2,
+    "referencia": "Matthew 5:9",
+    "curiosidade": "Verse recorded in Matthew 5:9, much used for edification and memorization."
+  },
+  {
+    "id": 579,
+    "fase": 579,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Jeremiah located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Jeremiah 1:1",
+    "curiosidade": "Jeremiah has 52 chapter(s). Announced the New Covenant and exile in Babylon."
+  },
+  {
+    "id": 580,
+    "fase": 580,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Daniel located?",
+    "alternativas": [
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel has 12 chapter(s). It combines history in Babylon with prophetic visions."
+  },
+  {
+    "id": 581,
+    "fase": 581,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Jonah located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jonah 1:1",
+    "curiosidade": "Jonah has 4 chapter(s). It shows the mercy of God reaching the city of Nineveh."
+  },
+  {
+    "id": 582,
+    "fase": 582,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Malachi located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament"
+    ],
+    "correta": 2,
+    "referencia": "Malachi 1:1",
+    "curiosidade": "Malachi has 4 chapter(s). It's the last book of the Old Testament."
+  },
+  {
+    "id": 583,
+    "fase": 583,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "I'm the good shepherd. The good shepherd gives his life for      . (Change #583)",
+    "alternativas": [
+      "laws",
+      "sheep",
+      "cities",
+      "trees"
+    ],
+    "correta": 1,
+    "referencia": "John 10:11",
+    "curiosidade": "Verse recorded in John 10:11, much used for edification and memorization."
+  },
+  {
+    "id": 584,
+    "fase": 584,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Mark located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Mark 1:1",
+    "curiosidade": "Mark has 16 chapter(s). It is the shortest and most dynamic Gospel, highlighting the actions of Jesus."
+  },
+  {
+    "id": 585,
+    "fase": 585,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is Luke’s book located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Luke 1:1",
+    "curiosidade": "Luke has 24 chapter(s). Written by a doctor, it highlights Jesus ’ compassion for all."
+  },
+  {
+    "id": 586,
+    "fase": 586,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 586]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 587,
+    "fase": 587,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Acts of the Apostles located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Acts of the Apostles 1:1",
+    "curiosidade": "Acts of the Apostles has 28 chapter(s). It narrates the birth of the Church and missionary journeys."
+  },
+  {
+    "id": 588,
+    "fase": 588,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "For you are saved by      , through faith. (Change #588)",
+    "alternativas": [
+      "Grace",
+      "force",
+      "law",
+      "fame"
+    ],
+    "correta": 0,
+    "referencia": "Ephesians 2:8",
+    "curiosidade": "Verse recorded in Ephesians 2:8, much used for edification and memorization."
+  },
+  {
+    "id": 589,
+    "fase": 589,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Corinthians located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Corinthians 1:1",
+    "curiosidade": "1 Corinthians has 16 chapter(s). He directs the Corinthian church on unity, gifts and love."
+  },
+  {
+    "id": 590,
+    "fase": 590,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 2 Corinthians located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "2 Corinthians 1:1",
+    "curiosidade": "2 Corinthians has 13 chapter(s). It shows Paul’s pastoral heart amid tribulations."
+  },
+  {
+    "id": 591,
+    "fase": 591,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Galatians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Galatians 1:1",
+    "curiosidade": "Galatians has 6 chapter(s). It highlights Christian freedom and the fruit of the Spirit."
+  },
+  {
+    "id": 592,
+    "fase": 592,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of Ephesians located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "Ephesians 1:1",
+    "curiosidade": "Ephesians has 6 chapter(s). It presents the armor of God and the unity of the Church."
+  },
+  {
+    "id": 593,
+    "fase": 593,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalypse",
+    "dificuldade": 2,
+    "pergunta": "Behold, I am at        and knock; if anyone hears my voice and opens, I will come in. (Change #593)",
+    "alternativas": [
+      "window",
+      "road",
+      "square",
+      "port"
+    ],
+    "correta": 3,
+    "referencia": "Revelation 3:20",
+    "curiosidade": "Verse recorded in Revelation 3:20, much used for edification and memorization."
+  },
+  {
+    "id": 594,
+    "fase": 594,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Colossians located?",
+    "alternativas": [
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament"
+    ],
+    "correta": 2,
+    "referencia": "Colossians 1:1",
+    "curiosidade": "Colossians have 4 chapter(s). It exalts Christ's supremacy over all creation."
+  },
+  {
+    "id": 595,
+    "fase": 595,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of 1 Thessalonians located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "1 Thessalonians 1:1",
+    "curiosidade": "1 Thessalonians has 5 chapter(s). Encourage Christians about Jesus ’ return."
+  },
+  {
+    "id": 596,
+    "fase": 596,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 3,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 596]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 597,
+    "fase": 597,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Titus located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Titus 1:1",
+    "curiosidade": "Titus has 3 chapter(s). Guides good works and organization of churches in Crete."
+  },
+  {
+    "id": 598,
+    "fase": 598,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "Because the Lord is good, and eternal his       . (Change #598)",
+    "alternativas": [
+      "city",
+      "crown",
+      "mercy",
+      "anger"
+    ],
+    "correta": 2,
+    "referencia": "Psalms 100:5",
+    "curiosidade": "Verse recorded at Psalms 100:5, much used for edification and memorization."
+  },
+  {
+    "id": 599,
+    "fase": 599,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Hebrews located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Hebrews 1:1",
+    "curiosidade": "Hebrews has 13 chapter(s). It shows Christ's superiority over the old covenant."
+  },
+  {
+    "id": 600,
+    "fase": 600,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 3,
+    "pergunta": "In which will of the Bible is the book of James located?",
+    "alternativas": [
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters"
+    ],
+    "correta": 0,
+    "referencia": "James 1:1",
+    "curiosidade": "James has 5 chapter(s). It teaches that true faith is manifested in works."
+  }
+]

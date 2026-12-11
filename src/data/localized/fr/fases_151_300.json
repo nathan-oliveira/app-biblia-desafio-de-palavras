@@ -1,0 +1,2552 @@
+[
+  {
+    "id": 151,
+    "fase": 151,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Face persévérance avant la souffrance\"?",
+    "alternativas": [
+      "Actes des Apôtres",
+      "Emploi",
+      "Proverbes",
+      "Jonas"
+    ],
+    "correta": 1,
+    "referencia": "Emploi 1",
+    "curiosidade": "Le livre de Job a 42 chapitres et appartient à la section Poétique."
+  },
+  {
+    "id": 152,
+    "fase": 152,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de Job a - t - il?",
+    "alternativas": [
+      "42 chapitres",
+      "44 chapitres",
+      "40 chapitres",
+      "47 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Job (Ancien Testament)",
+    "curiosidade": "Job fait partie de l'Ancien Testament. Traiter avec persévérance face à la souffrance."
+  },
+  {
+    "id": 153,
+    "fase": 153,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Ne vous conformez pas au modèle de ce monde, mais transformez-vous en renouvelant votre (Modification n°153)",
+    "alternativas": [
+      "chez soi",
+      "vêtements",
+      "voix",
+      "esprit"
+    ],
+    "correta": 3,
+    "referencia": "Romains 12:2",
+    "curiosidade": "Verset enregistré en Romains 12:2, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 154,
+    "fase": 154,
+    "tipo": "quiz",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique des Proverbes a - t - il?",
+    "alternativas": [
+      "29 chapitres",
+      "36 chapitres",
+      "31 chapitres",
+      "33 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "Proverbes (Ancien Testament)",
+    "curiosidade": "Proverbes fait partie de l'Ancien Testament. Il recueille des conseils pratiques de sagesse pour la vie quotidienne."
+  },
+  {
+    "id": 155,
+    "fase": 155,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de l'Ecclésiaste a - t - il?",
+    "alternativas": [
+      "17 chapitres",
+      "12 chapitres",
+      "14 chapitres",
+      "10 chapitres"
+    ],
+    "correta": 1,
+    "referencia": "Ecclésiaste (Ancien Testament)",
+    "curiosidade": "Ecclésiaste fait partie de l'Ancien Testament. Il réfléchit au sens de la vie sous le soleil."
+  },
+  {
+    "id": 156,
+    "fase": 156,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 156]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 157,
+    "fase": 157,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Combine l'histoire à Babylone avec des visions prophétiques\"?",
+    "alternativas": [
+      "Malachie",
+      "Actes des Apôtres",
+      "Philippiens",
+      "Daniel"
+    ],
+    "correta": 3,
+    "referencia": "Daniel 1",
+    "curiosidade": "Le livre de Daniel a 12 chapitres et appartient à la section Rois et prophètes."
+  },
+  {
+    "id": 158,
+    "fase": 158,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Si l'un d'entre vous manque, demandez à Dieu, qui le donne à tous librement. (Modification no 158)",
+    "alternativas": [
+      "terres",
+      "célébrité",
+      "sagesse",
+      "richesse"
+    ],
+    "correta": 2,
+    "referencia": "Jacques 1:5",
+    "curiosidade": "Verset enregistré à Jacques 1:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 159,
+    "fase": 159,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique de Jonas contient - il?",
+    "alternativas": [
+      "9 chapitres",
+      "4 chapitres",
+      "6 chapitres",
+      "2 chapitres"
+    ],
+    "correta": 1,
+    "referencia": "Jonas (Ancien Testament)",
+    "curiosidade": "Jonas fait partie de l'Ancien Testament. Il montre que la miséricorde de Dieu atteint la ville de Ninive."
+  },
+  {
+    "id": 160,
+    "fase": 160,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de Malachie a - t - il?",
+    "alternativas": [
+      "4 chapitres",
+      "6 chapitres",
+      "2 chapitres",
+      "9 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Malachie (Ancien Testament)",
+    "curiosidade": "Malachie fait partie de l'Ancien Testament. C'est le dernier livre de l'Ancien Testament."
+  },
+  {
+    "id": 161,
+    "fase": 161,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"C'est l'Evangile le plus court et le plus dynamique, mettant en évidence les actions de Jésus.\"",
+    "alternativas": [
+      "- Oui.",
+      "Galates",
+      "Tito",
+      "Marquer"
+    ],
+    "correta": 3,
+    "referencia": "Marque 1",
+    "curiosidade": "Le livre de Marc a 16 chapitres et appartient à la section des Évangiles."
+  },
+  {
+    "id": 162,
+    "fase": 162,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre de Marc contient - il?",
+    "alternativas": [
+      "14 chapitres",
+      "21 chapitres",
+      "16 chapitres",
+      "18 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "Marc (Nouveau Testament)",
+    "curiosidade": "Marc fait partie du Nouveau Testament. C'est l'Evangile le plus court et le plus dynamique, mettant en évidence les actions de Jésus."
+  },
+  {
+    "id": 163,
+    "fase": 163,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Le Seigneur est ma lumière et ma ; qui craindrai-je ? (Modification n°163)",
+    "alternativas": [
+      "épée",
+      "salut",
+      "couronne",
+      "richesse"
+    ],
+    "correta": 1,
+    "referencia": "Psaumes 27:1",
+    "curiosidade": "Verset enregistré dans Psaumes 27:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 164,
+    "fase": 164,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de Jean a - t - il?",
+    "alternativas": [
+      "21 chapitres",
+      "23 chapitres",
+      "19 chapitres",
+      "26 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Jean (Nouveau Testament)",
+    "curiosidade": "Jean fait partie du Nouveau Testament. Il souligne la divinité de Jésus et ses sept signes."
+  },
+  {
+    "id": 165,
+    "fase": 165,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique des Actes des Apôtres a - t - il?",
+    "alternativas": [
+      "30 chapitres",
+      "26 chapitres",
+      "33 chapitres",
+      "28 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "Actes des Apôtres (Nouveau Testament)",
+    "curiosidade": "Les Actes des Apôtres font partie du Nouveau Testament. Elle raconte la naissance de l'Église et les voyages missionnaires."
+  },
+  {
+    "id": 166,
+    "fase": 166,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 166]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 167,
+    "fase": 167,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Montre le cœur pastoral de Paul au milieu des tribulations\"?",
+    "alternativas": [
+      "Judas",
+      "2 Corinthiens",
+      "Éphésiens",
+      "Tito"
+    ],
+    "correta": 1,
+    "referencia": "2 Corinthiens 1",
+    "curiosidade": "Le livre de 2 Corinthiens a 13 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 168,
+    "fase": 168,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 2,
+    "pergunta": "Consacrez tout ce que vous faites au Seigneur et à votre Seigneur (Modification 168)",
+    "alternativas": [
+      "plan",
+      "ennemis",
+      "rêves",
+      "biens"
+    ],
+    "correta": 0,
+    "referencia": "Proverbes 16:3",
+    "curiosidade": "Verset rapporté en Proverbes 16:3, beaucoup utilisé pour construire et mémoriser."
+  },
+  {
+    "id": 169,
+    "fase": 169,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique des Galates a - t - il?",
+    "alternativas": [
+      "8 chapitres",
+      "4 chapitres",
+      "11 chapitres",
+      "6 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "Galates (Nouveau Testament)",
+    "curiosidade": "Les Galates font partie du Nouveau Testament. Il met en lumière la liberté chrétienne et le fruit de l'Esprit."
+  },
+  {
+    "id": 170,
+    "fase": 170,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique des Éphésiens contient - il?",
+    "alternativas": [
+      "4 chapitres",
+      "11 chapitres",
+      "6 chapitres",
+      "8 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "Éphésiens (Nouveau Testament)",
+    "curiosidade": "Les Éphésiens font partie du Nouveau Testament. Il présente l'armure de Dieu et l'unité de l'Église."
+  },
+  {
+    "id": 171,
+    "fase": 171,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"La suprématie du Christ au-dessus de toute création exalte\"?",
+    "alternativas": [
+      "Lévitique",
+      "Colossiens",
+      "1 Timothée",
+      "1 Pierre"
+    ],
+    "correta": 1,
+    "referencia": "Colossiens 1",
+    "curiosidade": "Le livre des Colossiens a 4 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 172,
+    "fase": 172,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique des Colossiens a - t - il?",
+    "alternativas": [
+      "4 chapitres",
+      "6 chapitres",
+      "2 chapitres",
+      "9 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Colossiens (Nouveau Testament)",
+    "curiosidade": "Les Colossiens font partie du Nouveau Testament. Elle exalte la suprématie du Christ sur toute la création."
+  },
+  {
+    "id": 173,
+    "fase": 173,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Heureux les artisans de paix, car ils seront appelés Dieu.",
+    "alternativas": [
+      "Juges",
+      "anges",
+      "Maîtres",
+      "Enfants"
+    ],
+    "correta": 3,
+    "referencia": "Matthieu 5:9",
+    "curiosidade": "Verset enregistré dans Matthieu 5:9, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 174,
+    "fase": 174,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique de 1 Timothée a - t - il?",
+    "alternativas": [
+      "4 chapitres",
+      "11 chapitres",
+      "6 chapitres",
+      "8 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "1 Timothée (Nouveau Testament)",
+    "curiosidade": "1 Timothée fait partie du Nouveau Testament. Il apporte des conseils pratiques pour la direction de l'église."
+  },
+  {
+    "id": 175,
+    "fase": 175,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre de Tite contient - il?",
+    "alternativas": [
+      "8 chapitres",
+      "3 chapitres",
+      "5 chapitres",
+      "1 chapitre"
+    ],
+    "correta": 1,
+    "referencia": "Titus (Nouveau Testament)",
+    "curiosidade": "Titus fait partie du Nouveau Testament. Guide les bonnes œuvres et l'organisation des églises en Crète."
+  },
+  {
+    "id": 176,
+    "fase": 176,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 176]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 177,
+    "fase": 177,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Enseigne que la vraie foi se manifeste dans les œuvres\"?",
+    "alternativas": [
+      "1 Jean",
+      "Lévitique",
+      "1 Samuel",
+      "Jacques"
+    ],
+    "correta": 3,
+    "referencia": "Jacques 1",
+    "curiosidade": "Le livre de Jacques a 5 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 178,
+    "fase": 178,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Je suis le bon berger. Le bon berger donne sa vie pour .",
+    "alternativas": [
+      "arbres",
+      "lois",
+      "ovins",
+      "villes"
+    ],
+    "correta": 2,
+    "referencia": "Jean 10:11",
+    "curiosidade": "Verset enregistré dans Jean 10:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 179,
+    "fase": 179,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de 1 Pierre a - t - il?",
+    "alternativas": [
+      "10 chapitres",
+      "5 chapitres",
+      "7 chapitres",
+      "3 chapitres"
+    ],
+    "correta": 1,
+    "referencia": "1 Pierre (Nouveau Testament)",
+    "curiosidade": "1 Pierre fait partie du Nouveau Testament. Elle renforce les chrétiens confrontés à la persécution."
+  },
+  {
+    "id": 180,
+    "fase": 180,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique de I Jean a - t - il?",
+    "alternativas": [
+      "5 chapitres",
+      "7 chapitres",
+      "3 chapitres",
+      "10 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "1 Jean (Nouveau Testament)",
+    "curiosidade": "1 Jean fait partie du Nouveau Testament. Il réaffirme que Dieu est amour et lumière."
+  },
+  {
+    "id": 181,
+    "fase": 181,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament de Livre correspond à la description: \"C'est le livre prophétique qui ferme le Nouveau Testament.\"",
+    "alternativas": [
+      "Exode",
+      "Juges",
+      "Ezra",
+      "Apocalypse"
+    ],
+    "correta": 3,
+    "referencia": "Révélation 1",
+    "curiosidade": "Le livre de l'Apocalypse a 22 chapitres et appartient à la section de l'Apocalypse."
+  },
+  {
+    "id": 182,
+    "fase": 182,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de l'Apocalypse a - t - il?",
+    "alternativas": [
+      "20 chapitres",
+      "27 chapitres",
+      "22 chapitres",
+      "24 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "Révélation (Nouveau Testament)",
+    "curiosidade": "L'Apocalypse fait partie du Nouveau Testament. C'est le livre prophétique qui ferme le Nouveau Testament."
+  },
+  {
+    "id": 183,
+    "fase": 183,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Car tu es sauvé par , par la foi. (Modification 183)",
+    "alternativas": [
+      "célébrité",
+      "Grâce",
+      "force",
+      "droit"
+    ],
+    "correta": 1,
+    "referencia": "Éphésiens 2:8",
+    "curiosidade": "Verset enregistré en Éphésiens 2:8, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 184,
+    "fase": 184,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique d'Exode a - t - il?",
+    "alternativas": [
+      "40 chapitres",
+      "42 chapitres",
+      "38 chapitres",
+      "45 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Exode (Ancien Testament)",
+    "curiosidade": "L'exode fait partie de l'Ancien Testament. Il rapporte la délivrance d'Israël de l'Egypte et la reddition de la Loi."
+  },
+  {
+    "id": 185,
+    "fase": 185,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre de Lévitique contient - il?",
+    "alternativas": [
+      "29 chapitres",
+      "25 chapitres",
+      "32 chapitres",
+      "27 chapitres"
+    ],
+    "correta": 3,
+    "referencia": "Lévitique (Ancien Testament)",
+    "curiosidade": "Lévitique fait partie de l'Ancien Testament. Il apporte des conseils sur la sainteté, les offrandes et les fêtes sacrées."
+  },
+  {
+    "id": 186,
+    "fase": 186,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 186]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 187,
+    "fase": 187,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Narrer la conquête et la division de la Terre promise\"?",
+    "alternativas": [
+      "Isaïe",
+      "Joshua",
+      "1 Samuel",
+      "Néhémie"
+    ],
+    "correta": 1,
+    "referencia": "Josué 1",
+    "curiosidade": "Le livre de Josué a 24 chapitres et appartient à la section historique."
+  },
+  {
+    "id": 188,
+    "fase": 188,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Voici, je suis devant et je frappe; si quelqu'un entend ma voix et s'ouvre, j'entrerai. (Modification 188)",
+    "alternativas": [
+      "port",
+      "fenêtre",
+      "route",
+      "carré"
+    ],
+    "correta": 0,
+    "referencia": "Révélation 3:20",
+    "curiosidade": "Verset enregistré dans Apocalypse 3:20, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 189,
+    "fase": 189,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Montrer la fidélité de Ruth et la rançon pour Boaz\"?",
+    "alternativas": [
+      "1 Rois",
+      "Emploi",
+      "Daniel",
+      "C'est moi."
+    ],
+    "correta": 3,
+    "referencia": "Ruth 1",
+    "curiosidade": "Le livre de Ruth a 4 chapitres et appartient à la section historique."
+  },
+  {
+    "id": 190,
+    "fase": 190,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Rapporte la transition des juges à la monarchie avec Saül et David\"?",
+    "alternativas": [
+      "Psaumes",
+      "Jonas",
+      "1 Samuel",
+      "2 Rois"
+    ],
+    "correta": 2,
+    "referencia": "1 Samuel 1",
+    "curiosidade": "Le livre de 1 Samuel a 31 chapitres et appartient à la section Rois et prophètes."
+  },
+  {
+    "id": 191,
+    "fase": 191,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Le règne de David sur tout Israël est né\"?",
+    "alternativas": [
+      "Malachie",
+      "2 Samuel",
+      "Ezra",
+      "Proverbes"
+    ],
+    "correta": 1,
+    "referencia": "2 Samuel 1",
+    "curiosidade": "Le livre de 2 Samuel a 24 chapitres et appartient à la section Rois et prophètes."
+  },
+  {
+    "id": 192,
+    "fase": 192,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Inscrivez la construction du Temple par Salomon et le ministère d'Élie\"?",
+    "alternativas": [
+      "1 Rois",
+      "Néhémie",
+      "Ecclésiaste",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "1 Rois 1",
+    "curiosidade": "Le Livre des 1 Rois a 22 chapitres et appartient à la section Rois et prophètes."
+  },
+  {
+    "id": 193,
+    "fase": 193,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Parce que le Seigneur est bon, et éternel son .",
+    "alternativas": [
+      "colère",
+      "ville",
+      "couronne",
+      "miséricorde"
+    ],
+    "correta": 3,
+    "referencia": "Psaumes 100:5",
+    "curiosidade": "Verset consigné dans Psaumes 100:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 194,
+    "fase": 194,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre de 2 Rois contient - il?",
+    "alternativas": [
+      "23 chapitres",
+      "30 chapitres",
+      "25 chapitres",
+      "27 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "2 Rois (Ancien Testament)",
+    "curiosidade": "2 Les rois font partie de l'Ancien Testament. Il raconte les miracles d'Élisée et l'exil des royaumes."
+  },
+  {
+    "id": 195,
+    "fase": 195,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Décrit la reconstruction des murs de Jérusalem\"?",
+    "alternativas": [
+      "- Oui.",
+      "Néhémie",
+      "Psaumes",
+      "Daniel"
+    ],
+    "correta": 1,
+    "referencia": "Néhémie 1",
+    "curiosidade": "Le livre de Néhémie a 13 chapitres et appartient à la section historique."
+  },
+  {
+    "id": 196,
+    "fase": 196,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 196]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 197,
+    "fase": 197,
+    "tipo": "quiz",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Psaumes?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Cartes",
+      "Psaumes"
+    ],
+    "correta": 3,
+    "referencia": "Psaumes (Ancien Testament)",
+    "curiosidade": "C'est le plus grand livre de la Bible en nombre de chapitres."
+  },
+  {
+    "id": 198,
+    "fase": 198,
+    "tipo": "complete_versiculo",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Parce que je sais les plans que j'ai pour vous, les plans pour vous faire . (Changement 198)",
+    "alternativas": [
+      "peur",
+      "Fuyez",
+      "prospérer",
+      "Oublie ça."
+    ],
+    "correta": 2,
+    "referencia": "Jérémie 29:11",
+    "curiosidade": "Verset enregistré dans Jérémie 29:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 199,
+    "fase": 199,
+    "tipo": "quiz",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description : « Recueillir des conseils de sagesse pratique pour la vie quotidienne ? »",
+    "alternativas": [
+      "2 Corinthiens",
+      "Proverbes",
+      "Jérémie",
+      "Marquer"
+    ],
+    "correta": 1,
+    "referencia": "Proverbes 1",
+    "curiosidade": "Le livre des Proverbes a 31 chapitres et appartient à la section Proverbes."
+  },
+  {
+    "id": 200,
+    "fase": 200,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Pensez au sens de la vie sous le soleil\"?",
+    "alternativas": [
+      "Ecclésiaste",
+      "Daniel",
+      "Lucas",
+      "Galates"
+    ],
+    "correta": 0,
+    "referencia": "Ecclésiaste 1",
+    "curiosidade": "Le livre de Ecclésiaste a 12 chapitres et appartient à la section Poétique."
+  },
+  {
+    "id": 201,
+    "fase": 201,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description : « Beaucoup de prophéties messianiques se sont accomplies en Jésus ? »",
+    "alternativas": [
+      "Jonas",
+      "- Oui.",
+      "Éphésiens",
+      "Isaïe"
+    ],
+    "correta": 3,
+    "referencia": "Ésaïe 1",
+    "curiosidade": "Le livre d'Ésaïe a 66 chapitres et appartient à la section Rois et prophètes."
+  },
+  {
+    "id": 202,
+    "fase": 202,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"A annoncé la Nouvelle Alliance et l'exil à Babylone.\"",
+    "alternativas": [
+      "Actes des Apôtres",
+      "Philippiens",
+      "Jérémie",
+      "Malachie"
+    ],
+    "correta": 2,
+    "referencia": "Jérémie 1",
+    "curiosidade": "Le livre de Jérémie a 52 chapitres et appartient à la section Rois et prophètes."
+  },
+  {
+    "id": 203,
+    "fase": 203,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Et me voilà avec vous tous, jusqu'à la fin des temps. (Changement n°203)",
+    "alternativas": [
+      "années",
+      "jours",
+      "mois",
+      "Samedis"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu 28:20",
+    "curiosidade": "Verset enregistré dans Matthieu 28:20, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 204,
+    "fase": 204,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique de Daniel a - t - il?",
+    "alternativas": [
+      "12 chapitres",
+      "14 chapitres",
+      "10 chapitres",
+      "17 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Daniel (Ancien Testament)",
+    "curiosidade": "Daniel fait partie de l'Ancien Testament. Elle combine l'histoire à Babylone avec des visions prophétiques."
+  },
+  {
+    "id": 205,
+    "fase": 205,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"C'est le dernier livre de l'Ancien Testament\"?",
+    "alternativas": [
+      "Lucas",
+      "2 Corinthiens",
+      "1 Timothée",
+      "Malachie"
+    ],
+    "correta": 3,
+    "referencia": "Malachie 1",
+    "curiosidade": "Le livre de Malachie a 4 chapitres et appartient à la section Rois et prophètes."
+  },
+  {
+    "id": 206,
+    "fase": 206,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 206]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 207,
+    "fase": 207,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique le livre de Luc est - il classé?",
+    "alternativas": [
+      "Rois et prophètes",
+      "Évangiles",
+      "Pentateuque",
+      "Cartes"
+    ],
+    "correta": 1,
+    "referencia": "Luc (Nouveau Testament)",
+    "curiosidade": "Écrit par un médecin, il met en évidence la compassion de Jésus pour tous."
+  },
+  {
+    "id": 208,
+    "fase": 208,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Parce que nous vivons, pas par ce que nous voyons. (Modifier le numéro 208)",
+    "alternativas": [
+      "foi",
+      "chance",
+      "force",
+      "or"
+    ],
+    "correta": 0,
+    "referencia": "2 Corinthiens 5:7",
+    "curiosidade": "Verset 2 Corinthiens 5:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 209,
+    "fase": 209,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Énonce la divinité de Jésus et ses sept signes.\"",
+    "alternativas": [
+      "1 Corinthiens",
+      "Colossiens",
+      "Jacques",
+      "- Oui."
+    ],
+    "correta": 3,
+    "referencia": "Jean 1",
+    "curiosidade": "Le livre de Jean a 21 chapitres et appartient à la section des Évangiles."
+  },
+  {
+    "id": 210,
+    "fase": 210,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 2,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"La naissance de l'Église et les voyages missionnaires racontent\"?",
+    "alternativas": [
+      "1 Thessaloniciens",
+      "1 Pierre",
+      "Actes des Apôtres",
+      "2 Corinthiens"
+    ],
+    "correta": 2,
+    "referencia": "Actes des Apôtres 1",
+    "curiosidade": "Le livre des Actes des Apôtres a 28 chapitre(s) et appartient à la section Actes."
+  },
+  {
+    "id": 211,
+    "fase": 211,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description, \" Expliquez profondément la justification par la foi.\"",
+    "alternativas": [
+      "1 Jean",
+      "Romains",
+      "Galates",
+      "1 Timothée"
+    ],
+    "correta": 1,
+    "referencia": "Romains 1",
+    "curiosidade": "Le livre des Romains a 16 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 212,
+    "fase": 212,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Orienter l'église de Corinthe sur l'unité, les dons et l'amour\"?",
+    "alternativas": [
+      "1 Corinthiens",
+      "Éphésiens",
+      "Tito",
+      "Judas"
+    ],
+    "correta": 0,
+    "referencia": "1 Corinthiens 1",
+    "curiosidade": "Le livre de 1 Corinthiens a 16 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 213,
+    "fase": 213,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Jetez-lui tout votre corps, parce qu'il s'occupe de vous. (Modification no 213)",
+    "alternativas": [
+      "vanité",
+      "richesse",
+      "culpabilité",
+      "anxiété"
+    ],
+    "correta": 3,
+    "referencia": "1 Pierre 5:7",
+    "curiosidade": "Verset 1 Pierre 5:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 214,
+    "fase": 214,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de 2 Corinthiens contient - il?",
+    "alternativas": [
+      "11 chapitres",
+      "18 chapitres",
+      "13 chapitres",
+      "15 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "2 Corinthiens (Nouveau Testament)",
+    "curiosidade": "2 Corinthiens fait partie du Nouveau Testament. Il montre le cœur pastoral de Paul au milieu des tribulations."
+  },
+  {
+    "id": 215,
+    "fase": 215,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Il présente l'armure de Dieu et l'unité de l'Eglise.\"",
+    "alternativas": [
+      "Exode",
+      "Éphésiens",
+      "1 Thessaloniciens",
+      "Jacques"
+    ],
+    "correta": 1,
+    "referencia": "Éphésiens 1",
+    "curiosidade": "Le livre des Éphésiens a 6 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 216,
+    "fase": 216,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 216]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 217,
+    "fase": 217,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre de 1 Thessaloniciens est - il classé?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Rois et prophètes",
+      "Cartes"
+    ],
+    "correta": 3,
+    "referencia": "1 Thessaloniciens (Nouveau Testament)",
+    "curiosidade": "Encouragez les chrétiens à revenir sur Jésus."
+  },
+  {
+    "id": 218,
+    "fase": 218,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Dieu est notre refuge et notre force, bien présent dans l'angoisse. (Modification no 218)",
+    "alternativas": [
+      "chemin",
+      "trésor",
+      "Aide",
+      "Juge"
+    ],
+    "correta": 2,
+    "referencia": "Psaumes 46:1",
+    "curiosidade": "Verset enregistré dans Psaumes 46:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 219,
+    "fase": 219,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description : « Apporter des conseils pratiques pour la direction de l'Église ? »",
+    "alternativas": [
+      "Joshua",
+      "1 Timothée",
+      "Hébreux",
+      "Apocalypse"
+    ],
+    "correta": 1,
+    "referencia": "1 Timothée 1",
+    "curiosidade": "Le Livre de 1 Timothée a 6 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 220,
+    "fase": 220,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Orientale sur les bonnes œuvres et l'organisation des églises en Crète\"?",
+    "alternativas": [
+      "Tito",
+      "Jacques",
+      "Genèse",
+      "Juges"
+    ],
+    "correta": 0,
+    "referencia": "Tito 1",
+    "curiosidade": "Le livre de Tite a 3 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 221,
+    "fase": 221,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Demande pardon et accueil chrétien pour Onesime\"?",
+    "alternativas": [
+      "1 Pierre",
+      "Exode",
+      "C'est moi.",
+      "Nom du fichier"
+    ],
+    "correta": 3,
+    "referencia": "Philémon 1",
+    "curiosidade": "Le livre de Philémon a 1 chapitre(s) et appartient à la section Lettres."
+  },
+  {
+    "id": 222,
+    "fase": 222,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Montrer la supériorité du Christ sur l'ancienne alliance.\"",
+    "alternativas": [
+      "Lévitique",
+      "1 Samuel",
+      "Hébreux",
+      "1 Jean"
+    ],
+    "correta": 2,
+    "referencia": "Hébreux 1",
+    "curiosidade": "Le livre des Hébreux a 13 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 223,
+    "fase": 223,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "La tour forte est le nom de l'Éternel; pour elle court le et est en sécurité. (Modification no 223)",
+    "alternativas": [
+      "roi",
+      "équitable",
+      "riche",
+      "forte"
+    ],
+    "correta": 1,
+    "referencia": "Proverbes 18:10",
+    "curiosidade": "Verset enregistré à Proverbes 18:10, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 224,
+    "fase": 224,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Combien de chapitres le livre biblique de Jacques a - t - il?",
+    "alternativas": [
+      "5 chapitres",
+      "7 chapitres",
+      "3 chapitres",
+      "10 chapitres"
+    ],
+    "correta": 0,
+    "referencia": "Jacques (Nouveau Testament)",
+    "curiosidade": "Jacques fait partie du Nouveau Testament. Elle enseigne que la vraie foi se manifeste dans les œuvres."
+  },
+  {
+    "id": 225,
+    "fase": 225,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description : « Réaffirme que Dieu est amour et lumière ? »",
+    "alternativas": [
+      "Genèse",
+      "Joshua",
+      "2 Rois",
+      "1 Jean"
+    ],
+    "correta": 3,
+    "referencia": "1 Jean 1",
+    "curiosidade": "Le Livre de 1 Jean a 5 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 226,
+    "fase": 226,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 226]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 227,
+    "fase": 227,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre de la Genèse est - il classé?",
+    "alternativas": [
+      "Rois et prophètes",
+      "Pentateuque",
+      "Évangiles",
+      "Cartes"
+    ],
+    "correta": 1,
+    "referencia": "Genèse (Ancien Testament)",
+    "curiosidade": "Narrate la création du monde, le déluge et les patriarches."
+  },
+  {
+    "id": 228,
+    "fase": 228,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Demandez, et il vous sera donné; cherchez, et . (Changer #228).",
+    "alternativas": [
+      "Vous trouverez",
+      "Ils se reposeront.",
+      "Ils chanteront",
+      "Ils s'enfuiront."
+    ],
+    "correta": 0,
+    "referencia": "Matthieu 7:7",
+    "curiosidade": "Verset enregistré à Matthieu 7:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 229,
+    "fase": 229,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Rapports la délivrance d'Israël de l'Egypte et la reddition de la Loi.\"",
+    "alternativas": [
+      "Joshua",
+      "1 Rois",
+      "Psaumes",
+      "Exode"
+    ],
+    "correta": 3,
+    "referencia": "Exode 1",
+    "curiosidade": "Le livre d'Exode a 40 chapitres et appartient à la section Pentateuque."
+  },
+  {
+    "id": 230,
+    "fase": 230,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Apportez des conseils sur la sainteté, les offrandes et les fêtes saintes.\"",
+    "alternativas": [
+      "2 Rois",
+      "Proverbes",
+      "Lévitique",
+      "Juges"
+    ],
+    "correta": 2,
+    "referencia": "Lévitique 1",
+    "curiosidade": "Le livre de Lévitique a 27 chapitres et appartient à la section Pentateuque."
+  },
+  {
+    "id": 231,
+    "fase": 231,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 2,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Décrivez les recensements et le pèlerinage dans le désert\"?",
+    "alternativas": [
+      "Ecclésiaste",
+      "Nombres",
+      "C'est moi.",
+      "Ezra"
+    ],
+    "correta": 1,
+    "referencia": "Numéros 1",
+    "curiosidade": "Le Livre des Nombres a 36 chapitres et appartient à la section Pentateuque."
+  },
+  {
+    "id": 232,
+    "fase": 232,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Contient les derniers discours de Moïse avant d'entrer en Canaan\"?",
+    "alternativas": [
+      "Deutéronome",
+      "1 Samuel",
+      "Néhémie",
+      "Isaïe"
+    ],
+    "correta": 0,
+    "referencia": "Deutéronome 1",
+    "curiosidade": "Le livre de Deutéronome a 34 chapitres et appartient à la section Pentateuque."
+  },
+  {
+    "id": 233,
+    "fase": 233,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Nous savons que Dieu agit en toutes choses pour ceux qui l'aiment. (Modification no 233)",
+    "alternativas": [
+      "peur",
+      "fatigue",
+      "silence",
+      "Très bien."
+    ],
+    "correta": 3,
+    "referencia": "Romains 8:28",
+    "curiosidade": "Verset enregistré en Romains 8:28, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 234,
+    "fase": 234,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Combien de chapitres le livre biblique de Josué a - t - il?",
+    "alternativas": [
+      "22 chapitres",
+      "29 chapitres",
+      "24 chapitres",
+      "26 chapitres"
+    ],
+    "correta": 2,
+    "referencia": "Josué (Ancien Testament)",
+    "curiosidade": "Josué fait partie de l'Ancien Testament. Elle raconte la conquête et la division de la Terre promise."
+  },
+  {
+    "id": 235,
+    "fase": 235,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre de 1 Samuel est - il classé?",
+    "alternativas": [
+      "Cartes",
+      "Rois et prophètes",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel (Ancien Testament)",
+    "curiosidade": "Il rapporte la transition des juges à la monarchie avec Saül et David."
+  },
+  {
+    "id": 236,
+    "fase": 236,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 236]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 237,
+    "fase": 237,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique le Livre des Rois est - il classé?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Cartes",
+      "Rois et prophètes"
+    ],
+    "correta": 3,
+    "referencia": "1 Rois (Ancien Testament)",
+    "curiosidade": "Elle rapporte la construction du Temple par Salomon et le ministère d'Élie."
+  },
+  {
+    "id": 238,
+    "fase": 238,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Mettez tout le Dieu, pour que vous puissiez vous tenir contre le piège du diable. (Modification no 238).",
+    "alternativas": [
+      "tunique",
+      "couverture",
+      "armure",
+      "couronne"
+    ],
+    "correta": 2,
+    "referencia": "Éphésiens 6:11",
+    "curiosidade": "Verset enregistré en Éphésiens 6:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 239,
+    "fase": 239,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre d'Ezra?",
+    "alternativas": [
+      "Cartes",
+      "Historique",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "Ezra (Ancien Testament)",
+    "curiosidade": "Il rapporte le retour de l'exil et la reconstruction du Temple."
+  },
+  {
+    "id": 240,
+    "fase": 240,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Rapporte le retour de l'exil et la reconstruction du Temple\"?",
+    "alternativas": [
+      "Ezra",
+      "Psaumes",
+      "Daniel",
+      "- Oui."
+    ],
+    "correta": 0,
+    "referencia": "Ezra 1",
+    "curiosidade": "Le livre d'Ezra a 10 chapitres et appartient à la section Historique."
+  },
+  {
+    "id": 241,
+    "fase": 241,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre d'Esther?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Cartes",
+      "Historique"
+    ],
+    "correta": 3,
+    "referencia": "Esther (Ancien Testament)",
+    "curiosidade": "Narre la délivrance des Juifs en Perse."
+  },
+  {
+    "id": 242,
+    "fase": 242,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Narra la délivrance des Juifs en Perse\"?",
+    "alternativas": [
+      "Malachie",
+      "Romains",
+      "Esther",
+      "Ecclésiaste"
+    ],
+    "correta": 2,
+    "referencia": "Esther 1",
+    "curiosidade": "Le livre d'Esther a 10 chapitres et appartient à la section historique."
+  },
+  {
+    "id": 243,
+    "fase": 243,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Heureux l'homme qui ne marche pas selon le conseil du . (Changer 243)",
+    "alternativas": [
+      "scribes",
+      "Sans Dieu",
+      "Rois",
+      "sage"
+    ],
+    "correta": 1,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Verset enregistré en Psaume 1:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 244,
+    "fase": 244,
+    "tipo": "quiz",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"C'est le plus grand livre de la Bible en nombre de chapitres\"?",
+    "alternativas": [
+      "Psaumes",
+      "Jérémie",
+      "Marquer",
+      "2 Corinthiens"
+    ],
+    "correta": 0,
+    "referencia": "Psaumes 1",
+    "curiosidade": "Le livre des Psaumes a 150 chapitres et appartient à la section Psaumes."
+  },
+  {
+    "id": 245,
+    "fase": 245,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Ecclésiaste?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Cartes",
+      "Poétique"
+    ],
+    "correta": 3,
+    "referencia": "Ecclésiaste (Ancien Testament)",
+    "curiosidade": "Il réfléchit au sens de la vie sous le soleil."
+  },
+  {
+    "id": 246,
+    "fase": 246,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 246]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 247,
+    "fase": 247,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Jérémie?",
+    "alternativas": [
+      "Cartes",
+      "Rois et prophètes",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "Jérémie (Ancien Testament)",
+    "curiosidade": "Annonce de la nouvelle alliance et de l'exil à Babylone."
+  },
+  {
+    "id": 248,
+    "fase": 248,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "Faites confiance au Seigneur de tous vos hommes, et ne vous fiez pas à votre intelligence. (Changement n° 248)",
+    "alternativas": [
+      "coeur",
+      "bras",
+      "or",
+      "heure"
+    ],
+    "correta": 0,
+    "referencia": "Proverbes 3:5",
+    "curiosidade": "Verset enregistré en Proverbes 3:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 249,
+    "fase": 249,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique le livre de Jonas est - il classé?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Cartes",
+      "Rois et prophètes"
+    ],
+    "correta": 3,
+    "referencia": "Jonas (Ancien Testament)",
+    "curiosidade": "Il montre que la miséricorde de Dieu atteint la ville de Ninive."
+  },
+  {
+    "id": 250,
+    "fase": 250,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Montrer la miséricorde de Dieu en atteignant la ville de Ninive\"?",
+    "alternativas": [
+      "2 Corinthiens",
+      "1 Timothée",
+      "Jonas",
+      "Lucas"
+    ],
+    "correta": 2,
+    "referencia": "Jonas 1",
+    "curiosidade": "Le livre de Jonas a 4 chapitres et appartient à la section Rois et prophètes."
+  },
+  {
+    "id": 251,
+    "fase": 251,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Matthieu?",
+    "alternativas": [
+      "Rois et prophètes",
+      "Évangiles",
+      "Pentateuque",
+      "Cartes"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu (Nouveau Testament)",
+    "curiosidade": "Il présente Jésus comme le Roi promis et apporte le Sermon sur la montagne."
+  },
+  {
+    "id": 252,
+    "fase": 252,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Il présente Jésus comme le Roi promis et apporte le Sermon sur la montagne.\"",
+    "alternativas": [
+      "Matthieu",
+      "Actes des Apôtres",
+      "Éphésiens",
+      "Nom du fichier"
+    ],
+    "correta": 0,
+    "referencia": "Matthieu 1",
+    "curiosidade": "Le livre de Matthieu a 28 chapitres et appartient à la section des Évangiles."
+  },
+  {
+    "id": 253,
+    "fase": 253,
+    "tipo": "complete_versiculo",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Sois fort et ! Ne paniquez pas ou ne vous découragez pas. (Modification no 253)",
+    "alternativas": [
+      "silencieux",
+      "rapide",
+      "riche",
+      "Brave."
+    ],
+    "correta": 3,
+    "referencia": "Josué 1:9",
+    "curiosidade": "Verset enregistré en Josué 1:9, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 254,
+    "fase": 254,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description : « Écrit par un médecin, il met en évidence la compassion de Jésus pour tous ? »",
+    "alternativas": [
+      "Colossiens",
+      "Jacques",
+      "Lucas",
+      "1 Corinthiens"
+    ],
+    "correta": 2,
+    "referencia": "Luc 1",
+    "curiosidade": "Le livre de Luc a 24 chapitres et appartient à la section des Évangiles."
+  },
+  {
+    "id": 255,
+    "fase": 255,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique le livre des Actes des Apôtres est - il classé?",
+    "alternativas": [
+      "Cartes",
+      "Actes",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "Actes des Apôtres (Nouveau Testament)",
+    "curiosidade": "Elle raconte la naissance de l'Église et les voyages missionnaires."
+  },
+  {
+    "id": 256,
+    "fase": 256,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 256]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 257,
+    "fase": 257,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre des 1 Corinthiens est - il classé?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Rois et prophètes",
+      "Cartes"
+    ],
+    "correta": 3,
+    "referencia": "1 Corinthiens (Nouveau Testament)",
+    "curiosidade": "Il dirige l'église corinthienne sur l'unité, les dons et l'amour."
+  },
+  {
+    "id": 258,
+    "fase": 258,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Et ils connaîtront la vérité, et la vérité la.",
+    "alternativas": [
+      "Tu vas te cacher.",
+      "Ils vont la fermer.",
+      "Vous relâcherez",
+      "Vous jugerez"
+    ],
+    "correta": 2,
+    "referencia": "Jean 8:32",
+    "curiosidade": "Verset enregistré dans Jean 8:32, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 259,
+    "fase": 259,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Galates?",
+    "alternativas": [
+      "Rois et prophètes",
+      "Cartes",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "Galates (Nouveau Testament)",
+    "curiosidade": "Il met en lumière la liberté chrétienne et le fruit de l'Esprit."
+  },
+  {
+    "id": 260,
+    "fase": 260,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Il met en évidence la liberté chrétienne et le fruit de l'Esprit.\"",
+    "alternativas": [
+      "Galates",
+      "1 Thessaloniciens",
+      "Jacques",
+      "Exode"
+    ],
+    "correta": 0,
+    "referencia": "Galates 1",
+    "curiosidade": "Le livre des Galates a 6 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 261,
+    "fase": 261,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Philippiens?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Rois et prophètes",
+      "Cartes"
+    ],
+    "correta": 3,
+    "referencia": "Philippiens (Nouveau Testament)",
+    "curiosidade": "C'est la lettre de joie."
+  },
+  {
+    "id": 262,
+    "fase": 262,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Il est connu comme la lettre de joie\"?",
+    "alternativas": [
+      "1 Jean",
+      "Nombres",
+      "Philippiens",
+      "Tito"
+    ],
+    "correta": 2,
+    "referencia": "Philippiens 1",
+    "curiosidade": "Le livre des Philippiens a 4 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 263,
+    "fase": 263,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Mais le fruit de l'Esprit est l'amour, la joie, la paix, la patience, la bonté, la bonté et . (Changement 263)",
+    "alternativas": [
+      "richesse",
+      "Fidélité",
+      "fierté",
+      "Vite !"
+    ],
+    "correta": 1,
+    "referencia": "Galates 5:22",
+    "curiosidade": "Verset enregistré en Galates 5:22, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 264,
+    "fase": 264,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Encourager les chrétiens sur le retour de Jésus\"?",
+    "alternativas": [
+      "1 Thessaloniciens",
+      "Hébreux",
+      "Apocalypse",
+      "Joshua"
+    ],
+    "correta": 0,
+    "referencia": "1 Thessaloniciens 1",
+    "curiosidade": "Le Livre de 1 Thessaloniciens a 5 chapitre(s) et appartient à la section Lettres."
+  },
+  {
+    "id": 265,
+    "fase": 265,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre de Tite est - il classé?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Rois et prophètes",
+      "Cartes"
+    ],
+    "correta": 3,
+    "referencia": "Titus (Nouveau Testament)",
+    "curiosidade": "Guide les bonnes œuvres et l'organisation des églises en Crète."
+  },
+  {
+    "id": 266,
+    "fase": 266,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 266]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 267,
+    "fase": 267,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Hébreux?",
+    "alternativas": [
+      "Rois et prophètes",
+      "Cartes",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "Hébreux (Nouveau Testament)",
+    "curiosidade": "Il montre la supériorité du Christ sur l'ancienne alliance."
+  },
+  {
+    "id": 268,
+    "fase": 268,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Ceux qui n'aiment pas ne connaissent pas Dieu, parce que Dieu est .",
+    "alternativas": [
+      "Amour",
+      "rigueur",
+      "peur",
+      "silence"
+    ],
+    "correta": 0,
+    "referencia": "1 Jean 4:8",
+    "curiosidade": "Verset 1 Jean 4:8, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 269,
+    "fase": 269,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le Livre de 1 Pierre est - il classé?",
+    "alternativas": [
+      "Pentateuque",
+      "Évangiles",
+      "Rois et prophètes",
+      "Cartes"
+    ],
+    "correta": 3,
+    "referencia": "1 Pierre (Nouveau Testament)",
+    "curiosidade": "Elle renforce les chrétiens confrontés à la persécution."
+  },
+  {
+    "id": 270,
+    "fase": 270,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Renforce les chrétiens qui ont été persécutés\"?",
+    "alternativas": [
+      "Joshua",
+      "2 Rois",
+      "1 Pierre",
+      "Genèse"
+    ],
+    "correta": 2,
+    "referencia": "1 Pierre 1",
+    "curiosidade": "Le Livre de 1 Pierre a 5 chapitres et appartient à la section Lettres."
+  },
+  {
+    "id": 271,
+    "fase": 271,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Jude?",
+    "alternativas": [
+      "Rois et prophètes",
+      "Cartes",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "Jude (Nouveau Testament)",
+    "curiosidade": "Il exhorte les fidèles à lutter pour la foi donnée aux saints."
+  },
+  {
+    "id": 272,
+    "fase": 272,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Quel Nouveau Testament du Livre correspond à la description: \"Appele les fidèles à lutter pour la foi donnée aux saints.\"",
+    "alternativas": [
+      "Judas",
+      "Lévitique",
+      "C'est moi.",
+      "Néhémie"
+    ],
+    "correta": 0,
+    "referencia": "Jude 1",
+    "curiosidade": "Le livre de Judas a 1 chapitre(s) et appartient à la section Lettres."
+  },
+  {
+    "id": 273,
+    "fase": 273,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Celui qui habite dans la cachette du Très-Haut, au Tout-Puissant, se reposera. (Modification no 273)",
+    "alternativas": [
+      "port",
+      "Tableau",
+      "devant",
+      "ombre"
+    ],
+    "correta": 3,
+    "referencia": "Psaumes 91:1",
+    "curiosidade": "Verset consigné dans les Psaumes 91:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 274,
+    "fase": 274,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"La création du monde, le déluge et les patriarches racontent\"?",
+    "alternativas": [
+      "1 Rois",
+      "Psaumes",
+      "Genèse",
+      "Joshua"
+    ],
+    "correta": 2,
+    "referencia": "Genèse 1",
+    "curiosidade": "Le livre de la Genèse a 50 chapitres et appartient à la section Pentateuque."
+  },
+  {
+    "id": 275,
+    "fase": 275,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Lévitique?",
+    "alternativas": [
+      "Rois et prophètes",
+      "Pentateuque",
+      "Évangiles",
+      "Cartes"
+    ],
+    "correta": 1,
+    "referencia": "Lévitique (Ancien Testament)",
+    "curiosidade": "Il apporte des conseils sur la sainteté, les offrandes et les fêtes sacrées."
+  },
+  {
+    "id": 276,
+    "fase": 276,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 276]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 277,
+    "fase": 277,
+    "tipo": "quiz",
+    "categoria": "Pentateuque",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre de Deutéronome est - il classé?",
+    "alternativas": [
+      "Évangiles",
+      "Cartes",
+      "Rois et prophètes",
+      "Pentateuque"
+    ],
+    "correta": 3,
+    "referencia": "Deutéronome (Ancien Testament)",
+    "curiosidade": "Il contient les derniers discours de Moïse avant son entrée en Canaan."
+  },
+  {
+    "id": 278,
+    "fase": 278,
+    "tipo": "complete_versiculo",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Ne craignez pas, car je suis avec vous; ne soyez pas étonnés, car je suis votre . (Changer #278).",
+    "alternativas": [
+      "serviteur",
+      "prophète",
+      "Mon Dieu.",
+      "frère"
+    ],
+    "correta": 2,
+    "referencia": "Ésaïe 41:10",
+    "curiosidade": "Verset enregistré à Ésaïe 41:10, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 279,
+    "fase": 279,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Juges?",
+    "alternativas": [
+      "Cartes",
+      "Historique",
+      "Pentateuque",
+      "Évangiles"
+    ],
+    "correta": 1,
+    "referencia": "Juges (Ancien Testament)",
+    "curiosidade": "Présente des dirigeants comme Deborah, Gideon et Samson."
+  },
+  {
+    "id": 280,
+    "fase": 280,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 1,
+    "pergunta": "Quel livre de l'Ancien Testament correspond à la description: \"Présenter des dirigeants comme Deborah, Gédéon et Samson\"?",
+    "alternativas": [
+      "Juges",
+      "2 Rois",
+      "Psaumes",
+      "Jonas"
+    ],
+    "correta": 0,
+    "referencia": "Juges 1",
+    "curiosidade": "Le livre des Juges a 21 chapitres et appartient à la section Historique."
+  },
+  {
+    "id": 281,
+    "fase": 281,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Samuel?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel a 24 chapitres. Le règne de David sur tout Israël est raconté."
+  },
+  {
+    "id": 282,
+    "fase": 282,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique le livre de 2 Samuel est - il classé?",
+    "alternativas": [
+      "Évangiles",
+      "Cartes",
+      "Rois et prophètes",
+      "Pentateuque"
+    ],
+    "correta": 2,
+    "referencia": "2 Samuel (Ancien Testament)",
+    "curiosidade": "Le règne de David sur tout Israël est raconté."
+  },
+  {
+    "id": 283,
+    "fase": 283,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Venez à moi, tous ceux qui sont fatigués et chargés, et je vous donnerai.",
+    "alternativas": [
+      "Puissance",
+      "repos",
+      "or",
+      "célébrité"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu 11:28",
+    "curiosidade": "Verset enregistré dans Matthieu 11:28, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 284,
+    "fase": 284,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique le livre de 2 Rois est - il classé?",
+    "alternativas": [
+      "Rois et prophètes",
+      "Pentateuque",
+      "Évangiles",
+      "Cartes"
+    ],
+    "correta": 0,
+    "referencia": "2 Rois (Ancien Testament)",
+    "curiosidade": "Il raconte les miracles d'Élisée et l'exil des royaumes."
+  },
+  {
+    "id": 285,
+    "fase": 285,
+    "tipo": "quiz",
+    "categoria": "Historique",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Néhémie?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Néhémie 1:1",
+    "curiosidade": "Néhémie a 13 chapitres. Il décrit la reconstruction des murs de Jérusalem."
+  },
+  {
+    "id": 286,
+    "fase": 286,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 286]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 287,
+    "fase": 287,
+    "tipo": "quiz",
+    "categoria": "Poétique",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Job?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Emploi 1:1",
+    "curiosidade": "Job a 42 chapitres. Traiter avec persévérance face à la souffrance."
+  },
+  {
+    "id": 288,
+    "fase": 288,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Ne vous conformez pas au modèle de ce monde, mais transformez-vous en renouvelant votre (Changer #288).",
+    "alternativas": [
+      "esprit",
+      "chez soi",
+      "vêtements",
+      "voix"
+    ],
+    "correta": 0,
+    "referencia": "Romains 12:2",
+    "curiosidade": "Verset enregistré en Romains 12:2, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 289,
+    "fase": 289,
+    "tipo": "quiz",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Proverbes?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Proverbes 1:1",
+    "curiosidade": "Proverbes a 31 chapitres. Il recueille des conseils pratiques de sagesse pour la vie quotidienne."
+  },
+  {
+    "id": 290,
+    "fase": 290,
+    "tipo": "quiz",
+    "categoria": "Proverbes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre des Proverbes?",
+    "alternativas": [
+      "Évangiles",
+      "Cartes",
+      "Proverbes",
+      "Pentateuque"
+    ],
+    "correta": 2,
+    "referencia": "Proverbes (Ancien Testament)",
+    "curiosidade": "Il recueille des conseils pratiques de sagesse pour la vie quotidienne."
+  },
+  {
+    "id": 291,
+    "fase": 291,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre d'Ésaïe?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Ésaïe 1:1",
+    "curiosidade": "Ésaïe a 66 chapitres. Il contient de nombreuses prophéties messianiques accomplies en Jésus."
+  },
+  {
+    "id": 292,
+    "fase": 292,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quel groupe biblique est classé le livre d'Ésaïe?",
+    "alternativas": [
+      "Rois et prophètes",
+      "Pentateuque",
+      "Évangiles",
+      "Cartes"
+    ],
+    "correta": 0,
+    "referencia": "Ésaïe (Ancien Testament)",
+    "curiosidade": "Il contient de nombreuses prophéties messianiques accomplies en Jésus."
+  },
+  {
+    "id": 293,
+    "fase": 293,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 1,
+    "pergunta": "Si l'un d'entre vous manque, demandez à Dieu, qui le donne à tous librement. (Modification no 293)",
+    "alternativas": [
+      "richesse",
+      "terres",
+      "célébrité",
+      "sagesse"
+    ],
+    "correta": 3,
+    "referencia": "Jacques 1:5",
+    "curiosidade": "Verset enregistré à Jacques 1:5, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 294,
+    "fase": 294,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique le livre de Daniel est - il classé?",
+    "alternativas": [
+      "Évangiles",
+      "Cartes",
+      "Rois et prophètes",
+      "Pentateuque"
+    ],
+    "correta": 2,
+    "referencia": "Daniel (Ancien Testament)",
+    "curiosidade": "Elle combine l'histoire à Babylone avec des visions prophétiques."
+  },
+  {
+    "id": 295,
+    "fase": 295,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Malachie?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Malachie 1:1",
+    "curiosidade": "Malachie a 4 chapitres. C'est le dernier livre de l'Ancien Testament."
+  },
+  {
+    "id": 296,
+    "fase": 296,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 296]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 297,
+    "fase": 297,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Marc?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Marque 1:1",
+    "curiosidade": "Mark a 16 chapitres. C'est l'Evangile le plus court et le plus dynamique, mettant en évidence les actions de Jésus."
+  },
+  {
+    "id": 298,
+    "fase": 298,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 1,
+    "pergunta": "Le Seigneur est ma lumière et ma ; qui craindrai-je ? (Modification no 298).",
+    "alternativas": [
+      "richesse",
+      "épée",
+      "salut",
+      "couronne"
+    ],
+    "correta": 2,
+    "referencia": "Psaumes 27:1",
+    "curiosidade": "Verset enregistré dans Psaumes 27:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 299,
+    "fase": 299,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 1,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jean?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Jean 1:1",
+    "curiosidade": "Jean a 21 chapitres. Il souligne la divinité de Jésus et ses sept signes."
+  },
+  {
+    "id": 300,
+    "fase": 300,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Dans quel groupe biblique est classé le livre de Jean?",
+    "alternativas": [
+      "Évangiles",
+      "Pentateuque",
+      "Cartes",
+      "Rois et prophètes"
+    ],
+    "correta": 0,
+    "referencia": "Jean (Nouveau Testament)",
+    "curiosidade": "Il souligne la divinité de Jésus et ses sept signes."
+  }
+]

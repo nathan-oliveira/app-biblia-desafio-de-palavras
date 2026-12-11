@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUp, ChevronLeft, ChevronRight, X } from 'lucide-react';
+import { ArrowDown, ArrowRight, ArrowUp, ChevronLeft, X } from 'lucide-react';
 import { ReactNode, useEffect, useState } from 'react';
 import {
   BibleBookIcon,
@@ -11,105 +11,29 @@ import {
   TrophyGoldIcon,
 } from './GameIcons';
 import LionMascot from './LionMascot';
+import { AppLocale, getOnboardingText, getTourCommonText } from '../i18n';
 
 type DockMenuKey = 'map' | 'ranks' | 'achievements' | 'review';
 
 interface OnboardingStep {
   id: string;
   target: string | null;
-  title: string;
-  description: string;
   icon: ReactNode;
   actionMenu?: DockMenuKey;
   actionPlay?: boolean;
 }
 
 const STEPS: OnboardingStep[] = [
-  {
-    id: 'welcome',
-    target: null,
-    title: 'Bem-vindo ao Desafio!',
-    description:
-      'Explore mais de 900 fases offline sobre a Bíblia. Vamos fazer um tour rápido de como tudo funciona.',
-    icon: <BibleBookIcon size={24} />,
-  },
-  {
-    id: 'rank',
-    target: 'rank',
-    title: 'Patentes e Progresso',
-    description:
-      'Cada acerto soma pontos para subir pelas 21 patentes — de Ouvinte I até Guardião da Palavra — e ganhar o selo Invicto.',
-    icon: <TrophyGoldIcon size={22} />,
-  },
-  {
-    id: 'play',
-    target: 'play',
-    title: 'Jogar Fase e Ajudas',
-    description:
-      'Toque aqui para iniciar. No quiz você pode usar ajudas (50/50, Referência e Pular) e encarar fases especiais 2x a cada 5 níveis.',
-    icon: <PlayBadgeIcon size={22} dark={false} />,
-  },
-  {
-    id: 'map',
-    target: 'map',
-    title: 'O Caminho (Mapa)',
-    description:
-      'Acompanhe sua jornada por 30 cidades bíblicas divididas em 3 mapas: Jesus, Apóstolos e Profetas.',
-    icon: <MapPinGoldIcon size={22} />,
-  },
-  {
-    id: 'daily',
-    target: 'daily',
-    title: 'Moedas, Desafio e Presentes',
-    description:
-      'Use Moedas de Sabedoria para pedir ajudas. Ganhe moedas extras todo dia no Desafio Diário e no botão de Presente logo abaixo.',
-    icon: <CalendarGoldIcon size={22} />,
-  },
-  {
-    id: 'dock-map',
-    target: 'dock-map',
-    title: '1/4 • Toque em Mapa',
-    description:
-      'Agora toque no botão Mapa indicado pela seta abaixo para conhecer sua jornada pelas cidades bíblicas.',
-    icon: <CompassGoldIcon size={22} />,
-    actionMenu: 'map',
-  },
-  {
-    id: 'dock-ranks',
-    target: 'dock-ranks',
-    title: '2/4 • Toque em Patentes',
-    description:
-      'Toque em Patentes abaixo para ver todos os 21 níveis e como funciona a proteção contra rebaixamento.',
-    icon: <TrophyGoldIcon size={22} />,
-    actionMenu: 'ranks',
-  },
-  {
-    id: 'dock-achievements',
-    target: 'dock-achievements',
-    title: '3/4 • Toque em Conquistas',
-    description:
-      'Toque em Conquistas abaixo para conferir as medalhas e recompensas extras em moedas.',
-    icon: <RibbonMedalIcon size={22} />,
-    actionMenu: 'achievements',
-  },
-  {
-    id: 'dock-review',
-    target: 'dock-review',
-    title: '4/4 • Toque em Revisão',
-    description:
-      'Por último, toque em Revisão abaixo para ver onde ficam salvas as perguntas que você precisar praticar.',
-    icon: <ReviewCyanIcon size={22} />,
-    actionMenu: 'review',
-  },
-  {
-    id: 'go-play',
-    target: 'play',
-    title: 'Hora de Jogar!',
-    description:
-      'Toque no botão Jogar Fase 1 acima para começar sua primeira fase e conhecer as ajudas do quiz!',
-    icon: <PlayBadgeIcon size={22} dark={false} />,
-    actionPlay: true,
-  },
+  { id: 'welcome', target: null, icon: <BibleBookIcon size={24} /> },
+  { id: 'rank', target: 'rank', icon: <TrophyGoldIcon size={22} /> },
+  { id: 'play', target: 'play', icon: <PlayBadgeIcon size={22} dark={false} /> },
+  { id: 'map', target: 'map', icon: <MapPinGoldIcon size={22} /> },
+  { id: 'daily', target: 'daily', icon: <CalendarGoldIcon size={22} /> },
+  { id: 'dock-map', target: 'dock-map', icon: <CompassGoldIcon size={22} />, actionMenu: 'map' },
+  { id: 'dock-ranks', target: 'dock-ranks', icon: <TrophyGoldIcon size={22} />, actionMenu: 'ranks' },
+  { id: 'dock-achievements', target: 'dock-achievements', icon: <RibbonMedalIcon size={22} />, actionMenu: 'achievements' },
+  { id: 'dock-review', target: 'dock-review', icon: <ReviewCyanIcon size={22} />, actionMenu: 'review' },
+  { id: 'go-play', target: 'play', icon: <PlayBadgeIcon size={22} dark={false} />, actionPlay: true },
 ];
 
 interface Rect {
@@ -120,6 +44,7 @@ interface Rect {
 }
 
 interface OnboardingTourProps {
+  locale: AppLocale;
   stepIndex: number;
   onStepChange: (nextIndex: number) => void;
   onSelectDockMenu: (menu: DockMenuKey) => void;
@@ -128,6 +53,7 @@ interface OnboardingTourProps {
 }
 
 export default function OnboardingTour({
+  locale,
   stepIndex,
   onStepChange,
   onSelectDockMenu,
@@ -197,6 +123,8 @@ export default function OnboardingTour({
         transform: 'translateX(-50%)',
         width: 'min(92vw, 400px)',
       };
+
+  const stepText = getOnboardingText(locale, step.id);
 
   return (
     <div
@@ -268,7 +196,7 @@ export default function OnboardingTour({
           </div>
 
           <button
-            aria-label={step.title}
+            aria-label={getTourCommonText(locale, 'tutorial')}
             onClick={() => {
               if (step.actionPlay) {
                 onStartFirstPhase();
@@ -315,7 +243,7 @@ export default function OnboardingTour({
             onClick={onFinish}
             style={{ padding: '4px 10px', fontSize: '0.78em', borderRadius: 999 }}
           >
-            Pular <X size={13} />
+            {getTourCommonText(locale, 'skip')} <X size={13} />
           </button>
         </div>
 
@@ -328,12 +256,12 @@ export default function OnboardingTour({
         <div className="row-center" style={{ gap: 10 }}>
           {step.icon}
           <h3 className="title-gold display-serif" style={{ margin: 0, fontSize: '1.12em' }}>
-            {step.title}
+            {stepText.title}
           </h3>
         </div>
 
         <p style={{ margin: 0, fontSize: '0.9em', lineHeight: 1.48, color: 'var(--text)' }}>
-          {step.description}
+          {stepText.description}
         </p>
 
         <div style={{ display: 'flex', gap: 5, justifyContent: 'center' }}>
@@ -351,14 +279,14 @@ export default function OnboardingTour({
           ))}
         </div>
 
-        <div className="row-between" style={{ gap: 10 }}>
+        <div className="row-between" style={{ gap: 10, position: 'relative' }}>
           {stepIndex > 0 ? (
             <button
               className="btn btn-secondary"
               onClick={() => onStepChange(Math.max(0, stepIndex - 1))}
               style={{ padding: '10px 14px', fontSize: '0.88em' }}
             >
-              <ChevronLeft size={16} /> Anterior
+              <ChevronLeft size={16} /> {getTourCommonText(locale, 'previous')}
             </button>
           ) : (
             <span />
@@ -366,17 +294,46 @@ export default function OnboardingTour({
 
           {isActionStep ? (
             <span className="text-gold" style={{ fontSize: '0.84em', marginLeft: 'auto' }}>
-              {step.actionPlay ? 'Toque no botão acima ↑' : 'Toque no menu abaixo ↓'}
+              {step.actionPlay ? getTourCommonText(locale, 'tapAbove') : getTourCommonText(locale, 'tapBelow')}
             </span>
           ) : (
+            <>
             <button
               className="btn btn-primary"
               onClick={() => onStepChange(stepIndex + 1)}
-              style={{ padding: '10px 16px', fontSize: '0.9em', marginLeft: 'auto' }}
+              style={{
+                padding: '10px 16px',
+                fontSize: '0.9em',
+                marginLeft: 'auto',
+              }}
             >
-              Próximo
-              <ChevronRight size={16} />
+              {getTourCommonText(locale, 'next')}
             </button>
+            <span
+              aria-hidden="true"
+              style={{
+                position: 'absolute',
+                right: '29px',
+                top: '-100%',
+                width: 30,
+                height: 30,
+                transform: 'translateY(-50%)',
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                borderRadius: '50%',
+                background: 'linear-gradient(180deg, #ffe07d 0%, #e7a424 100%)',
+                border: '2px solid #fff6cf',
+                color: '#241707',
+                boxShadow: '0 4px 10px rgba(0, 0, 0, 0.55)',
+                pointerEvents: 'none',
+                animation: 'tourNextArrowBounce 0.9s ease-in-out infinite',
+                rotate: '90deg'
+              }}
+            >
+              <ArrowRight size={17} strokeWidth={3.2} />
+            </span>
+            </>
           )}
         </div>
       </div>

@@ -1,0 +1,342 @@
+[
+  {
+    "id": 901,
+    "fase": 901,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Jérémie?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament"
+    ],
+    "correta": 3,
+    "referencia": "Jérémie 1:1",
+    "curiosidade": "Jérémie a 52 chapitres. Annonce de la nouvelle alliance et de l'exil à Babylone."
+  },
+  {
+    "id": 902,
+    "fase": 902,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Daniel?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Ancien Testament",
+      "Nouveau Testament"
+    ],
+    "correta": 2,
+    "referencia": "Daniel 1:1",
+    "curiosidade": "Daniel a 12 chapitres. Elle combine l'histoire à Babylone avec des visions prophétiques."
+  },
+  {
+    "id": 903,
+    "fase": 903,
+    "tipo": "complete_versiculo",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Demandez, et il vous sera donné; cherchez, et . (Modifier #903)",
+    "alternativas": [
+      "Ils s'enfuiront.",
+      "Vous trouverez",
+      "Ils se reposeront.",
+      "Ils chanteront"
+    ],
+    "correta": 1,
+    "referencia": "Matthieu 7:7",
+    "curiosidade": "Verset enregistré à Matthieu 7:7, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 904,
+    "fase": 904,
+    "tipo": "quiz",
+    "categoria": "Rois et prophètes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Malachie?",
+    "alternativas": [
+      "Ancien Testament",
+      "Nouveau Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Malachie 1:1",
+    "curiosidade": "Malachie a 4 chapitres. C'est le dernier livre de l'Ancien Testament."
+  },
+  {
+    "id": 905,
+    "fase": 905,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Matthieu?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Matthieu 1:1",
+    "curiosidade": "Matthieu a 28 chapitres. Il présente Jésus comme le Roi promis et apporte le Sermon sur la montagne."
+  },
+  {
+    "id": 906,
+    "fase": 906,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 2,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 906]",
+    "alternativas": [
+      "André",
+      "Matthieu",
+      "Simon Peter",
+      "Jacques"
+    ],
+    "correta": 2,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 907,
+    "fase": 907,
+    "tipo": "quiz",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Luc?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Luc 1:1",
+    "curiosidade": "Luc a 24 chapitres. Écrit par un médecin, il met en évidence la compassion de Jésus pour tous."
+  },
+  {
+    "id": 908,
+    "fase": 908,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Nous savons que Dieu agit en toutes choses pour ceux qui l'aiment. (Modifier 908)",
+    "alternativas": [
+      "Très bien.",
+      "peur",
+      "fatigue",
+      "silence"
+    ],
+    "correta": 0,
+    "referencia": "Romains 8:28",
+    "curiosidade": "Verset enregistré en Romains 8:28, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 909,
+    "fase": 909,
+    "tipo": "quiz",
+    "categoria": "Actes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Actes des Apôtres?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "Actes des Apôtres 1:1",
+    "curiosidade": "Actes des Apôtres a 28 chapitre(s). Elle raconte la naissance de l'Église et les voyages missionnaires."
+  },
+  {
+    "id": 910,
+    "fase": 910,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Romains?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Romains 1:1",
+    "curiosidade": "Les Romains ont 16 chapitres. Il explique profondément la justification par la foi."
+  },
+  {
+    "id": 911,
+    "fase": 911,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Corinthiens?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "1 Corinthiens 1:1",
+    "curiosidade": "1 Corinthiens a 16 chapitres. Il dirige l'église corinthienne sur l'unité, les dons et l'amour."
+  },
+  {
+    "id": 912,
+    "fase": 912,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 2 Corinthiens?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "2 Corinthiens 1:1",
+    "curiosidade": "2 Corinthiens a 13 chapitres. Il montre le cœur pastoral de Paul au milieu des tribulations."
+  },
+  {
+    "id": 913,
+    "fase": 913,
+    "tipo": "complete_versiculo",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Mettez tout le Dieu, pour que vous puissiez vous tenir contre le piège du diable. (Modification n° 913)",
+    "alternativas": [
+      "couronne",
+      "tunique",
+      "couverture",
+      "armure"
+    ],
+    "correta": 3,
+    "referencia": "Éphésiens 6:11",
+    "curiosidade": "Verset enregistré en Éphésiens 6:11, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 914,
+    "fase": 914,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Éphésiens?",
+    "alternativas": [
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament"
+    ],
+    "correta": 2,
+    "referencia": "Éphésiens 1:1",
+    "curiosidade": "Les Éphésiens ont 6 chapitres. Il présente l'armure de Dieu et l'unité de l'Église."
+  },
+  {
+    "id": 915,
+    "fase": 915,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 2,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre des Philippiens?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Philippiens 1:1",
+    "curiosidade": "Philippiens a 4 chapitres. C'est la lettre de joie."
+  },
+  {
+    "id": 916,
+    "fase": 916,
+    "tipo": "quem_disse",
+    "categoria": "Évangiles",
+    "dificuldade": 3,
+    "pergunta": "Qui a dit: \"Où allons-nous? Avez-vous les paroles de la vie éternelle?\" [Phase 916]",
+    "alternativas": [
+      "Simon Peter",
+      "Jacques",
+      "André",
+      "Matthieu"
+    ],
+    "correta": 0,
+    "referencia": "Jean 6:68",
+    "curiosidade": "Pierre reconnut en Jésus le Saint de Dieu."
+  },
+  {
+    "id": 917,
+    "fase": 917,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de 1 Thessaloniciens?",
+    "alternativas": [
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques",
+      "Nouveau Testament"
+    ],
+    "correta": 3,
+    "referencia": "1 Thessaloniciens 1:1",
+    "curiosidade": "1 Thessaloniciens a 5 chapitres. Encouragez les chrétiens à revenir sur Jésus."
+  },
+  {
+    "id": 918,
+    "fase": 918,
+    "tipo": "complete_versiculo",
+    "categoria": "Psaumes",
+    "dificuldade": 2,
+    "pergunta": "Heureux l'homme qui ne marche pas selon les conseils du . (Change 918)",
+    "alternativas": [
+      "sage",
+      "scribes",
+      "Sans Dieu",
+      "Rois"
+    ],
+    "correta": 2,
+    "referencia": "Psaumes 1:1",
+    "curiosidade": "Verset enregistré en Psaume 1:1, beaucoup utilisé pour l'édification et la mémorisation."
+  },
+  {
+    "id": 919,
+    "fase": 919,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Tite?",
+    "alternativas": [
+      "Lettres extracanoniques",
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques"
+    ],
+    "correta": 1,
+    "referencia": "Titre 1:1",
+    "curiosidade": "Titus a 3 chapitres. Guide les bonnes œuvres et l'organisation des églises en Crète."
+  },
+  {
+    "id": 920,
+    "fase": 920,
+    "tipo": "quiz",
+    "categoria": "Cartes",
+    "dificuldade": 3,
+    "pergunta": "Dans quelle volonté de la Bible se trouve le livre de Philémon?",
+    "alternativas": [
+      "Nouveau Testament",
+      "Ancien Testament",
+      "Apocryphales historiques",
+      "Lettres extracanoniques"
+    ],
+    "correta": 0,
+    "referencia": "Philémon 1:1",
+    "curiosidade": "Philémon a 1 chapitre(s). Demandez pardon et bienvenue chrétienne pour Onesime."
+  }
+]

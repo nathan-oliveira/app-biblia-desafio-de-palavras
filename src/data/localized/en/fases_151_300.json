@@ -1,0 +1,2552 @@
+[
+  {
+    "id": 151,
+    "fase": 151,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Face perseverance before suffering\"?",
+    "alternativas": [
+      "Acts of the Apostles",
+      "Job",
+      "Proverbs",
+      "Jonas"
+    ],
+    "correta": 1,
+    "referencia": "Job 1",
+    "curiosidade": "The book of Job has 42 chapter(s) and belongs to the Poetics section."
+  },
+  {
+    "id": 152,
+    "fase": 152,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Job have?",
+    "alternativas": [
+      "42 chapters",
+      "44 chapters",
+      "40 chapters",
+      "47 chapters"
+    ],
+    "correta": 0,
+    "referencia": "Job (Old Testament)",
+    "curiosidade": "Job is part of the Old Testament. Deal with perseverance in the face of suffering."
+  },
+  {
+    "id": 153,
+    "fase": 153,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Do not conform to the pattern of this world, but transform yourselves by renewing your                                                                                                                                                                                                                                                 (Change #153)",
+    "alternativas": [
+      "home",
+      "clothing",
+      "voice",
+      "mind"
+    ],
+    "correta": 3,
+    "referencia": "Romans 12:2",
+    "curiosidade": "Verse recorded in Romans 12:2, much used for edification and memorization."
+  },
+  {
+    "id": 154,
+    "fase": 154,
+    "tipo": "quiz",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Proverbs have?",
+    "alternativas": [
+      "29 chapters",
+      "36 chapters",
+      "31 chapters",
+      "33 chapters"
+    ],
+    "correta": 2,
+    "referencia": "Proverbs (Old Testament)",
+    "curiosidade": "Proverbs is part of the Old Testament. It gathers practical wisdom advice for daily life."
+  },
+  {
+    "id": 155,
+    "fase": 155,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Ecclesiastes have?",
+    "alternativas": [
+      "17 chapters",
+      "12 chapters",
+      "14 chapters",
+      "10 chapters"
+    ],
+    "correta": 1,
+    "referencia": "Ecclesiastes (Old Testament)",
+    "curiosidade": "Ecclesiastes is part of the Old Testament. It reflects on the meaning of life under the sun."
+  },
+  {
+    "id": 156,
+    "fase": 156,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 156]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 157,
+    "fase": 157,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Combines history in Babylon with prophetic visions\"?",
+    "alternativas": [
+      "Malachi",
+      "Acts of the Apostles",
+      "Philippians",
+      "Daniel"
+    ],
+    "correta": 3,
+    "referencia": "Daniel 1",
+    "curiosidade": "The book of Daniel has 12 chapter(s) and belongs to the section Kings and Prophets."
+  },
+  {
+    "id": 158,
+    "fase": 158,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "If any of you lack       , ask God, who gives it to all freely. (Change #158)",
+    "alternativas": [
+      "land",
+      "fame",
+      "wisdom",
+      "wealth"
+    ],
+    "correta": 2,
+    "referencia": "James 1:5",
+    "curiosidade": "Verse recorded at James 1:5, much used for edification and memorization."
+  },
+  {
+    "id": 159,
+    "fase": 159,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Jonah have?",
+    "alternativas": [
+      "9 chapters",
+      "4 chapters",
+      "6 chapters",
+      "2 chapters"
+    ],
+    "correta": 1,
+    "referencia": "Jonah (Old Testament)",
+    "curiosidade": "Jonah is part of the Old Testament. It shows the mercy of God reaching the city of Nineveh."
+  },
+  {
+    "id": 160,
+    "fase": 160,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Malachi have?",
+    "alternativas": [
+      "4 chapters",
+      "6 chapters",
+      "2 chapters",
+      "9 chapters"
+    ],
+    "correta": 0,
+    "referencia": "Malachi (Old Testament)",
+    "curiosidade": "Malachi is part of the Old Testament. It's the last book of the Old Testament."
+  },
+  {
+    "id": 161,
+    "fase": 161,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"It is the shortest and most dynamic Gospel, highlighting the actions of Jesus.\"",
+    "alternativas": [
+      "John",
+      "Galatians",
+      "Tito",
+      "Mark"
+    ],
+    "correta": 3,
+    "referencia": "Mark 1",
+    "curiosidade": "The book of Mark has 16 chapter(s) and belongs to the Gospels section."
+  },
+  {
+    "id": 162,
+    "fase": 162,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Mark have?",
+    "alternativas": [
+      "14 chapters",
+      "21 chapters",
+      "16 chapters",
+      "18 chapters"
+    ],
+    "correta": 2,
+    "referencia": "Mark (New Testament)",
+    "curiosidade": "Mark is part of the New Testament. It is the shortest and most dynamic Gospel, highlighting the actions of Jesus."
+  },
+  {
+    "id": 163,
+    "fase": 163,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "The Lord is my light and my        ; whom will I fear? (Change #163)",
+    "alternativas": [
+      "sword",
+      "salvation",
+      "crown",
+      "wealth"
+    ],
+    "correta": 1,
+    "referencia": "Psalms 27:1",
+    "curiosidade": "Verse recorded at Psalms 27:1, much used for edification and memorization."
+  },
+  {
+    "id": 164,
+    "fase": 164,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of John have?",
+    "alternativas": [
+      "21 chapters",
+      "23 chapters",
+      "19 chapters",
+      "26 chapters"
+    ],
+    "correta": 0,
+    "referencia": "John (New Testament)",
+    "curiosidade": "John is part of the New Testament. He emphasizes the divinity of Jesus and his seven signs."
+  },
+  {
+    "id": 165,
+    "fase": 165,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Acts of the Apostles have?",
+    "alternativas": [
+      "30 chapters",
+      "26 chapters",
+      "33 chapters",
+      "28 chapters"
+    ],
+    "correta": 3,
+    "referencia": "Acts of the Apostles (New Testament)",
+    "curiosidade": "Acts of the Apostles are part of the New Testament. It narrates the birth of the Church and missionary journeys."
+  },
+  {
+    "id": 166,
+    "fase": 166,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 166]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 167,
+    "fase": 167,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Shows Paul's pastoral heart amid tribulations\"?",
+    "alternativas": [
+      "Judas",
+      "2 Corinthians",
+      "Ephesians",
+      "Tito"
+    ],
+    "correta": 1,
+    "referencia": "2 Corinthians 1",
+    "curiosidade": "The book of 2 Corinthians has 13 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 168,
+    "fase": 168,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 2,
+    "pergunta": "Consecrate everything you do to the Lord, and your                                                                                                                                                                                                                                                       (Change #168)",
+    "alternativas": [
+      "plan",
+      "enemies",
+      "dreams",
+      "goods"
+    ],
+    "correta": 0,
+    "referencia": "Proverbs 16:3",
+    "curiosidade": "Verse recorded at Proverbs 16:3, much used for building and memorizing."
+  },
+  {
+    "id": 169,
+    "fase": 169,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Galatians have?",
+    "alternativas": [
+      "8 chapters",
+      "4 chapters",
+      "11 chapters",
+      "6 chapters"
+    ],
+    "correta": 3,
+    "referencia": "Galatians (New Testament)",
+    "curiosidade": "Galatians is part of the New Testament. It highlights Christian freedom and the fruit of the Spirit."
+  },
+  {
+    "id": 170,
+    "fase": 170,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Ephesians have?",
+    "alternativas": [
+      "4 chapters",
+      "11 chapters",
+      "6 chapters",
+      "8 chapters"
+    ],
+    "correta": 2,
+    "referencia": "Ephesians (New Testament)",
+    "curiosidade": "Ephesians is part of the New Testament. It presents the armor of God and the unity of the Church."
+  },
+  {
+    "id": 171,
+    "fase": 171,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Which New Book Testament corresponds to the description: \"The supremacy of Christ above all creation exalts\"?",
+    "alternativas": [
+      "Leviticus",
+      "Colossians",
+      "1 Timothy",
+      "1 Peter"
+    ],
+    "correta": 1,
+    "referencia": "Colossians 1",
+    "curiosidade": "The book of Colossians has 4 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 172,
+    "fase": 172,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Colossians have?",
+    "alternativas": [
+      "4 chapters",
+      "6 chapters",
+      "2 chapters",
+      "9 chapters"
+    ],
+    "correta": 0,
+    "referencia": "Colossians (New Testament)",
+    "curiosidade": "Colossians are part of the New Testament. It exalts Christ's supremacy over all creation."
+  },
+  {
+    "id": 173,
+    "fase": 173,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Blessed are the peacemakers, for they shall be called God. (Change #173)",
+    "alternativas": [
+      "Judges",
+      "angels",
+      "masters",
+      "children"
+    ],
+    "correta": 3,
+    "referencia": "Matthew 5:9",
+    "curiosidade": "Verse recorded in Matthew 5:9, much used for edification and memorization."
+  },
+  {
+    "id": 174,
+    "fase": 174,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of 1 Timothy have?",
+    "alternativas": [
+      "4 chapters",
+      "11 chapters",
+      "6 chapters",
+      "8 chapters"
+    ],
+    "correta": 2,
+    "referencia": "1 Timothy (New Testament)",
+    "curiosidade": "1 Timothy is part of the New Testament. It brings practical advice for church leadership."
+  },
+  {
+    "id": 175,
+    "fase": 175,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Titus have?",
+    "alternativas": [
+      "8 chapters",
+      "3 chapters",
+      "5 chapters",
+      "1 chapter"
+    ],
+    "correta": 1,
+    "referencia": "Titus (New Testament)",
+    "curiosidade": "Titus is part of the New Testament. Guides good works and organization of churches in Crete."
+  },
+  {
+    "id": 176,
+    "fase": 176,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 176]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 177,
+    "fase": 177,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Teaches that true faith is manifested in works\"?",
+    "alternativas": [
+      "1 John",
+      "Leviticus",
+      "1 Samuel",
+      "James"
+    ],
+    "correta": 3,
+    "referencia": "James 1",
+    "curiosidade": "The book of James has 5 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 178,
+    "fase": 178,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "I'm the good shepherd. The good shepherd gives his life for      . (Change #178)",
+    "alternativas": [
+      "trees",
+      "laws",
+      "sheep",
+      "cities"
+    ],
+    "correta": 2,
+    "referencia": "John 10:11",
+    "curiosidade": "Verse recorded in John 10:11, much used for edification and memorization."
+  },
+  {
+    "id": 179,
+    "fase": 179,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of 1 Peter have?",
+    "alternativas": [
+      "10 chapters",
+      "5 chapters",
+      "7 chapters",
+      "3 chapters"
+    ],
+    "correta": 1,
+    "referencia": "1 Peter (New Testament)",
+    "curiosidade": "1 Peter is part of the New Testament. It strengthens Christians facing persecution."
+  },
+  {
+    "id": 180,
+    "fase": 180,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of 1 John have?",
+    "alternativas": [
+      "5 chapters",
+      "7 chapters",
+      "3 chapters",
+      "10 chapters"
+    ],
+    "correta": 0,
+    "referencia": "1 John (New Testament)",
+    "curiosidade": "1 John is part of the New Testament. It reaffirms that God is love and light."
+  },
+  {
+    "id": 181,
+    "fase": 181,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"It is the prophetic book that closes the New Testament.\"",
+    "alternativas": [
+      "Exodus",
+      "Judges",
+      "Ezra",
+      "Apocalypse"
+    ],
+    "correta": 3,
+    "referencia": "Revelation 1",
+    "curiosidade": "The book of Revelation has 22 chapter(s) and belongs to the Revelation section."
+  },
+  {
+    "id": 182,
+    "fase": 182,
+    "tipo": "quiz",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Revelation have?",
+    "alternativas": [
+      "20 chapters",
+      "27 chapters",
+      "22 chapters",
+      "24 chapters"
+    ],
+    "correta": 2,
+    "referencia": "Revelation (New Testament)",
+    "curiosidade": "Revelation is part of the New Testament. It is the prophetic book that closes the New Testament."
+  },
+  {
+    "id": 183,
+    "fase": 183,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "For you are saved by      , through faith. (Change #183)",
+    "alternativas": [
+      "fame",
+      "Grace",
+      "force",
+      "law"
+    ],
+    "correta": 1,
+    "referencia": "Ephesians 2:8",
+    "curiosidade": "Verse recorded in Ephesians 2:8, much used for edification and memorization."
+  },
+  {
+    "id": 184,
+    "fase": 184,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Exodus have?",
+    "alternativas": [
+      "40 chapters",
+      "42 chapters",
+      "38 chapters",
+      "45 chapters"
+    ],
+    "correta": 0,
+    "referencia": "Exodus (Old Testament)",
+    "curiosidade": "Exodus is part of the Old Testament. It reports Israel’s deliverance from Egypt and the surrender of the Law."
+  },
+  {
+    "id": 185,
+    "fase": 185,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of Leviticus have?",
+    "alternativas": [
+      "29 chapters",
+      "25 chapters",
+      "32 chapters",
+      "27 chapters"
+    ],
+    "correta": 3,
+    "referencia": "Leviticus (Old Testament)",
+    "curiosidade": "Leviticus is part of the Old Testament. It brings guidance on holiness, offerings and sacred feasts."
+  },
+  {
+    "id": 186,
+    "fase": 186,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 186]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 187,
+    "fase": 187,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Narrate the conquest and division of the Promised Land\"?",
+    "alternativas": [
+      "Isaiah",
+      "Joshua",
+      "1 Samuel",
+      "Nehemiasis"
+    ],
+    "correta": 1,
+    "referencia": "Joshua 1",
+    "curiosidade": "The book of Joshua has 24 chapter(s) and belongs to the Historical section."
+  },
+  {
+    "id": 188,
+    "fase": 188,
+    "tipo": "complete_versiculo",
+    "categoria": "Apocalypse",
+    "dificuldade": 1,
+    "pergunta": "Behold, I am at        and knock; if anyone hears my voice and opens, I will come in. (Change #188)",
+    "alternativas": [
+      "port",
+      "window",
+      "road",
+      "square"
+    ],
+    "correta": 0,
+    "referencia": "Revelation 3:20",
+    "curiosidade": "Verse recorded in Revelation 3:20, much used for edification and memorization."
+  },
+  {
+    "id": 189,
+    "fase": 189,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Show Ruth's faithfulness and the ransom for Boaz\"?",
+    "alternativas": [
+      "1 Kings",
+      "Job",
+      "Daniel",
+      "Ruth"
+    ],
+    "correta": 3,
+    "referencia": "Ruth 1",
+    "curiosidade": "The book of Ruth has 4 chapter(s) and belongs to the Historical section."
+  },
+  {
+    "id": 190,
+    "fase": 190,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Reports the transition of the judges to the monarchy with Saul and David\"?",
+    "alternativas": [
+      "Psalms",
+      "Jonas",
+      "1 Samuel",
+      "2 Kings"
+    ],
+    "correta": 2,
+    "referencia": "1 Samuel 1",
+    "curiosidade": "The book of 1 Samuel has 31 chapter(s) and belongs to the section Kings and Prophets."
+  },
+  {
+    "id": 191,
+    "fase": 191,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"David's reign over all Israel is born\"?",
+    "alternativas": [
+      "Malachi",
+      "2 Samuel",
+      "Ezra",
+      "Proverbs"
+    ],
+    "correta": 1,
+    "referencia": "2 Samuel 1",
+    "curiosidade": "The book of 2 Samuel has 24 chapter(s) and belongs to the Kings and Prophets section."
+  },
+  {
+    "id": 192,
+    "fase": 192,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Register the construction of the Temple by Solomon and Elijah's ministry\"?",
+    "alternativas": [
+      "1 Kings",
+      "Nehemiasis",
+      "Ecclesiastes",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "1 Kings 1",
+    "curiosidade": "The Book of 1 Kings has 22 chapter(s) and belongs to the Kings and Prophets section."
+  },
+  {
+    "id": 193,
+    "fase": 193,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "Because the Lord is good, and eternal his       . (Change #193)",
+    "alternativas": [
+      "anger",
+      "city",
+      "crown",
+      "mercy"
+    ],
+    "correta": 3,
+    "referencia": "Psalms 100:5",
+    "curiosidade": "Verse recorded at Psalms 100:5, much used for edification and memorization."
+  },
+  {
+    "id": 194,
+    "fase": 194,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of 2 Kings have?",
+    "alternativas": [
+      "23 chapters",
+      "30 chapters",
+      "25 chapters",
+      "27 chapters"
+    ],
+    "correta": 2,
+    "referencia": "2 Kings (Old Testament)",
+    "curiosidade": "2 Kings are part of the Old Testament. He narrates the miracles of Elisha and the exile of the kingdoms."
+  },
+  {
+    "id": 195,
+    "fase": 195,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Describes the reconstruction of the walls of Jerusalem\"?",
+    "alternativas": [
+      "John",
+      "Nehemiasis",
+      "Psalms",
+      "Daniel"
+    ],
+    "correta": 1,
+    "referencia": "Nehemiasis 1",
+    "curiosidade": "The book of Nehemiah has 13 chapter(s) and belongs to the Historical section."
+  },
+  {
+    "id": 196,
+    "fase": 196,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 196]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 197,
+    "fase": 197,
+    "tipo": "quiz",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Psalms ranked?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Cards",
+      "Psalms"
+    ],
+    "correta": 3,
+    "referencia": "Psalms (Old Testament)",
+    "curiosidade": "It is the largest book in the Bible in number of chapters."
+  },
+  {
+    "id": 198,
+    "fase": 198,
+    "tipo": "complete_versiculo",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "Because I know the plans I have for you, plans to make you      . (Change #198)",
+    "alternativas": [
+      "fear",
+      "run away",
+      "prosper",
+      "Forget it"
+    ],
+    "correta": 2,
+    "referencia": "Jeremiah 29:11",
+    "curiosidade": "Verse recorded in Jeremiah 29:11, much used for edification and memorization."
+  },
+  {
+    "id": 199,
+    "fase": 199,
+    "tipo": "quiz",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Gather practical wisdom advice for daily life\"?",
+    "alternativas": [
+      "2 Corinthians",
+      "Proverbs",
+      "Jeremiah",
+      "Mark"
+    ],
+    "correta": 1,
+    "referencia": "Proverbs 1",
+    "curiosidade": "The book of Proverbs has 31 chapter(s) and belongs to the Proverbs section."
+  },
+  {
+    "id": 200,
+    "fase": 200,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Think about the meaning of life under the sun\"?",
+    "alternativas": [
+      "Ecclesiastes",
+      "Daniel",
+      "Lucas",
+      "Galatians"
+    ],
+    "correta": 0,
+    "referencia": "Ecclesiastes 1",
+    "curiosidade": "The book of Ecclesiastes has 12 chapter(s) and belongs to the Poetics section."
+  },
+  {
+    "id": 201,
+    "fase": 201,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Has many Messianic prophecies fulfilled in Jesus?\"",
+    "alternativas": [
+      "Jonas",
+      "John",
+      "Ephesians",
+      "Isaiah"
+    ],
+    "correta": 3,
+    "referencia": "Isaiah 1",
+    "curiosidade": "The book of Isaiah has 66 chapter(s) and belongs to the section Kings and Prophets."
+  },
+  {
+    "id": 202,
+    "fase": 202,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Announced the New Covenant and exile in Babylon.\"",
+    "alternativas": [
+      "Acts of the Apostles",
+      "Philippians",
+      "Jeremiah",
+      "Malachi"
+    ],
+    "correta": 2,
+    "referencia": "Jeremiah 1",
+    "curiosidade": "The book of Jeremiah has 52 chapter(s) and belongs to the section Kings and Prophets."
+  },
+  {
+    "id": 203,
+    "fase": 203,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "And here I am with you all       , until the end of time. (Change #203)",
+    "alternativas": [
+      "years",
+      "days",
+      "months",
+      "Saturdays"
+    ],
+    "correta": 1,
+    "referencia": "Matthew 28:20",
+    "curiosidade": "Verse recorded in Matthew 28:20, much used for edification and memorization."
+  },
+  {
+    "id": 204,
+    "fase": 204,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does Daniel’s Bible book have?",
+    "alternativas": [
+      "12 chapters",
+      "14 chapters",
+      "10 chapters",
+      "17 chapters"
+    ],
+    "correta": 0,
+    "referencia": "Daniel (Old Testament)",
+    "curiosidade": "Daniel is part of the Old Testament. It combines history in Babylon with prophetic visions."
+  },
+  {
+    "id": 205,
+    "fase": 205,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"It's the last book of the Old Testament\"?",
+    "alternativas": [
+      "Lucas",
+      "2 Corinthians",
+      "1 Timothy",
+      "Malachi"
+    ],
+    "correta": 3,
+    "referencia": "Malachi 1",
+    "curiosidade": "The book of Malachi has 4 chapter(s) and belongs to the section Kings and Prophets."
+  },
+  {
+    "id": 206,
+    "fase": 206,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 206]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 207,
+    "fase": 207,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which Bible group is Luke’s book ranked?",
+    "alternativas": [
+      "Kings and Prophets",
+      "Gospels",
+      "Pentateuch",
+      "Cards"
+    ],
+    "correta": 1,
+    "referencia": "Luke (New Testament)",
+    "curiosidade": "Written by a doctor, it highlights Jesus ’ compassion for all."
+  },
+  {
+    "id": 208,
+    "fase": 208,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Because we live by      , not by what we see. (Change #208)",
+    "alternativas": [
+      "faith",
+      "luck",
+      "force",
+      "gold"
+    ],
+    "correta": 0,
+    "referencia": "2 Corinthians 5:7",
+    "curiosidade": "Verse 2 Corinthians 5:7, much used for edification and memorization."
+  },
+  {
+    "id": 209,
+    "fase": 209,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Emphasizes the divinity of Jesus and his seven signs.\"",
+    "alternativas": [
+      "1 Corinthians",
+      "Colossians",
+      "James",
+      "John"
+    ],
+    "correta": 3,
+    "referencia": "John 1",
+    "curiosidade": "The book of John has 21 chapter(s) and belongs to the Gospels section."
+  },
+  {
+    "id": 210,
+    "fase": 210,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 2,
+    "pergunta": "Which New Book Testament corresponds to the description: \"The birth of the Church and missionary journeys narrates\"?",
+    "alternativas": [
+      "1 Thessalonians",
+      "1 Peter",
+      "Acts of the Apostles",
+      "2 Corinthians"
+    ],
+    "correta": 2,
+    "referencia": "Acts of the Apostles 1",
+    "curiosidade": "The book of Acts of the Apostles has 28 chapter(s) and belongs to the Acts section."
+  },
+  {
+    "id": 211,
+    "fase": 211,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description, \"Deeply explain justification by faith.\"",
+    "alternativas": [
+      "1 John",
+      "Romans",
+      "Galatians",
+      "1 Timothy"
+    ],
+    "correta": 1,
+    "referencia": "Romans 1",
+    "curiosidade": "The book of Romans has 16 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 212,
+    "fase": 212,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Orient the church of Corinth on unity, gifts and love\"?",
+    "alternativas": [
+      "1 Corinthians",
+      "Ephesians",
+      "Tito",
+      "Judas"
+    ],
+    "correta": 0,
+    "referencia": "1 Corinthians 1",
+    "curiosidade": "The book of 1 Corinthians has 16 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 213,
+    "fase": 213,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Throw all your        on him, because he's been taking care of you. (Change #213)",
+    "alternativas": [
+      "vanity",
+      "wealth",
+      "guilt",
+      "anxiety"
+    ],
+    "correta": 3,
+    "referencia": "1 Peter 5:7",
+    "curiosidade": "Verse 1 Peter 5:7, much used for edification and memorization."
+  },
+  {
+    "id": 214,
+    "fase": 214,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of 2 Corinthians have?",
+    "alternativas": [
+      "11 chapters",
+      "18 chapters",
+      "13 chapters",
+      "15 chapters"
+    ],
+    "correta": 2,
+    "referencia": "2 Corinthians (New Testament)",
+    "curiosidade": "2 Corinthians is part of the New Testament. It shows Paul’s pastoral heart amid tribulations."
+  },
+  {
+    "id": 215,
+    "fase": 215,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"It presents the armor of God and the unity of the Church.\"",
+    "alternativas": [
+      "Exodus",
+      "Ephesians",
+      "1 Thessalonians",
+      "James"
+    ],
+    "correta": 1,
+    "referencia": "Ephesians 1",
+    "curiosidade": "The book of Ephesians has 6 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 216,
+    "fase": 216,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 216]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 217,
+    "fase": 217,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible Group the Book of 1 Is Thessalonians classified?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Kings and Prophets",
+      "Cards"
+    ],
+    "correta": 3,
+    "referencia": "1 Thessalonians (New Testament)",
+    "curiosidade": "Encourage Christians about Jesus ’ return."
+  },
+  {
+    "id": 218,
+    "fase": 218,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "God is our refuge and strength, well present in anguish. (Change #218)",
+    "alternativas": [
+      "path",
+      "treasure",
+      "help",
+      "Judge"
+    ],
+    "correta": 2,
+    "referencia": "Psalms 46:1",
+    "curiosidade": "Verse recorded in Psalms 46:1, much used for edification and memorization."
+  },
+  {
+    "id": 219,
+    "fase": 219,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Bring practical advice for church leadership\"?",
+    "alternativas": [
+      "Joshua",
+      "1 Timothy",
+      "Hebrews",
+      "Apocalypse"
+    ],
+    "correta": 1,
+    "referencia": "1 Timothy 1",
+    "curiosidade": "The Book of 1 Timothy has 6 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 220,
+    "fase": 220,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Oriental about good works and organization of churches in Crete\"?",
+    "alternativas": [
+      "Tito",
+      "James",
+      "Genesis",
+      "Judges"
+    ],
+    "correta": 0,
+    "referencia": "Tito 1",
+    "curiosidade": "The book of Titus has 3 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 221,
+    "fase": 221,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Ask forgiveness and Christian welcome for Onesimus\"?",
+    "alternativas": [
+      "1 Peter",
+      "Exodus",
+      "Ruth",
+      "Filemom"
+    ],
+    "correta": 3,
+    "referencia": "Philemon 1",
+    "curiosidade": "The book of Philemon has 1 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 222,
+    "fase": 222,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Show Christ's superiority over the old covenant.\"",
+    "alternativas": [
+      "Leviticus",
+      "1 Samuel",
+      "Hebrews",
+      "1 John"
+    ],
+    "correta": 2,
+    "referencia": "Hebrews 1",
+    "curiosidade": "The book of Hebrews has 13 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 223,
+    "fase": 223,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "Strong tower is the name of the Lord; to it runs the        and is safe. (Change #223)",
+    "alternativas": [
+      "king",
+      "fair",
+      "rich",
+      "strong"
+    ],
+    "correta": 1,
+    "referencia": "Proverbs 18:10",
+    "curiosidade": "Verse recorded at Proverbs 18:10, much used for edification and memorization."
+  },
+  {
+    "id": 224,
+    "fase": 224,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "How many chapters does the Bible book of James have?",
+    "alternativas": [
+      "5 chapters",
+      "7 chapters",
+      "3 chapters",
+      "10 chapters"
+    ],
+    "correta": 0,
+    "referencia": "James (New Testament)",
+    "curiosidade": "James is part of the New Testament. It teaches that true faith is manifested in works."
+  },
+  {
+    "id": 225,
+    "fase": 225,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Reaffirms that God is love and light\"?",
+    "alternativas": [
+      "Genesis",
+      "Joshua",
+      "2 Kings",
+      "1 John"
+    ],
+    "correta": 3,
+    "referencia": "1 John 1",
+    "curiosidade": "The Book of 1 John has 5 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 226,
+    "fase": 226,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 226]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 227,
+    "fase": 227,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Genesis ranked?",
+    "alternativas": [
+      "Kings and Prophets",
+      "Pentateuch",
+      "Gospels",
+      "Cards"
+    ],
+    "correta": 1,
+    "referencia": "Genesis (Old Testament)",
+    "curiosidade": "Narrates the creation of the world, the flood and the patriarchs."
+  },
+  {
+    "id": 228,
+    "fase": 228,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Ask, and it will be given to you; seek, and       . (Change #228)",
+    "alternativas": [
+      "You'll find",
+      "They'll rest",
+      "They'll sing",
+      "They'll run away"
+    ],
+    "correta": 0,
+    "referencia": "Matthew 7:7",
+    "curiosidade": "Verse recorded at Matthew 7:7, much used for edification and memorization."
+  },
+  {
+    "id": 229,
+    "fase": 229,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Reports Israel's deliverance from Egypt and the surrender of the Law.\"",
+    "alternativas": [
+      "Joshua",
+      "1 Kings",
+      "Psalms",
+      "Exodus"
+    ],
+    "correta": 3,
+    "referencia": "Exodus 1",
+    "curiosidade": "The book of Exodus has 40 chapter(s) and belongs to the Pentateuch section."
+  },
+  {
+    "id": 230,
+    "fase": 230,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Bring guidance on holiness, offerings and holy feasts.\"",
+    "alternativas": [
+      "2 Kings",
+      "Proverbs",
+      "Leviticus",
+      "Judges"
+    ],
+    "correta": 2,
+    "referencia": "Leviticus 1",
+    "curiosidade": "The book of Leviticus has 27 chapter(s) and belongs to the Pentateuch section."
+  },
+  {
+    "id": 231,
+    "fase": 231,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 2,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Describe the censuses and the pilgrimage through the desert\"?",
+    "alternativas": [
+      "Ecclesiastes",
+      "Numbers",
+      "Ruth",
+      "Ezra"
+    ],
+    "correta": 1,
+    "referencia": "Numbers 1",
+    "curiosidade": "The Book of Numbers has 36 chapter(s) and belongs to the Pentateuch section."
+  },
+  {
+    "id": 232,
+    "fase": 232,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Contain Moses' final speeches before entering Canaan\"?",
+    "alternativas": [
+      "Deuteronomy",
+      "1 Samuel",
+      "Nehemiasis",
+      "Isaiah"
+    ],
+    "correta": 0,
+    "referencia": "Deuteronomy 1",
+    "curiosidade": "The book of Deuteronomy has 34 chapter(s) and belongs to the Pentateuch section."
+  },
+  {
+    "id": 233,
+    "fase": 233,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "We know that God acts in all things for the         of those who love him. (Change #233)",
+    "alternativas": [
+      "fear",
+      "tiredness",
+      "silence",
+      "Fine."
+    ],
+    "correta": 3,
+    "referencia": "Romans 8:28",
+    "curiosidade": "Verse recorded in Romans 8:28, much used for edification and memorization."
+  },
+  {
+    "id": 234,
+    "fase": 234,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "How many chapters does the Bible book of Joshua have?",
+    "alternativas": [
+      "22 chapters",
+      "29 chapters",
+      "24 chapters",
+      "26 chapters"
+    ],
+    "correta": 2,
+    "referencia": "Joshua (Old Testament)",
+    "curiosidade": "Joshua is part of the Old Testament. It narrates the conquest and division of the Promised Land."
+  },
+  {
+    "id": 235,
+    "fase": 235,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which Bible Group the Book of 1 Is Samuel classified?",
+    "alternativas": [
+      "Cards",
+      "Kings and Prophets",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "1 Samuel (Old Testament)",
+    "curiosidade": "He reports the transition of the judges to the monarchy with Saul and David."
+  },
+  {
+    "id": 236,
+    "fase": 236,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 236]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 237,
+    "fase": 237,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which Bible Group the Book of 1 Kings are classified?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Cards",
+      "Kings and Prophets"
+    ],
+    "correta": 3,
+    "referencia": "1 Kings (Old Testament)",
+    "curiosidade": "It records the construction of the Temple by Solomon and the ministry of Elijah."
+  },
+  {
+    "id": 238,
+    "fase": 238,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Put on the whole        of God, so you can stand against the devil's trap. (Change #238)",
+    "alternativas": [
+      "tunic",
+      "cover",
+      "armor",
+      "crown"
+    ],
+    "correta": 2,
+    "referencia": "Ephesians 6:11",
+    "curiosidade": "Verse recorded in Ephesians 6:11, much used for edification and memorization."
+  },
+  {
+    "id": 239,
+    "fase": 239,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Ezra ranked?",
+    "alternativas": [
+      "Cards",
+      "History",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "Ezra (Old Testament)",
+    "curiosidade": "It reports the return of exile and the reconstruction of the Temple."
+  },
+  {
+    "id": 240,
+    "fase": 240,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Reports the return of exile and the reconstruction of the Temple\"?",
+    "alternativas": [
+      "Ezra",
+      "Psalms",
+      "Daniel",
+      "John"
+    ],
+    "correta": 0,
+    "referencia": "Ezra 1",
+    "curiosidade": "The book of Ezra has 10 chapter(s) and belongs to the Historical section."
+  },
+  {
+    "id": 241,
+    "fase": 241,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Esther ranked?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Cards",
+      "History"
+    ],
+    "correta": 3,
+    "referencia": "Esther (Old Testament)",
+    "curiosidade": "Narrates the deliverance of the Jews in Persia."
+  },
+  {
+    "id": 242,
+    "fase": 242,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Narra the deliverance of the Jews in Persia\"?",
+    "alternativas": [
+      "Malachi",
+      "Romans",
+      "Esther",
+      "Ecclesiastes"
+    ],
+    "correta": 2,
+    "referencia": "Esther 1",
+    "curiosidade": "The book of Esther has 10 chapter(s) and belongs to the Historical section."
+  },
+  {
+    "id": 243,
+    "fase": 243,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "Blessed is the man who does not walk according to the counsel of the      . (Change #243)",
+    "alternativas": [
+      "scribes",
+      "Godless",
+      "kings",
+      "wise"
+    ],
+    "correta": 1,
+    "referencia": "Psalms 1:1",
+    "curiosidade": "Verse recorded at Psalm 1:1, much used for edification and memorization."
+  },
+  {
+    "id": 244,
+    "fase": 244,
+    "tipo": "quiz",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"It's the greatest book in the Bible in number of chapters\"?",
+    "alternativas": [
+      "Psalms",
+      "Jeremiah",
+      "Mark",
+      "2 Corinthians"
+    ],
+    "correta": 0,
+    "referencia": "Psalms 1",
+    "curiosidade": "The book of Psalms has 150 chapter(s) and belongs to the section Psalms."
+  },
+  {
+    "id": 245,
+    "fase": 245,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Ecclesiastes ranked?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Cards",
+      "Poetics"
+    ],
+    "correta": 3,
+    "referencia": "Ecclesiastes (Old Testament)",
+    "curiosidade": "It reflects on the meaning of life under the sun."
+  },
+  {
+    "id": 246,
+    "fase": 246,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 246]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 247,
+    "fase": 247,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In what Bible group is the book of Jeremiah ranked?",
+    "alternativas": [
+      "Cards",
+      "Kings and Prophets",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "Jeremiah (Old Testament)",
+    "curiosidade": "Announced the New Covenant and exile in Babylon."
+  },
+  {
+    "id": 248,
+    "fase": 248,
+    "tipo": "complete_versiculo",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "Trust in the Lord of all your       , and do not lean on your own understanding. (Change #248)",
+    "alternativas": [
+      "heart",
+      "arm",
+      "gold",
+      "time"
+    ],
+    "correta": 0,
+    "referencia": "Proverbs 3:5",
+    "curiosidade": "Verse recorded at Proverbs 3:5, much used for edification and memorization."
+  },
+  {
+    "id": 249,
+    "fase": 249,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In what Bible group is the book of Jonah ranked?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Cards",
+      "Kings and Prophets"
+    ],
+    "correta": 3,
+    "referencia": "Jonah (Old Testament)",
+    "curiosidade": "It shows the mercy of God reaching the city of Nineveh."
+  },
+  {
+    "id": 250,
+    "fase": 250,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Show the mercy of God by reaching the city of Nineveh\"?",
+    "alternativas": [
+      "2 Corinthians",
+      "1 Timothy",
+      "Jonas",
+      "Lucas"
+    ],
+    "correta": 2,
+    "referencia": "Jonah 1",
+    "curiosidade": "The book of Jonah has 4 chapter(s) and belongs to the section Kings and Prophets."
+  },
+  {
+    "id": 251,
+    "fase": 251,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Matthew ranked?",
+    "alternativas": [
+      "Kings and Prophets",
+      "Gospels",
+      "Pentateuch",
+      "Cards"
+    ],
+    "correta": 1,
+    "referencia": "Matthew (New Testament)",
+    "curiosidade": "He presents Jesus as the promised King and brings the Sermon on the Mount."
+  },
+  {
+    "id": 252,
+    "fase": 252,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Which New Book Testament corresponds to the description: \"He presents Jesus as the promised King and brings the Sermon on the Mount.\"",
+    "alternativas": [
+      "Matthew",
+      "Acts of the Apostles",
+      "Ephesians",
+      "Filemom"
+    ],
+    "correta": 0,
+    "referencia": "Matthew 1",
+    "curiosidade": "The book of Matthew has 28 chapter(s) and belongs to the Gospels section."
+  },
+  {
+    "id": 253,
+    "fase": 253,
+    "tipo": "complete_versiculo",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "Be strong and       ! Don't panic or be discouraged. (Change #253)",
+    "alternativas": [
+      "silent",
+      "fast",
+      "rich",
+      "Brave."
+    ],
+    "correta": 3,
+    "referencia": "Joshua 1:9",
+    "curiosidade": "Verse recorded at Joshua 1:9, much used for edification and memorization."
+  },
+  {
+    "id": 254,
+    "fase": 254,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Written by a doctor, it highlights Jesus' compassion for all\"?",
+    "alternativas": [
+      "Colossians",
+      "James",
+      "Lucas",
+      "1 Corinthians"
+    ],
+    "correta": 2,
+    "referencia": "Luke 1",
+    "curiosidade": "The book of Luke has 24 chapter(s) and belongs to the Gospels section."
+  },
+  {
+    "id": 255,
+    "fase": 255,
+    "tipo": "quiz",
+    "categoria": "Acts",
+    "dificuldade": 2,
+    "pergunta": "In which Bible group is the book of Acts of the Apostles classified?",
+    "alternativas": [
+      "Cards",
+      "Acts",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "Acts of the Apostles (New Testament)",
+    "curiosidade": "It narrates the birth of the Church and missionary journeys."
+  },
+  {
+    "id": 256,
+    "fase": 256,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 256]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 257,
+    "fase": 257,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible Group the Book of 1 Is Corinthians ranked?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Kings and Prophets",
+      "Cards"
+    ],
+    "correta": 3,
+    "referencia": "1 Corinthians (New Testament)",
+    "curiosidade": "He directs the Corinthian church on unity, gifts and love."
+  },
+  {
+    "id": 258,
+    "fase": 258,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "And they will know the truth, and the truth the      . (Change #258)",
+    "alternativas": [
+      "You'll hide",
+      "They'll shut up.",
+      "You'll release",
+      "You'll judge"
+    ],
+    "correta": 2,
+    "referencia": "John 8:32",
+    "curiosidade": "Verse recorded in John 8:32, much used for edification and memorization."
+  },
+  {
+    "id": 259,
+    "fase": 259,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Galatians ranked?",
+    "alternativas": [
+      "Kings and Prophets",
+      "Cards",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "Galatians (New Testament)",
+    "curiosidade": "It highlights Christian freedom and the fruit of the Spirit."
+  },
+  {
+    "id": 260,
+    "fase": 260,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"It highlights Christian freedom and the fruit of the Spirit.\"",
+    "alternativas": [
+      "Galatians",
+      "1 Thessalonians",
+      "James",
+      "Exodus"
+    ],
+    "correta": 0,
+    "referencia": "Galatians 1",
+    "curiosidade": "The book of Galatians has 6 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 261,
+    "fase": 261,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In which Bible group is the book of Philippians ranked?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Kings and Prophets",
+      "Cards"
+    ],
+    "correta": 3,
+    "referencia": "Philippians (New Testament)",
+    "curiosidade": "It's known as the letter of joy."
+  },
+  {
+    "id": 262,
+    "fase": 262,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"It's known as the letter of joy\"?",
+    "alternativas": [
+      "1 John",
+      "Numbers",
+      "Philippians",
+      "Tito"
+    ],
+    "correta": 2,
+    "referencia": "Philippians 1",
+    "curiosidade": "The book of Philippians has 4 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 263,
+    "fase": 263,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness and       . (Change #263)",
+    "alternativas": [
+      "wealth",
+      "fidelity",
+      "pride",
+      "Hurry"
+    ],
+    "correta": 1,
+    "referencia": "Galatians 5:22",
+    "curiosidade": "Verse recorded in Galatians 5:22, much used for edification and memorization."
+  },
+  {
+    "id": 264,
+    "fase": 264,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Encourage Christians about Jesus' return\"?",
+    "alternativas": [
+      "1 Thessalonians",
+      "Hebrews",
+      "Apocalypse",
+      "Joshua"
+    ],
+    "correta": 0,
+    "referencia": "1 Thessalonians 1",
+    "curiosidade": "The Book of 1 Thessalonians has 5 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 265,
+    "fase": 265,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Titus ranked?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Kings and Prophets",
+      "Cards"
+    ],
+    "correta": 3,
+    "referencia": "Titus (New Testament)",
+    "curiosidade": "Guides good works and organization of churches in Crete."
+  },
+  {
+    "id": 266,
+    "fase": 266,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 266]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 267,
+    "fase": 267,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "In what Bible group is the book of Hebrews ranked?",
+    "alternativas": [
+      "Kings and Prophets",
+      "Cards",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "Hebrews (New Testament)",
+    "curiosidade": "It shows Christ's superiority over the old covenant."
+  },
+  {
+    "id": 268,
+    "fase": 268,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Those who do not love do not know God, because God is      . (Change #268)",
+    "alternativas": [
+      "Love",
+      "rigor",
+      "fear",
+      "silence"
+    ],
+    "correta": 0,
+    "referencia": "1 John 4:8",
+    "curiosidade": "Verse 1 John 4:8, much used for edification and memorization."
+  },
+  {
+    "id": 269,
+    "fase": 269,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible Group the Book of 1 Is Peter classified?",
+    "alternativas": [
+      "Pentateuch",
+      "Gospels",
+      "Kings and Prophets",
+      "Cards"
+    ],
+    "correta": 3,
+    "referencia": "1 Peter (New Testament)",
+    "curiosidade": "It strengthens Christians facing persecution."
+  },
+  {
+    "id": 270,
+    "fase": 270,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Strengthens Christians who faced persecution\"?",
+    "alternativas": [
+      "Joshua",
+      "2 Kings",
+      "1 Peter",
+      "Genesis"
+    ],
+    "correta": 2,
+    "referencia": "1 Peter 1",
+    "curiosidade": "The Book of 1 Peter has 5 chapter(s) and belongs to the Letters section."
+  },
+  {
+    "id": 271,
+    "fase": 271,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Jude ranked?",
+    "alternativas": [
+      "Kings and Prophets",
+      "Cards",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "Jude (New Testament)",
+    "curiosidade": "He exhorts the faithful to battle for faith given to the saints."
+  },
+  {
+    "id": 272,
+    "fase": 272,
+    "tipo": "quiz",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "Which New Book Testament corresponds to the description: \"Calls on the faithful to battle for faith given to the saints.\"",
+    "alternativas": [
+      "Judas",
+      "Leviticus",
+      "Ruth",
+      "Nehemiasis"
+    ],
+    "correta": 0,
+    "referencia": "Jude 1",
+    "curiosidade": "The book of Judas has 1 chapter(s) and belongs to the section Letters."
+  },
+  {
+    "id": 273,
+    "fase": 273,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 2,
+    "pergunta": "He who dwells in the hiding place of the Most High, to the Almighty shall rest. (Change #273)",
+    "alternativas": [
+      "port",
+      "table",
+      "front",
+      "shadow"
+    ],
+    "correta": 3,
+    "referencia": "Psalms 91:1",
+    "curiosidade": "Verse recorded in Psalms 91:1, much used for edification and memorization."
+  },
+  {
+    "id": 274,
+    "fase": 274,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"The creation of the world, the flood and the patriarchs narrates\"?",
+    "alternativas": [
+      "1 Kings",
+      "Psalms",
+      "Genesis",
+      "Joshua"
+    ],
+    "correta": 2,
+    "referencia": "Genesis 1",
+    "curiosidade": "The book of Genesis has 50 chapter(s) and belongs to the Pentateuch section."
+  },
+  {
+    "id": 275,
+    "fase": 275,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Leviticus ranked?",
+    "alternativas": [
+      "Kings and Prophets",
+      "Pentateuch",
+      "Gospels",
+      "Cards"
+    ],
+    "correta": 1,
+    "referencia": "Leviticus (Old Testament)",
+    "curiosidade": "It brings guidance on holiness, offerings and sacred feasts."
+  },
+  {
+    "id": 276,
+    "fase": 276,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 276]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 277,
+    "fase": 277,
+    "tipo": "quiz",
+    "categoria": "Pentateuch",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Deuteronomy ranked?",
+    "alternativas": [
+      "Gospels",
+      "Cards",
+      "Kings and Prophets",
+      "Pentateuch"
+    ],
+    "correta": 3,
+    "referencia": "Deuteronomy (Old Testament)",
+    "curiosidade": "It contains Moses' final speeches before his entry into Canaan."
+  },
+  {
+    "id": 278,
+    "fase": 278,
+    "tipo": "complete_versiculo",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "Fear not, for I am with you; be not astonished, for I am your       . (Change #278)",
+    "alternativas": [
+      "servant",
+      "prophet",
+      "God.",
+      "brother"
+    ],
+    "correta": 2,
+    "referencia": "Isaiah 41:10",
+    "curiosidade": "Verse recorded at Isaiah 41:10, much used for edification and memorization."
+  },
+  {
+    "id": 279,
+    "fase": 279,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which Bible group is the book of Judges ranked?",
+    "alternativas": [
+      "Cards",
+      "History",
+      "Pentateuch",
+      "Gospels"
+    ],
+    "correta": 1,
+    "referencia": "Judges (Old Testament)",
+    "curiosidade": "Presents leaders like Deborah, Gideon and Samson."
+  },
+  {
+    "id": 280,
+    "fase": 280,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 1,
+    "pergunta": "Which Book of the Ancient Testament corresponds to the description: \"Presenting leaders like Deborah, Gideon and Samson\"?",
+    "alternativas": [
+      "Judges",
+      "2 Kings",
+      "Psalms",
+      "Jonas"
+    ],
+    "correta": 0,
+    "referencia": "Judges 1",
+    "curiosidade": "The book of Judges has 21 chapter(s) and belongs to the Historical section."
+  },
+  {
+    "id": 281,
+    "fase": 281,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of 2 Samuel located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "2 Samuel 1:1",
+    "curiosidade": "2 Samuel has 24 chapter(s). David's reign over all Israel is told."
+  },
+  {
+    "id": 282,
+    "fase": 282,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which Bible group the book of 2 Is Samuel classified?",
+    "alternativas": [
+      "Gospels",
+      "Cards",
+      "Kings and Prophets",
+      "Pentateuch"
+    ],
+    "correta": 2,
+    "referencia": "2 Samuel (Old Testament)",
+    "curiosidade": "David's reign over all Israel is told."
+  },
+  {
+    "id": 283,
+    "fase": 283,
+    "tipo": "complete_versiculo",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Come to me, all who are tired and burdened, and I will give you      . (Change #283)",
+    "alternativas": [
+      "power",
+      "rest",
+      "gold",
+      "fame"
+    ],
+    "correta": 1,
+    "referencia": "Matthew 11:28",
+    "curiosidade": "Verse recorded in Matthew 11:28, much used for edification and memorization."
+  },
+  {
+    "id": 284,
+    "fase": 284,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group the book of 2 Kings are classified?",
+    "alternativas": [
+      "Kings and Prophets",
+      "Pentateuch",
+      "Gospels",
+      "Cards"
+    ],
+    "correta": 0,
+    "referencia": "2 Kings (Old Testament)",
+    "curiosidade": "He narrates the miracles of Elisha and the exile of the kingdoms."
+  },
+  {
+    "id": 285,
+    "fase": 285,
+    "tipo": "quiz",
+    "categoria": "History",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Nehemiah located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Nehemiah 1:1",
+    "curiosidade": "Nehemiah has 13 chapter(s). It describes the reconstruction of the walls of Jerusalem."
+  },
+  {
+    "id": 286,
+    "fase": 286,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 286]",
+    "alternativas": [
+      "André",
+      "Matthew",
+      "Simon Peter",
+      "James"
+    ],
+    "correta": 2,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 287,
+    "fase": 287,
+    "tipo": "quiz",
+    "categoria": "Poetics",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Job located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Job 1:1",
+    "curiosidade": "Job has 42 chapter(s). Deal with perseverance in the face of suffering."
+  },
+  {
+    "id": 288,
+    "fase": 288,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 2,
+    "pergunta": "Do not conform to the pattern of this world, but transform yourselves by renewing your                                                                                                                                                                                                                                                 (Change #288)",
+    "alternativas": [
+      "mind",
+      "home",
+      "clothing",
+      "voice"
+    ],
+    "correta": 0,
+    "referencia": "Romans 12:2",
+    "curiosidade": "Verse recorded in Romans 12:2, much used for edification and memorization."
+  },
+  {
+    "id": 289,
+    "fase": 289,
+    "tipo": "quiz",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Proverbs located?",
+    "alternativas": [
+      "New Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "Old Testament"
+    ],
+    "correta": 3,
+    "referencia": "Proverbs 1:1",
+    "curiosidade": "Proverbs has 31 chapter(s). It gathers practical wisdom advice for daily life."
+  },
+  {
+    "id": 290,
+    "fase": 290,
+    "tipo": "quiz",
+    "categoria": "Proverbs",
+    "dificuldade": 1,
+    "pergunta": "In which Bible group is the book of Proverbs ranked?",
+    "alternativas": [
+      "Gospels",
+      "Cards",
+      "Proverbs",
+      "Pentateuch"
+    ],
+    "correta": 2,
+    "referencia": "Proverbs (Old Testament)",
+    "curiosidade": "It gathers practical wisdom advice for daily life."
+  },
+  {
+    "id": 291,
+    "fase": 291,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Isaiah located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Isaiah 1:1",
+    "curiosidade": "Isaiah has 66 chapter(s). It contains many fulfilled Messianic prophecies in Jesus."
+  },
+  {
+    "id": 292,
+    "fase": 292,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In what Bible group is the book of Isaiah ranked?",
+    "alternativas": [
+      "Kings and Prophets",
+      "Pentateuch",
+      "Gospels",
+      "Cards"
+    ],
+    "correta": 0,
+    "referencia": "Isaiah (Old Testament)",
+    "curiosidade": "It contains many fulfilled Messianic prophecies in Jesus."
+  },
+  {
+    "id": 293,
+    "fase": 293,
+    "tipo": "complete_versiculo",
+    "categoria": "Cards",
+    "dificuldade": 1,
+    "pergunta": "If any of you lack       , ask God, who gives it to all freely. (Change #293)",
+    "alternativas": [
+      "wealth",
+      "land",
+      "fame",
+      "wisdom"
+    ],
+    "correta": 3,
+    "referencia": "James 1:5",
+    "curiosidade": "Verse recorded at James 1:5, much used for edification and memorization."
+  },
+  {
+    "id": 294,
+    "fase": 294,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 2,
+    "pergunta": "In which Bible group is Daniel’s book ranked?",
+    "alternativas": [
+      "Gospels",
+      "Cards",
+      "Kings and Prophets",
+      "Pentateuch"
+    ],
+    "correta": 2,
+    "referencia": "Daniel (Old Testament)",
+    "curiosidade": "It combines history in Babylon with prophetic visions."
+  },
+  {
+    "id": 295,
+    "fase": 295,
+    "tipo": "quiz",
+    "categoria": "Kings and Prophets",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of Malachi located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "Old Testament",
+      "New Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "Malachi 1:1",
+    "curiosidade": "Malachi has 4 chapter(s). It's the last book of the Old Testament."
+  },
+  {
+    "id": 296,
+    "fase": 296,
+    "tipo": "quem_disse",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "Who said: \"Where are we going? Do you have the words of eternal life?\" [Phase 296]",
+    "alternativas": [
+      "Simon Peter",
+      "James",
+      "André",
+      "Matthew"
+    ],
+    "correta": 0,
+    "referencia": "John 6:68",
+    "curiosidade": "Peter recognized in Jesus the Holy One of God."
+  },
+  {
+    "id": 297,
+    "fase": 297,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In which will of the Bible is the book of Mark located?",
+    "alternativas": [
+      "Old Testament",
+      "Historical Apocryphals",
+      "Extracanonical Letters",
+      "New Testament"
+    ],
+    "correta": 3,
+    "referencia": "Mark 1:1",
+    "curiosidade": "Mark has 16 chapter(s). It is the shortest and most dynamic Gospel, highlighting the actions of Jesus."
+  },
+  {
+    "id": 298,
+    "fase": 298,
+    "tipo": "complete_versiculo",
+    "categoria": "Psalms",
+    "dificuldade": 1,
+    "pergunta": "The Lord is my light and my        ; whom will I fear? (Change #298)",
+    "alternativas": [
+      "wealth",
+      "sword",
+      "salvation",
+      "crown"
+    ],
+    "correta": 2,
+    "referencia": "Psalms 27:1",
+    "curiosidade": "Verse recorded at Psalms 27:1, much used for edification and memorization."
+  },
+  {
+    "id": 299,
+    "fase": 299,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 1,
+    "pergunta": "In which will of the Bible is the book of John located?",
+    "alternativas": [
+      "Extracanonical Letters",
+      "New Testament",
+      "Old Testament",
+      "Historical Apocryphals"
+    ],
+    "correta": 1,
+    "referencia": "John 1:1",
+    "curiosidade": "John has 21 chapter(s). He emphasizes the divinity of Jesus and his seven signs."
+  },
+  {
+    "id": 300,
+    "fase": 300,
+    "tipo": "quiz",
+    "categoria": "Gospels",
+    "dificuldade": 2,
+    "pergunta": "In what Bible group is the book of John ranked?",
+    "alternativas": [
+      "Gospels",
+      "Pentateuch",
+      "Cards",
+      "Kings and Prophets"
+    ],
+    "correta": 0,
+    "referencia": "John (New Testament)",
+    "curiosidade": "He emphasizes the divinity of Jesus and his seven signs."
+  }
+]

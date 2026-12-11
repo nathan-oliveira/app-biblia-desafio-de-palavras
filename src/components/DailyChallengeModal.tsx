@@ -7,6 +7,7 @@ import { getDailyChallengeQuestion } from '../utils/questionLoader';
 import { playSuccessChime } from '../utils/sound';
 import { getTodayKey } from '../utils/storage';
 import { CalendarGoldIcon } from './GameIcons';
+import { getDailyChallengeText } from '../i18n';
 
 interface DailyChallengeModalProps {
   progress: PlayerProgress;
@@ -29,15 +30,16 @@ export default function DailyChallengeModal({
   const [doubled, setDoubled] = useState(false);
 
   const today = getTodayKey();
+  const locale = progress.configuracoes.idioma;
 
   useEffect(() => {
     const salt = isExtraSession ? 1 : 0;
-    getDailyChallengeQuestion(today, progress.historicoRecenteIds, salt).then((q) => {
+    getDailyChallengeQuestion(today, progress.historicoRecenteIds, salt, progress.configuracoes.idioma).then((q) => {
       setQuestion(q);
       setSelected(null);
       setDoubled(false);
     });
-  }, [today, isExtraSession]);
+  }, [today, isExtraSession, progress.configuracoes.idioma]);
 
   const alreadyFinishedBase = progress.desafioDiario.concluidoHoje && !isExtraSession;
 
@@ -65,29 +67,29 @@ export default function DailyChallengeModal({
         <div className="row-between">
           <div className="row-center">
             <CalendarGoldIcon size={22} />
-            <h2 className="title-gold" style={{ margin: 0, fontSize: '1.14em' }}>Desafio Diário</h2>
+            <h2 className="title-gold" style={{ margin: 0, fontSize: '1.14em' }}>{getDailyChallengeText(locale, 'title')}</h2>
           </div>
-          <button className="icon-circle-btn" onClick={onClose} aria-label="Fechar">
+          <button className="icon-circle-btn" onClick={onClose} aria-label={getDailyChallengeText(locale, 'close')}>
             <X size={18} />
           </button>
         </div>
 
         <div className="row-between">
           <span className="badge badge-gold">
-            Sequência: {progress.desafioDiario.diasSeguidos} dia(s)
+            {getDailyChallengeText(locale, 'streak')}: {progress.desafioDiario.diasSeguidos} {locale === 'pt-BR' ? 'dia(s)' : locale === 'en' ? 'day(s)' : locale === 'es' ? 'día(s)' : 'jour(s)'}
           </span>
           <span className="muted">{today}</span>
         </div>
 
         {alreadyFinishedBase && selected === null ? (
           <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-            <strong>Você já concluiu o Desafio de Hoje!</strong>
+            <strong>{getDailyChallengeText(locale, 'completedTitle')}</strong>
             <p className="muted" style={{ margin: 0 }}>
-              Volte amanhã para manter sua sequência de dias ou jogue uma rodada extra agora.
+              {getDailyChallengeText(locale, 'completedDescription')}
             </p>
             {!progress.desafioDiario.rodadaExtraUsadaHoje && (
               <button className="btn btn-gold btn-full" onClick={handleStartExtra}>
-                <Film size={17} /> Jogar Rodada Extra
+                <Film size={17} /> {getDailyChallengeText(locale, 'extraRound')}
               </button>
             )}
           </div>
@@ -140,11 +142,11 @@ export default function DailyChallengeModal({
                         setDoubled(true);
                       }}
                     >
-                      <Sparkles size={16} /> Dobrar Recompensa (+{REWARD_DESAFIO_DIARIO_MOEDAS})
+                      <Sparkles size={16} /> {getDailyChallengeText(locale, 'doubleReward')} (+{REWARD_DESAFIO_DIARIO_MOEDAS})
                     </button>
                   )}
                   <button className="btn btn-primary btn-full" onClick={onClose}>
-                    Voltar ao Início
+                    {getDailyChallengeText(locale, 'backHome')}
                   </button>
                 </div>
               )}

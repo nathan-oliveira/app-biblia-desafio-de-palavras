@@ -9,6 +9,7 @@ import QuizScreen, { QuizAnswerOutcome } from './components/QuizScreen';
 import RanksModal from './components/RanksModal';
 import ReviewErrorsModal from './components/ReviewErrorsModal';
 import SettingsModal from './components/SettingsModal';
+import LocaleSelectionModal from './components/LocaleSelectionModal';
 import {
   BAU_SABEDORIA_MOEDAS,
   MAX_PRESENTES_DIA,
@@ -49,6 +50,7 @@ import {
   resetProgress,
   saveProgress,
 } from './utils/storage';
+import { getSystemLocale } from './i18n';
 
 type ActiveModal = 'map' | 'daily' | 'ranks' | 'achievements' | 'review' | 'settings' | null;
 
@@ -325,6 +327,20 @@ export default function App() {
     });
   };
 
+  const handleSelectLocale = (idioma: import('./i18n').AppLocale) => {
+    commitProgress({
+      ...progress,
+      configuracoes: {
+        ...progress.configuracoes,
+        idioma,
+        idiomaSelecionado: true,
+      },
+    });
+  };
+
+  const localeSelectionRequired =
+    !progress.configuracoes.idiomaSelecionado && getSystemLocale() === null;
+
   const themeClass = `theme-${progress.configuracoes.tema}`;
   const fontClass = `font-${progress.configuracoes.tamanhoFonte}`;
 
@@ -373,6 +389,7 @@ export default function App() {
       {modal === 'map' && (
         <JourneyMapModal
           progress={progress}
+          locale={progress.configuracoes.idioma}
           showGuide={!progress.tutoriaisMenus.mapa}
           highlightClose={!progress.tutorialConcluido && progress.tutoriaisMenus.mapa}
           onDismissGuide={() =>
@@ -402,6 +419,7 @@ export default function App() {
       {modal === 'ranks' && (
         <RanksModal
           progress={progress}
+          locale={progress.configuracoes.idioma}
           showGuide={!progress.tutoriaisMenus.patentes}
           highlightClose={!progress.tutorialConcluido && progress.tutoriaisMenus.patentes}
           onDismissGuide={() =>
@@ -417,6 +435,7 @@ export default function App() {
       {modal === 'achievements' && (
         <AchievementsModal
           progress={progress}
+          locale={progress.configuracoes.idioma}
           doubledIds={doubledAchIds}
           showGuide={!progress.tutoriaisMenus.conquistas}
           highlightClose={!progress.tutorialConcluido && progress.tutoriaisMenus.conquistas}
@@ -434,6 +453,7 @@ export default function App() {
       {modal === 'review' && (
         <ReviewErrorsModal
           errorIds={progress.errosRecentesIds}
+          locale={progress.configuracoes.idioma}
           vibracaoAtiva={progress.configuracoes.vibracaoAtiva}
           somAtivo={progress.configuracoes.somAtivo}
           showGuide={!progress.tutoriaisMenus.revisao}
@@ -489,8 +509,16 @@ export default function App() {
         />
       )}
 
-      {!inQuiz && !modal && !progress.tutorialConcluido && (
+      {localeSelectionRequired && (
+        <LocaleSelectionModal
+          locale={progress.configuracoes.idioma}
+          onSelect={handleSelectLocale}
+        />
+      )}
+
+      {!inQuiz && !modal && !progress.tutorialConcluido && !localeSelectionRequired && (
         <OnboardingTour
+          locale={progress.configuracoes.idioma}
           stepIndex={tourStep}
           onStepChange={setTourStep}
           onSelectDockMenu={(menu) => {
